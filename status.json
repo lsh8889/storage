@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13 22:20:13 KST",
+  "updated_at": "2026-12-13 22:21:11 KST",
   "btc": {
-    "chg_24h": -0.17,
+    "chg_24h": -0.21,
     "filter_ok": true,
-    "px": 47749.5
+    "px": 47731.0
   },
   "active_exchange": "okx",
   "exchanges": {
@@ -35,7 +35,7 @@
             }
           ],
           "confirmed": 1993.1,
-          "eval": 1999.2,
+          "eval": 1999.5,
           "history": [
             {
               "dt": "11-26 15:45",
@@ -411,25 +411,25 @@
               "inst_id": "CAP-USDT-SWAP",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.12677,
+              "now_px": 0.12671,
               "opened_at": "12-12 10:01",
-              "pnl_pct_3x": 2.929229807842527,
+              "pnl_pct_3x": 3.069832838618979,
               "realized": 0.0,
               "rem_hours": 11.7,
-              "sl_dist_pct": 21.18324524729825,
+              "sl_dist_pct": 21.240628206140002,
               "sl_px": 0.15362399999999998,
               "status": "open",
               "symbol": "CAP",
-              "tp_dist_pct": 6.082984933343857,
+              "tp_dist_pct": 6.038513140241499,
               "tp_pct": 7,
               "tp_px": 0.11905859999999999,
-              "unrealized": 6.110947045850235
+              "unrealized": 6.392153107403138
             }
           ],
           "roi_pct": 86.7,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": 6.1,
+          "unrealized": 6.4,
           "wins": 28
         },
         "one_x": {
@@ -855,56 +855,56 @@
               "entry_px": 5.09,
               "gain_pct": 10.0,
               "inst_id": "ETC-USDT-SWAP",
-              "now_px": 4.859,
+              "now_px": 4.861,
               "opened_at": "12-13 17:08",
-              "pnl_pct": 4.54,
+              "pnl_pct": 4.5,
               "rem_hours": 66.8,
               "rsi": 85.8,
               "score": 40.6,
               "symbol": "ETC",
-              "to_trigger_pct": 9.99,
+              "to_trigger_pct": 9.95,
               "trigger_px": 5.3445
             },
             {
               "entry_px": 0.0264,
               "gain_pct": 16.0,
               "inst_id": "XPL-USDT-SWAP",
-              "now_px": 0.02561,
+              "now_px": 0.02567,
               "opened_at": "12-12 13:08",
-              "pnl_pct": 2.99,
+              "pnl_pct": 2.77,
               "rem_hours": 38.8,
               "rsi": 74.5,
               "score": 32.8,
               "symbol": "XPL",
-              "to_trigger_pct": 8.24,
+              "to_trigger_pct": 7.99,
               "trigger_px": 0.02772
             },
             {
               "entry_px": 2.1146,
               "gain_pct": 11.5,
               "inst_id": "LIT-USDT-SWAP",
-              "now_px": 2.1098,
+              "now_px": 2.1084,
               "opened_at": "12-13 17:08",
-              "pnl_pct": 0.23,
+              "pnl_pct": 0.29,
               "rem_hours": 66.8,
               "rsi": 77.0,
               "score": 32.1,
               "symbol": "LIT",
-              "to_trigger_pct": 5.24,
+              "to_trigger_pct": 5.31,
               "trigger_px": 2.2203299999999997
             },
             {
               "entry_px": 0.01285,
               "gain_pct": 11.8,
               "inst_id": "SPK-USDT-SWAP",
-              "now_px": 0.01286,
+              "now_px": 0.01285,
               "opened_at": "12-12 14:08",
-              "pnl_pct": -0.08,
+              "pnl_pct": 0.0,
               "rem_hours": 39.8,
               "rsi": 74.9,
               "score": 30.2,
               "symbol": "SPK",
-              "to_trigger_pct": 4.92,
+              "to_trigger_pct": 5.0,
               "trigger_px": 0.013492500000000001
             },
             {
