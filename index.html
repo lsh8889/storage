@@ -363,6 +363,51 @@
     color: var(--text-sub);
   }
 
+  /* 거래 내역 페이지네이션 */
+  .trade-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .page-size-sel {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .pager {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .pager-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 9px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .pager-btn:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+  .pager-info {
+    font-size: 12.5px;
+    color: var(--text-sub);
+    font-weight: 700;
+  }
+
   /* 거래 내역 */
   .trade-row {
     background: var(--surface);
@@ -474,9 +519,10 @@
   <div class="chart-head">
     <span id="chartRangeLabel" style="font-size:14.5px;font-weight:800;">수익률 추이</span>
     <div class="period-tabs">
-      <button class="p-tab active" data-days="0" onclick="setPeriod(0, this)">전체</button>
-      <button class="p-tab" data-days="7" onclick="setPeriod(7, this)">7일</button>
-      <button class="p-tab" data-days="3" onclick="setPeriod(3, this)">3일</button>
+      <button class="p-tab active" data-mode="all" onclick="setPeriod('all', this)">전체</button>
+      <button class="p-tab" data-mode="month" onclick="setPeriod('month', this)">월별</button>
+      <button class="p-tab" data-mode="7d" onclick="setPeriod('7d', this)">7일</button>
+      <button class="p-tab" data-mode="3d" onclick="setPeriod('3d', this)">3일</button>
     </div>
   </div>
   <div class="chart-wrap">
@@ -509,9 +555,22 @@
 <!-- 거래 내역 목록 -->
 <div class="sec-title">
   <span id="tradeSecTitle">📜 청산 거래내역</span>
-  <span style="font-size:12.5px;color:var(--text-sub);" id="tradeCountTxt">0건</span>
+  <div class="trade-controls">
+    <span style="font-size:12.5px;color:var(--text-sub);" id="tradeCountTxt">0건</span>
+    <select id="pageSizeSel" class="page-size-sel" onchange="changePageSize(this.value)">
+      <option value="10">10개씩</option>
+      <option value="30" selected>30개씩</option>
+      <option value="50">50개씩</option>
+      <option value="100">100개씩</option>
+    </select>
+  </div>
 </div>
 <div class="pos-list" id="tradeList"></div>
+<div class="pager" id="tradePager" style="display:none;">
+  <button class="pager-btn" id="btnPrevPage" onclick="movePage(-1)">◀ 이전</button>
+  <span class="pager-info mono" id="pagerInfo">1 / 1</span>
+  <button class="pager-btn" id="btnNextPage" onclick="movePage(1)">다음 ▶</button>
+</div>
 
 <footer>
   <div id="footerMeta">동기화 시간: 불러오는 중...</div>
@@ -521,10 +580,12 @@
 let CURRENT_DATA = null;
 let SELECTED_EX = 'okx';
 let SELECTED_STRAT = 'three_x'; // 'three_x' | 'one_x'
-let ACTIVE_DAYS = 0;
+let PERIOD_MODE = 'all'; // 'all' | 'month' | '7d' | '3d'
 let CAL_YEAR = 2026;
 let CAL_MONTH = 12;
 let SELECTED_DATE_KEY = null;
+let TRADE_PAGE = 1;
+let PAGE_SIZE = 30;
 
 function fmtU1(v, sign = false) {
   if (v === null || v === undefined) return '-';
@@ -570,8 +631,9 @@ function switchStrategy(st) {
   render();
 }
 
-function setPeriod(days, el) {
-  ACTIVE_DAYS = days;
+function setPeriod(mode, el) {
+  PERIOD_MODE = mode;
+  TRADE_PAGE = 1;
   document.querySelectorAll('.p-tab').forEach(b => b.classList.remove('active'));
   el.classList.add('active');
   renderChartAndCal();
@@ -582,11 +644,24 @@ function shiftCal(delta) {
   if (CAL_MONTH < 1) { CAL_MONTH = 12; CAL_YEAR -= 1; }
   if (CAL_MONTH > 12) { CAL_MONTH = 1; CAL_YEAR += 1; }
   SELECTED_DATE_KEY = null;
+  TRADE_PAGE = 1;
   renderChartAndCal();
 }
 
 function selectCalDate(key) {
   SELECTED_DATE_KEY = (SELECTED_DATE_KEY === key) ? null : key;
+  TRADE_PAGE = 1;
+  renderChartAndCal();
+}
+
+function changePageSize(val) {
+  PAGE_SIZE = parseInt(val, 10) || 30;
+  TRADE_PAGE = 1;
+  renderChartAndCal();
+}
+
+function movePage(delta) {
+  TRADE_PAGE += delta;
   renderChartAndCal();
 }
 
@@ -686,8 +761,23 @@ function renderChartAndCal() {
 
   const stratName = SELECTED_STRAT === 'three_x' ? '🎯 3배 유지 가정' : '🤖 1배 페이퍼';
   const nowSec = Date.now() / 1000;
-  let pts = ACTIVE_DAYS > 0 ? allHist.filter(h => h.ts >= nowSec - ACTIVE_DAYS * 86400) : allHist.slice();
-  if (pts.length === 0 && allHist.length > 0) pts = allHist.slice(-2);
+  const monthPrefix = `${CAL_YEAR}-${String(CAL_MONTH).padStart(2, '0')}-`;
+  let pts = [];
+  let rangeLabel = '전체';
+  if (PERIOD_MODE === 'month') {
+    pts = allHist.filter(h => toKstDateKey(h.ts).startsWith(monthPrefix));
+    rangeLabel = `${CAL_YEAR}년 ${CAL_MONTH}월`;
+  } else if (PERIOD_MODE === '7d') {
+    pts = allHist.filter(h => h.ts >= nowSec - 7 * 86400);
+    rangeLabel = '7일';
+  } else if (PERIOD_MODE === '3d') {
+    pts = allHist.filter(h => h.ts >= nowSec - 3 * 86400);
+    rangeLabel = '3일';
+  } else {
+    pts = allHist.slice();
+    rangeLabel = '전체';
+  }
+  if (pts.length === 0 && allHist.length > 0 && PERIOD_MODE !== 'month') pts = allHist.slice(-2);
 
   const svg = document.getElementById('chartSvg');
   const tipEl = document.getElementById('chartTip');
@@ -771,11 +861,11 @@ function renderChartAndCal() {
 
     const diffU = pts[pts.length - 1].equity - pts[0].equity;
     const diffPct = (diffU / pts[0].equity * 100).toFixed(1);
-    document.getElementById('chartRangeLabel').textContent = `${stratName} · ${ACTIVE_DAYS ? ACTIVE_DAYS + '일' : '전체'} 추이 (${diffU >= 0 ? '+' : ''}${fmtU1(diffU)}U / ${diffPct >= 0 ? '+' : ''}${diffPct}%)`;
+    document.getElementById('chartRangeLabel').textContent = `${stratName} · ${rangeLabel} 추이 (${diffU >= 0 ? '+' : ''}${fmtU1(diffU)}U / ${diffPct >= 0 ? '+' : ''}${diffPct}%)`;
     document.getElementById('chartFooter').innerHTML = `<span>시작 ${fmtU1(pts[0].equity)} U</span><span>현재 ${fmtU1(pts[pts.length - 1].equity)} U</span>`;
   } else {
     svg.innerHTML = '';
-    document.getElementById('chartRangeLabel').textContent = `${stratName} · 데이터 부족`;
+    document.getElementById('chartRangeLabel').textContent = `${stratName} · ${rangeLabel} 데이터 부족`;
     document.getElementById('chartFooter').innerHTML = '<span>데이터 없음</span><span></span>';
   }
 
@@ -790,7 +880,6 @@ function renderChartAndCal() {
   });
 
   document.getElementById('calMonthLabel').textContent = `${CAL_YEAR}년 ${CAL_MONTH}월`;
-  const monthPrefix = `${CAL_YEAR}-${String(CAL_MONTH).padStart(2, '0')}-`;
   let monthSum = 0;
   Object.entries(dailyMap).forEach(([k, v]) => { if (k.startsWith(monthPrefix)) monthSum += v.pnl; });
   const mSumEl = document.getElementById('calMonthSum');
@@ -825,7 +914,7 @@ function renderChartAndCal() {
   }
   document.getElementById('calGrid').innerHTML = calHtml;
 
-  // 거래 내역
+  // 거래 내역 (페이지네이션 적용)
   let rev = (SELECTED_DATE_KEY ? allHist : pts).slice().reverse().filter(t => t.result !== '시작');
   if (SELECTED_DATE_KEY) {
     rev = rev.filter(t => toKstDateKey(t.ts) === SELECTED_DATE_KEY);
@@ -833,13 +922,29 @@ function renderChartAndCal() {
   } else {
     document.getElementById('tradeSecTitle').textContent = `📜 ${stratName} 청산 거래내역`;
   }
-  document.getElementById('tradeCountTxt').textContent = `${rev.length}건`;
+  document.getElementById('tradeCountTxt').textContent = `총 ${rev.length}건`;
+
+  const totalPages = Math.max(1, Math.ceil(rev.length / PAGE_SIZE));
+  if (TRADE_PAGE > totalPages) TRADE_PAGE = totalPages;
+  if (TRADE_PAGE < 1) TRADE_PAGE = 1;
+  const startIdx = (TRADE_PAGE - 1) * PAGE_SIZE;
+  const pagedRev = rev.slice(startIdx, startIdx + PAGE_SIZE);
+
+  const pagerEl = document.getElementById('tradePager');
+  if (rev.length > 0 && totalPages > 1) {
+    pagerEl.style.display = 'flex';
+    document.getElementById('pagerInfo').textContent = `${TRADE_PAGE} / ${totalPages}`;
+    document.getElementById('btnPrevPage').disabled = TRADE_PAGE <= 1;
+    document.getElementById('btnNextPage').disabled = TRADE_PAGE >= totalPages;
+  } else {
+    pagerEl.style.display = 'none';
+  }
 
   const tradeList = document.getElementById('tradeList');
-  if (rev.length === 0) {
+  if (pagedRev.length === 0) {
     tradeList.innerHTML = '<div class="empty-box">해당 기간 거래내역이 없습니다.</div>';
   } else {
-    tradeList.innerHTML = rev.map(t => {
+    tradeList.innerHTML = pagedRev.map(t => {
       const isWin = t.pnl >= 0;
       const bCls = t.result === '익절' ? 'badge-win' : 'badge-loss';
       const fundStr = t.funding ? ` · 펀딩 ${fmtU1(t.funding, true)}` : '';
