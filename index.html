@@ -46,7 +46,7 @@
     background: var(--bg);
     color: var(--text);
     line-height: 1.5;
-    padding: 16px 14px 40px;
+    padding: 16px 14px 48px;
     max-width: 860px;
     margin: 0 auto;
   }
@@ -61,8 +61,8 @@
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    margin-bottom: 16px;
-    padding-bottom: 14px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
     border-bottom: 1px solid var(--border);
   }
   .h-title {
@@ -105,13 +105,13 @@
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 8px;
-    margin-bottom: 16px;
+    margin-bottom: 14px;
   }
   .ex-tab {
     background: var(--surface);
     border: 1.5px solid var(--border);
     border-radius: 14px;
-    padding: 10px 8px;
+    padding: 10px 6px;
     text-align: center;
     cursor: pointer;
     transition: all 0.15s;
@@ -129,8 +129,8 @@
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 16px;
-    padding: 14px 16px;
-    margin-bottom: 18px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -138,9 +138,9 @@
     gap: 10px;
   }
   .api-info { display: flex; align-items: center; gap: 10px; }
-  .api-icon { font-size: 26px; }
-  .api-title { font-size: 15px; font-weight: 800; }
-  .api-desc { font-size: 12.5px; color: var(--text-sub); }
+  .api-icon { font-size: 24px; }
+  .api-title { font-size: 14.5px; font-weight: 800; }
+  .api-desc { font-size: 12px; color: var(--text-sub); }
   .api-badge {
     padding: 4px 10px;
     border-radius: 8px;
@@ -156,39 +156,163 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 12px;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
   }
   @media (max-width: 600px) {
     .cards-grid { grid-template-columns: 1fr; }
   }
   .card {
     background: var(--surface);
-    border: 1px solid var(--border);
+    border: 1.5px solid var(--border);
     border-radius: 16px;
     padding: 16px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .card:hover { border-color: var(--accent); }
+  .card.active {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent-bg);
   }
   .card-head {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
   }
-  .card-title { font-size: 15px; font-weight: 800; color: var(--text-sub); }
-  .card-badge {
-    font-size: 11.5px;
-    font-weight: 800;
-    padding: 3px 8px;
-    border-radius: 999px;
-  }
+  .card-title { font-size: 15px; font-weight: 800; color: var(--text); }
   .stat-main {
     font-size: 24px;
     font-weight: 900;
     margin-bottom: 4px;
   }
-  .stat-sub { font-size: 13px; color: var(--text-sub); }
+  .stat-sub { font-size: 12.5px; color: var(--text-sub); }
   .stat-sub strong { color: var(--text); }
+  .card-hint {
+    font-size: 11.5px;
+    color: var(--accent);
+    font-weight: 700;
+    margin-top: 8px;
+    text-align: right;
+  }
 
-  /* 포지션 섹션 */
+  /* 차트 카드 */
+  .chart-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  .chart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .period-tabs { display: flex; gap: 5px; }
+  .p-tab {
+    border: 1px solid var(--border);
+    background: var(--surface-sub);
+    color: var(--text-sub);
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .p-tab.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .chart-wrap { position: relative; }
+  .chart-svg { width: 100%; height: 200px; display: block; touch-action: none; }
+  .chart-tip {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(15, 23, 42, 0.94);
+    color: #f8fafc;
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-size: 12px;
+    pointer-events: none;
+    white-space: nowrap;
+    display: none;
+    z-index: 5;
+  }
+  .chart-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--text-sub);
+    margin-top: 8px;
+  }
+
+  /* 일자별 손익 캘린더 */
+  .cal-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 18px;
+  }
+  .cal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .cal-nav { display: flex; align-items: center; gap: 8px; }
+  .cal-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-sub);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+  }
+  .cal-dow {
+    text-align: center;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-sub);
+    padding-bottom: 4px;
+  }
+  .cal-cell {
+    min-height: 52px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: var(--surface-sub);
+    padding: 5px 3px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: all 0.12s;
+  }
+  .cal-cell.empty { border-color: transparent; background: transparent; cursor: default; }
+  .cal-cell.pos { background: var(--green-bg); border-color: rgba(34, 197, 94, 0.35); }
+  .cal-cell.neg { background: var(--red-bg); border-color: rgba(239, 68, 68, 0.35); }
+  .cal-cell.selected { border: 2px solid var(--accent); transform: scale(1.02); }
+  .cal-day { font-size: 11px; color: var(--text-sub); font-weight: 700; }
+  .cal-pnl { font-size: 10.5px; font-weight: 800; line-height: 1.15; }
+  .cal-pnl.up { color: var(--green); }
+  .cal-pnl.dn { color: var(--red); }
+  .cal-cnt { font-size: 9.5px; color: var(--text-sub); }
+
+  /* 섹션 공통 타이틀 */
   .sec-title {
     font-size: 16px;
     font-weight: 800;
@@ -197,68 +321,84 @@
     align-items: center;
     justify-content: space-between;
   }
+
+  /* 열린 포지션 카드 */
   .pos-list { display: flex; flex-direction: column; gap: 8px; }
-  .pos-item {
+  .pos-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 14px;
     padding: 12px 14px;
+  }
+  .pos-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 10px;
+    margin-bottom: 6px;
   }
-  .pos-item.plus { border-left: 4px solid var(--green); }
-  .pos-item.minus { border-left: 4px solid var(--red); }
-  .pos-sym { font-size: 16px; font-weight: 800; }
-  .pos-detail { font-size: 12px; color: var(--text-sub); margin-top: 2px; }
-  .pos-right { text-align: right; }
-  .pos-pnl { font-size: 16px; font-weight: 900; }
-  .pos-pnl.p-plus { color: var(--green); }
-  .pos-pnl.p-minus { color: var(--red); }
-
-  /* 거래 내역 테이블 */
-  .hist-table-wrap {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    overflow-x: auto;
-    margin-top: 10px;
+  .pos-name {
+    font-size: 15px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 6px;
   }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 13px;
-    text-align: left;
-  }
-  th, td {
-    padding: 10px 14px;
-    border-bottom: 1px solid var(--border);
-  }
-  th {
-    background: var(--surface-sub);
-    color: var(--text-sub);
-    font-weight: 700;
-    white-space: nowrap;
-  }
-  tr:last-child td { border-bottom: none; }
-  .badge-win { background: var(--green-bg); color: var(--green); padding: 2px 6px; border-radius: 6px; font-weight: 800; }
-  .badge-loss { background: var(--red-bg); color: var(--red); padding: 2px 6px; border-radius: 6px; font-weight: 800; }
-
-  footer {
-    text-align: center;
-    margin-top: 28px;
+  .pos-pnl { font-size: 15px; font-weight: 800; text-align: right; }
+  .pos-pnl.up { color: var(--green); }
+  .pos-pnl.dn { color: var(--red); }
+  .pos-sub {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 12px;
     font-size: 12px;
     color: var(--text-sub);
   }
+  .pos-targets {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--text-sub);
+  }
+
+  /* 거래 내역 */
+  .trade-row {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 11px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .trade-sym { font-size: 14.5px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
+  .trade-dt { font-size: 11.5px; color: var(--text-sub); margin-top: 2px; }
+  .trade-right { text-align: right; }
+  .trade-pnl { font-size: 14.5px; font-weight: 800; }
+  .trade-pnl.up { color: var(--green); }
+  .trade-pnl.dn { color: var(--red); }
+  .trade-eq { font-size: 11.5px; color: var(--text-sub); margin-top: 2px; }
+  .badge-win { background: var(--green-bg); color: var(--green); padding: 2px 7px; border-radius: 6px; font-size: 11.5px; font-weight: 800; }
+  .badge-loss { background: var(--red-bg); color: var(--red); padding: 2px 7px; border-radius: 6px; font-size: 11.5px; font-weight: 800; }
+
   .empty-box {
     text-align: center;
-    padding: 30px;
+    padding: 28px;
     background: var(--surface);
     border: 1px dashed var(--border);
     border-radius: 14px;
     color: var(--text-sub);
-    font-size: 14px;
+    font-size: 13.5px;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 32px;
+    font-size: 12px;
+    color: var(--text-sub);
   }
 </style>
 </head>
@@ -269,7 +409,7 @@
     <span>📊</span> 숏 트레이딩 통합 현황 보드
   </div>
   <div class="h-meta">
-    <div class="btc-pill mono" id="btcPill">BTC: 로딩 중...</div>
+    <div class="btc-tag mono" id="btcPill">BTC: 로딩 중...</div>
     <button class="btn-ref" id="btnRef" onclick="loadStatus()">↻ 새로고침</button>
   </div>
 </header>
@@ -294,7 +434,7 @@
   </div>
 </div>
 
-<!-- 선택된 거래소 API 키 만료 관리 카드 -->
+<!-- API 키 만료 관리 카드 -->
 <div class="api-card" id="apiCard">
   <div class="api-info">
     <div class="api-icon">🔑</div>
@@ -306,53 +446,72 @@
   <div id="apiBadgeBox"></div>
 </div>
 
-<!-- 3배 & 1배 전략 요약 카드 -->
+<!-- 3배 & 1배 전략 요약 카드 (클릭 시 아래 그래프·달력 모드 전환) -->
 <div class="cards-grid">
-  <div class="card">
+  <div class="card active" id="card3x" onclick="switchStrategy('three_x')">
     <div class="card-head">
       <span class="card-title">🎯 3배 알트 숏 (격리)</span>
-      <span class="card-badge mono" id="badge3x" style="background:var(--accent-bg);color:var(--accent);">원금 1,067.57 U</span>
+      <span class="mono" id="badge3x" style="font-size:11.5px;font-weight:700;color:var(--text-sub);">원금 1,067.57 U</span>
     </div>
     <div class="stat-main mono" id="equity3x">0.00 USDT</div>
     <div class="stat-sub" id="sub3x">확정 0.0 U · 0승 0패</div>
+    <div class="card-hint">그래프 · 달력 선택됨 ›</div>
   </div>
 
-  <div class="card">
+  <div class="card" id="card1x" onclick="switchStrategy('one_x')">
     <div class="card-head">
       <span class="card-title">🤖 1배 페이퍼 숏</span>
-      <span class="card-badge mono" id="badge1x" style="background:var(--surface-sub);color:var(--text-sub);">원금 1,000 U</span>
+      <span class="mono" id="badge1x" style="font-size:11.5px;font-weight:700;color:var(--text-sub);">원금 1,000 U</span>
     </div>
     <div class="stat-main mono" id="equity1x">0.00 USDT</div>
     <div class="stat-sub" id="sub1x">확정 0.0 U · 0승 0패</div>
+    <div class="card-hint">클릭하여 전환 ›</div>
   </div>
 </div>
 
-<!-- 열려 있는 포지션 -->
+<!-- 수익률 추이 그래프 -->
+<div class="chart-card">
+  <div class="chart-head">
+    <span id="chartRangeLabel" style="font-size:14.5px;font-weight:800;">수익률 추이</span>
+    <div class="period-tabs">
+      <button class="p-tab active" data-days="0" onclick="setPeriod(0, this)">전체</button>
+      <button class="p-tab" data-days="7" onclick="setPeriod(7, this)">7일</button>
+      <button class="p-tab" data-days="3" onclick="setPeriod(3, this)">3일</button>
+    </div>
+  </div>
+  <div class="chart-wrap">
+    <div id="chartTip" class="chart-tip mono"></div>
+    <svg id="chartSvg" class="chart-svg" viewBox="0 0 360 200" preserveAspectRatio="none"></svg>
+  </div>
+  <div class="chart-footer mono" id="chartFooter"></div>
+</div>
+
+<!-- 일자별 손익 캘린더 -->
+<div class="cal-card">
+  <div class="cal-head">
+    <div class="cal-nav">
+      <button class="cal-btn" onclick="shiftCal(-1)">◀</button>
+      <span id="calMonthLabel" style="font-size:14px;font-weight:800;">2026년 12월</span>
+      <button class="cal-btn" onclick="shiftCal(1)">▶</button>
+    </div>
+    <span id="calMonthSum" class="mono" style="font-size:13px;font-weight:800;">-</span>
+  </div>
+  <div id="calGrid" class="cal-grid"></div>
+</div>
+
+<!-- 현재 열려 있는 숏 포지션 -->
 <div class="sec-title">
   <span>⚡ 현재 열려 있는 숏 포지션</span>
-  <span style="font-size:12px;color:var(--text-sub);" id="posCountTxt">0건</span>
+  <span style="font-size:12.5px;color:var(--text-sub);" id="posCountTxt">0건</span>
 </div>
 <div class="pos-list" id="posList"></div>
 
-<!-- 최근 3배 청산 내역 -->
+<!-- 거래 내역 목록 -->
 <div class="sec-title">
-  <span>📜 최근 청산 및 익절 내역</span>
+  <span id="tradeSecTitle">📜 청산 거래내역</span>
+  <span style="font-size:12.5px;color:var(--text-sub);" id="tradeCountTxt">0건</span>
 </div>
-<div class="hist-table-wrap">
-  <table>
-    <thead>
-      <tr>
-        <th>종목</th>
-        <th>전략</th>
-        <th>진입가 → 청산가</th>
-        <th>손익(USDT)</th>
-        <th>결과</th>
-        <th>청산시각</th>
-      </tr>
-    </thead>
-    <tbody id="histBody"></tbody>
-  </table>
-</div>
+<div class="pos-list" id="tradeList"></div>
 
 <footer>
   <div id="footerMeta">동기화 시간: 불러오는 중...</div>
@@ -361,6 +520,21 @@
 <script>
 let CURRENT_DATA = null;
 let SELECTED_EX = 'okx';
+let SELECTED_STRAT = 'three_x'; // 'three_x' | 'one_x'
+let ACTIVE_DAYS = 0;
+let CAL_YEAR = 2026;
+let CAL_MONTH = 12;
+let SELECTED_DATE_KEY = null;
+
+function fmtU1(v, sign = false) {
+  if (v === null || v === undefined) return '-';
+  const s = sign && v > 0 ? '+' : '';
+  return s + Number(v).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+}
+function toKstDateKey(ts) {
+  const d = new Date((ts + 9 * 3600) * 1000);
+  return d.toISOString().slice(0, 10);
+}
 
 async function loadStatus() {
   const btn = document.getElementById('btnRef');
@@ -379,10 +553,41 @@ async function loadStatus() {
 
 function switchEx(ex) {
   SELECTED_EX = ex;
+  SELECTED_DATE_KEY = null;
   document.querySelectorAll('.ex-tab').forEach(el => {
     el.classList.toggle('active', el.dataset.ex === ex);
   });
   render();
+}
+
+function switchStrategy(st) {
+  SELECTED_STRAT = st;
+  SELECTED_DATE_KEY = null;
+  document.getElementById('card3x').classList.toggle('active', st === 'three_x');
+  document.getElementById('card1x').classList.toggle('active', st === 'one_x');
+  document.querySelector('#card3x .card-hint').textContent = st === 'three_x' ? '그래프 · 달력 선택됨 ›' : '클릭하여 전환 ›';
+  document.querySelector('#card1x .card-hint').textContent = st === 'one_x' ? '그래프 · 달력 선택됨 ›' : '클릭하여 전환 ›';
+  render();
+}
+
+function setPeriod(days, el) {
+  ACTIVE_DAYS = days;
+  document.querySelectorAll('.p-tab').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  renderChartAndCal();
+}
+
+function shiftCal(delta) {
+  CAL_MONTH += delta;
+  if (CAL_MONTH < 1) { CAL_MONTH = 12; CAL_YEAR -= 1; }
+  if (CAL_MONTH > 12) { CAL_MONTH = 1; CAL_YEAR += 1; }
+  SELECTED_DATE_KEY = null;
+  renderChartAndCal();
+}
+
+function selectCalDate(key) {
+  SELECTED_DATE_KEY = (SELECTED_DATE_KEY === key) ? null : key;
+  renderChartAndCal();
 }
 
 function render() {
@@ -445,50 +650,217 @@ function render() {
     pList.innerHTML = `<div class="empty-box">${exData.name}에 열려 있는 숏 포지션이 없습니다.</div>`;
   } else {
     allPos.forEach(p => {
-      const isPlus = (p.pnl || 0) >= 0;
+      const isPlus = (p.unrealized || p.pnl || 0) >= 0;
       const el = document.createElement('div');
-      el.className = 'pos-item ' + (isPlus ? 'plus' : 'minus');
+      el.className = 'pos-card';
       el.innerHTML = `
-        <div>
-          <div class="pos-sym">${p.symbol} <span style="font-size:12px;color:var(--text-sub);">[${p.st.toUpperCase()}]</span></div>
-          <div class="pos-detail">진입 $${p.entry_px} · 현재 $${p.now_px || '-'} · 펀비 ${(p.funding_fee||0).toFixed(2)}U</div>
+        <div class="pos-top">
+          <div class="pos-name">
+            <span>${p.symbol}</span>
+            <span style="font-size:11px;background:var(--surface-sub);padding:2px 7px;border-radius:6px;border:1px solid var(--border);">${p.st.toUpperCase()} · ${p.legs||1}다리</span>
+          </div>
+          <div class="pos-pnl mono ${isPlus ? 'up' : 'dn'}">
+            ${isPlus ? '+' : ''}${((p.pnl_pct_3x !== undefined ? p.pnl_pct_3x : p.pnl_pct) || 0).toFixed(1)}% (${fmtU1(p.unrealized, true)} U)
+          </div>
         </div>
-        <div class="pos-right">
-          <div class="pos-pnl mono ${isPlus ? 'p-plus' : 'p-minus'}">${isPlus ? '+' : ''}${(p.pnl||0).toFixed(2)} U</div>
-          <div class="pos-detail mono">${p.roe_pct ? (p.roe_pct >= 0 ? '+' : '') + p.roe_pct.toFixed(1) + '%' : ''}</div>
+        <div class="pos-sub mono">
+          <span>진입 ${p.opened_at || '-'}</span>
+          <span>평단 $${p.avg_entry || p.entry_px || '-'}</span>
+          <span>현재 $${p.now_px || '-'}</span>
         </div>
       `;
       pList.appendChild(el);
     });
   }
 
-  // 거래 내역
-  const hBody = document.getElementById('histBody');
-  hBody.textContent = '';
-  const hist = t3.history || t3.closed_recent || [];
-  if (hist.length === 0) {
-    hBody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--text-sub);padding:24px;">청산 내역이 없습니다.</td></tr>`;
+  renderChartAndCal();
+
+  document.getElementById('footerMeta').textContent = `최근 데이터 동기화 시각: ${CURRENT_DATA.updated_at || '-'}`;
+}
+
+function renderChartAndCal() {
+  const exData = (CURRENT_DATA.exchanges || {})[SELECTED_EX] || {};
+  const stats = exData.stats || {};
+  const info = stats[SELECTED_STRAT] || {};
+  const allHist = info.history || [];
+
+  const stratName = SELECTED_STRAT === 'three_x' ? '🎯 3배 유지 가정' : '🤖 1배 페이퍼';
+  const nowSec = Date.now() / 1000;
+  let pts = ACTIVE_DAYS > 0 ? allHist.filter(h => h.ts >= nowSec - ACTIVE_DAYS * 86400) : allHist.slice();
+  if (pts.length === 0 && allHist.length > 0) pts = allHist.slice(-2);
+
+  const svg = document.getElementById('chartSvg');
+  const tipEl = document.getElementById('chartTip');
+  tipEl.style.display = 'none';
+
+  if (pts.length >= 2) {
+    const W = 360, H = 200, padL = 48, padR = 16, padT = 24, padB = 26;
+    const eqs = pts.map(s => s.equity);
+    let minEq = Math.min(...eqs), maxEq = Math.max(...eqs);
+    if (maxEq - minEq < 20) { minEq -= 10; maxEq += 10; }
+    const padRange = (maxEq - minEq) * 0.08;
+    minEq -= padRange; maxEq += padRange;
+
+    const xAt = i => padL + (i / (pts.length - 1)) * (W - padL - padR);
+    const yAt = v => padT + (1 - (v - minEq) / (maxEq - minEq)) * (H - padT - padB);
+
+    const coords = pts.map((s, i) => [xAt(i), yAt(s.equity)]);
+    const poly = coords.map(c => c[0].toFixed(1) + ',' + c[1].toFixed(1)).join(' ');
+    const area = `${coords[0][0].toFixed(1)},${H - padB} ${poly} ${coords[coords.length - 1][0].toFixed(1)},${H - padB}`;
+    const lastC = coords[coords.length - 1];
+    const upColor = pts[pts.length - 1].equity >= pts[0].equity ? '#22c55e' : '#ef4444';
+
+    const midEq = (minEq + maxEq) / 2;
+    const ticks = [maxEq, midEq, minEq];
+    const gridHtml = ticks.map(tv => {
+      const y = yAt(tv).toFixed(1);
+      return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--border)" stroke-dasharray="3 3"/>
+              <text x="${padL - 6}" y="${Number(y) + 3.5}" text-anchor="end" font-size="9.5" fill="var(--text-sub)" class="mono">${Math.round(tv).toLocaleString()}U</text>`;
+    }).join('');
+
+    const midIdx = Math.floor(pts.length / 2);
+    const xLabels = `
+      <text x="${padL}" y="${H - 6}" text-anchor="start" font-size="9" fill="var(--text-sub)" class="mono">${pts[0].dt.slice(0,5)}</text>
+      <text x="${xAt(midIdx).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="9" fill="var(--text-sub)" class="mono">${pts[midIdx].dt.slice(0,5)}</text>
+      <text x="${W - padR}" y="${H - 6}" text-anchor="end" font-size="9" fill="var(--text-sub)" class="mono">${pts[pts.length - 1].dt.slice(0,5)}</text>
+    `;
+
+    const endLabel = `${Math.round(pts[pts.length - 1].equity).toLocaleString()}U`;
+    const endAnchor = lastC[0] > W - 65 ? 'end' : 'middle';
+    const dotsHtml = coords.map((c, idx) =>
+      `<circle cx="${c[0].toFixed(1)}" cy="${c[1].toFixed(1)}" r="${idx === coords.length - 1 ? 4 : 2}" fill="${upColor}"/>`
+    ).join('');
+
+    svg.innerHTML = `
+      <defs>
+        <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="${upColor}" stop-opacity="0.32"/>
+          <stop offset="100%" stop-color="${upColor}" stop-opacity="0.02"/>
+        </linearGradient>
+      </defs>
+      ${gridHtml}
+      ${xLabels}
+      <polygon points="${area}" fill="url(#cg)"/>
+      <polyline points="${poly}" fill="none" stroke="${upColor}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      ${dotsHtml}
+      <text x="${lastC[0].toFixed(1)}" y="${Math.max(12, lastC[1] - 8).toFixed(1)}" text-anchor="${endAnchor}" font-size="11" font-weight="900" fill="${upColor}" class="mono">${endLabel}</text>
+      <line id="chartHoverLine" x1="0" y1="${padT}" x2="0" y2="${H - padB}" stroke="var(--accent)" stroke-width="1" stroke-dasharray="2 2" style="display:none"/>
+    `;
+
+    const showAtClientX = (clientX) => {
+      const rect = svg.getBoundingClientRect();
+      const relX = ((clientX - rect.left) / rect.width) * W;
+      let bestI = 0, bestDist = Infinity;
+      coords.forEach((c, idx) => {
+        const d = Math.abs(c[0] - relX);
+        if (d < bestDist) { bestDist = d; bestI = idx; }
+      });
+      const pt = pts[bestI];
+      const hl = document.getElementById('chartHoverLine');
+      if (hl) {
+        hl.setAttribute('x1', coords[bestI][0].toFixed(1));
+        hl.setAttribute('x2', coords[bestI][0].toFixed(1));
+        hl.style.display = 'block';
+      }
+      const pnlStr = pt.result === '시작' ? '시작' : `${pt.symbol} ${fmtU1(pt.pnl, true)}U`;
+      tipEl.textContent = `${pt.dt} · ${fmtU1(pt.equity)} U (${pnlStr})`;
+      tipEl.style.display = 'block';
+    };
+    svg.onpointerdown = e => showAtClientX(e.clientX);
+    svg.onpointermove = e => { if (e.buttons || e.pointerType === 'touch') showAtClientX(e.clientX); };
+
+    const diffU = pts[pts.length - 1].equity - pts[0].equity;
+    const diffPct = (diffU / pts[0].equity * 100).toFixed(1);
+    document.getElementById('chartRangeLabel').textContent = `${stratName} · ${ACTIVE_DAYS ? ACTIVE_DAYS + '일' : '전체'} 추이 (${diffU >= 0 ? '+' : ''}${fmtU1(diffU)}U / ${diffPct >= 0 ? '+' : ''}${diffPct}%)`;
+    document.getElementById('chartFooter').innerHTML = `<span>시작 ${fmtU1(pts[0].equity)} U</span><span>현재 ${fmtU1(pts[pts.length - 1].equity)} U</span>`;
   } else {
-    hist.slice(0, 15).forEach(h => {
-      const isWin = (h.pnl || 0) > 0;
-      const tr = document.createElement('tr');
-      tr.innerHTML = `
-        <td class="mono" style="font-weight:700;">${h.symbol}</td>
-        <td><span style="font-size:11px;background:var(--surface-sub);padding:2px 6px;border-radius:4px;">3배</span></td>
-        <td class="mono">$${h.entry_px || '-'} → $${h.exit_px || '-'}</td>
-        <td class="mono" style="font-weight:800;color:${isWin ? 'var(--green)' : 'var(--red)'};">${isWin ? '+' : ''}${(h.pnl||0).toFixed(2)}</td>
-        <td><span class="${isWin ? 'badge-win' : 'badge-loss'}">${isWin ? '익절' : '손절'}</span></td>
-        <td class="mono" style="font-size:12px;color:var(--text-sub);">${h.closed_at || '-'}</td>
-      `;
-      hBody.appendChild(tr);
-    });
+    svg.innerHTML = '';
+    document.getElementById('chartRangeLabel').textContent = `${stratName} · 데이터 부족`;
+    document.getElementById('chartFooter').innerHTML = '<span>데이터 없음</span><span></span>';
   }
 
-  document.getElementById('footerMeta').textContent = `최근 데이터 생성 시각: ${CURRENT_DATA.updated_at || '-'}`;
+  // 일자별 손익 캘린더
+  const dailyMap = {};
+  allHist.forEach(t => {
+    if (t.result === '시작') return;
+    const key = toKstDateKey(t.ts);
+    if (!dailyMap[key]) dailyMap[key] = { pnl: 0, cnt: 0 };
+    dailyMap[key].pnl += t.pnl;
+    dailyMap[key].cnt += 1;
+  });
+
+  document.getElementById('calMonthLabel').textContent = `${CAL_YEAR}년 ${CAL_MONTH}월`;
+  const monthPrefix = `${CAL_YEAR}-${String(CAL_MONTH).padStart(2, '0')}-`;
+  let monthSum = 0;
+  Object.entries(dailyMap).forEach(([k, v]) => { if (k.startsWith(monthPrefix)) monthSum += v.pnl; });
+  const mSumEl = document.getElementById('calMonthSum');
+  mSumEl.textContent = `월 합계 ${fmtU1(monthSum, true)} U`;
+  mSumEl.style.color = monthSum >= 0 ? 'var(--green)' : 'var(--red)';
+
+  const firstDow = new Date(Date.UTC(CAL_YEAR, CAL_MONTH - 1, 1)).getUTCDay();
+  const daysInMonth = new Date(Date.UTC(CAL_YEAR, CAL_MONTH, 0)).getUTCDate();
+  const dows = ['일', '월', '화', '수', '목', '금', '토'];
+  let calHtml = dows.map(d => `<div class="cal-dow">${d}</div>`).join('');
+  for (let i = 0; i < firstDow; i++) calHtml += '<div class="cal-cell empty"></div>';
+  for (let day = 1; day <= daysInMonth; day++) {
+    const key = `${CAL_YEAR}-${String(CAL_MONTH).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+    const infoDay = dailyMap[key];
+    const selCls = SELECTED_DATE_KEY === key ? ' selected' : '';
+    if (infoDay) {
+      const cls = infoDay.pnl >= 0 ? 'pos' : 'neg';
+      const pCls = infoDay.pnl >= 0 ? 'up' : 'dn';
+      const pTxt = (infoDay.pnl >= 0 ? '+' : '') + infoDay.pnl.toFixed(1);
+      calHtml += `<div class="cal-cell ${cls}${selCls}" onclick="selectCalDate('${key}')">
+        <span class="cal-day">${day}</span>
+        <span class="cal-pnl ${pCls} mono">${pTxt}</span>
+        <span class="cal-cnt">${infoDay.cnt}건</span>
+      </div>`;
+    } else {
+      calHtml += `<div class="cal-cell${selCls}" onclick="selectCalDate('${key}')">
+        <span class="cal-day">${day}</span>
+        <span class="cal-pnl" style="color:var(--text-sub)">-</span>
+        <span class="cal-cnt"></span>
+      </div>`;
+    }
+  }
+  document.getElementById('calGrid').innerHTML = calHtml;
+
+  // 거래 내역
+  let rev = (SELECTED_DATE_KEY ? allHist : pts).slice().reverse().filter(t => t.result !== '시작');
+  if (SELECTED_DATE_KEY) {
+    rev = rev.filter(t => toKstDateKey(t.ts) === SELECTED_DATE_KEY);
+    document.getElementById('tradeSecTitle').textContent = `📜 ${SELECTED_DATE_KEY.slice(5)} 청산 거래내역`;
+  } else {
+    document.getElementById('tradeSecTitle').textContent = `📜 ${stratName} 청산 거래내역`;
+  }
+  document.getElementById('tradeCountTxt').textContent = `${rev.length}건`;
+
+  const tradeList = document.getElementById('tradeList');
+  if (rev.length === 0) {
+    tradeList.innerHTML = '<div class="empty-box">해당 기간 거래내역이 없습니다.</div>';
+  } else {
+    tradeList.innerHTML = rev.map(t => {
+      const isWin = t.pnl >= 0;
+      const bCls = t.result === '익절' ? 'badge-win' : 'badge-loss';
+      const fundStr = t.funding ? ` · 펀딩 ${fmtU1(t.funding, true)}` : '';
+      return `<div class="trade-row">
+        <div>
+          <div class="trade-sym">
+            <span>${t.symbol}</span>
+            <span class="${bCls}">${t.result}</span>
+          </div>
+          <div class="trade-dt mono">${t.dt} · ${t.legs||1}다리${fundStr}</div>
+        </div>
+        <div class="trade-right mono">
+          <div class="trade-pnl ${isWin ? 'up' : 'dn'}">${fmtU1(t.pnl, true)} U</div>
+          <div class="trade-eq">잔고 ${fmtU1(t.equity)} U</div>
+        </div>
+      </div>`;
+    }).join('');
+  }
 }
 
 loadStatus();
-// 30초마다 자동 시세 새로고침
 setInterval(loadStatus, 30000);
 </script>
 </body>
