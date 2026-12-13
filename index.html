@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>숏 트레이딩 통합 현황 보드</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --surface: #131a26;
+    --surface-sub: #1a2332;
+    --border: #232f42;
+    --text: #f1f5f9;
+    --text-sub: #94a3b8;
+    --accent: #3b82f6;
+    --accent-bg: rgba(59, 130, 246, 0.15);
+    --green: #22c55e;
+    --green-bg: rgba(34, 197, 94, 0.15);
+    --red: #ef4444;
+    --red-bg: rgba(239, 68, 68, 0.15);
+    --amber: #f59e0b;
+    --amber-bg: rgba(245, 158, 11, 0.15);
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-sub: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-sub: #64748b;
+      --accent: #2563eb;
+      --accent-bg: #e0f2fe;
+      --green: #16a34a;
+      --green-bg: #dcfce7;
+      --red: #dc2626;
+      --red-bg: #fee2e2;
+      --amber: #d97706;
+      --amber-bg: #fef3c7;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding: 16px 14px 40px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .h-title {
+    font-size: 20px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .h-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+  }
+  .btc-tag {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-weight: 700;
+  }
+  .btn-ref {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .btn-ref:active { transform: scale(0.96); }
+
+  /* 4대 거래소 탭 */
+  .ex-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .ex-tab {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 10px 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .ex-tab.active {
+    border-color: var(--accent);
+    background: var(--accent-bg);
+  }
+  .ex-name { font-size: 15px; font-weight: 800; }
+  .ex-sub { font-size: 11px; color: var(--text-sub); margin-top: 2px; }
+  .ex-tab.active .ex-name { color: var(--accent); }
+
+  /* API 키 만료 배너 */
+  .api-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .api-info { display: flex; align-items: center; gap: 10px; }
+  .api-icon { font-size: 26px; }
+  .api-title { font-size: 15px; font-weight: 800; }
+  .api-desc { font-size: 12.5px; color: var(--text-sub); }
+  .api-badge {
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .api-badge.ok { background: var(--green-bg); color: var(--green); }
+  .api-badge.warn { background: var(--amber-bg); color: var(--amber); }
+  .api-badge.none { background: var(--surface-sub); color: var(--text-sub); border: 1px solid var(--border); }
+
+  /* 3배 / 1배 요약 카드 */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  @media (max-width: 600px) {
+    .cards-grid { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+  }
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .card-title { font-size: 15px; font-weight: 800; color: var(--text-sub); }
+  .card-badge {
+    font-size: 11.5px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 999px;
+  }
+  .stat-main {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 4px;
+  }
+  .stat-sub { font-size: 13px; color: var(--text-sub); }
+  .stat-sub strong { color: var(--text); }
+
+  /* 포지션 섹션 */
+  .sec-title {
+    font-size: 16px;
+    font-weight: 800;
+    margin: 22px 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .pos-list { display: flex; flex-direction: column; gap: 8px; }
+  .pos-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .pos-item.plus { border-left: 4px solid var(--green); }
+  .pos-item.minus { border-left: 4px solid var(--red); }
+  .pos-sym { font-size: 16px; font-weight: 800; }
+  .pos-detail { font-size: 12px; color: var(--text-sub); margin-top: 2px; }
+  .pos-right { text-align: right; }
+  .pos-pnl { font-size: 16px; font-weight: 900; }
+  .pos-pnl.p-plus { color: var(--green); }
+  .pos-pnl.p-minus { color: var(--red); }
+
+  /* 거래 내역 테이블 */
+  .hist-table-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow-x: auto;
+    margin-top: 10px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+  }
+  th, td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    background: var(--surface-sub);
+    color: var(--text-sub);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  tr:last-child td { border-bottom: none; }
+  .badge-win { background: var(--green-bg); color: var(--green); padding: 2px 6px; border-radius: 6px; font-weight: 800; }
+  .badge-loss { background: var(--red-bg); color: var(--red); padding: 2px 6px; border-radius: 6px; font-weight: 800; }
+
+  footer {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 12px;
+    color: var(--text-sub);
+  }
+  .empty-box {
+    text-align: center;
+    padding: 30px;
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: 14px;
+    color: var(--text-sub);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="h-title">
+    <span>📊</span> 숏 트레이딩 통합 현황 보드
+  </div>
+  <div class="h-meta">
+    <div class="btc-pill mono" id="btcPill">BTC: 로딩 중...</div>
+    <button class="btn-ref" id="btnRef" onclick="loadStatus()">↻ 새로고침</button>
+  </div>
+</header>
+
+<!-- 4대 거래소 탭 -->
+<div class="ex-tabs" id="exTabs">
+  <div class="ex-tab active" data-ex="okx" onclick="switchEx('okx')">
+    <div class="ex-name">OKX</div>
+    <div class="ex-sub">운용 중 (3배/1배)</div>
+  </div>
+  <div class="ex-tab" data-ex="bybit" onclick="switchEx('bybit')">
+    <div class="ex-name">Bybit</div>
+    <div class="ex-sub">확장 대기</div>
+  </div>
+  <div class="ex-tab" data-ex="bitget" onclick="switchEx('bitget')">
+    <div class="ex-name">Bitget</div>
+    <div class="ex-sub">확장 대기</div>
+  </div>
+  <div class="ex-tab" data-ex="binance" onclick="switchEx('binance')">
+    <div class="ex-name">Binance</div>
+    <div class="ex-sub">확장 대기</div>
+  </div>
+</div>
+
+<!-- 선택된 거래소 API 키 만료 관리 카드 -->
+<div class="api-card" id="apiCard">
+  <div class="api-info">
+    <div class="api-icon">🔑</div>
+    <div>
+      <div class="api-title" id="apiKeyTitle">API 키 상태 확인 중...</div>
+      <div class="api-desc" id="apiKeyDesc">발급일 / 만료일 / 화이트리스트</div>
+    </div>
+  </div>
+  <div id="apiBadgeBox"></div>
+</div>
+
+<!-- 3배 & 1배 전략 요약 카드 -->
+<div class="cards-grid">
+  <div class="card">
+    <div class="card-head">
+      <span class="card-title">🎯 3배 알트 숏 (격리)</span>
+      <span class="card-badge mono" id="badge3x" style="background:var(--accent-bg);color:var(--accent);">원금 1,067.57 U</span>
+    </div>
+    <div class="stat-main mono" id="equity3x">0.00 USDT</div>
+    <div class="stat-sub" id="sub3x">확정 0.0 U · 0승 0패</div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <span class="card-title">🤖 1배 페이퍼 숏</span>
+      <span class="card-badge mono" id="badge1x" style="background:var(--surface-sub);color:var(--text-sub);">원금 1,000 U</span>
+    </div>
+    <div class="stat-main mono" id="equity1x">0.00 USDT</div>
+    <div class="stat-sub" id="sub1x">확정 0.0 U · 0승 0패</div>
+  </div>
+</div>
+
+<!-- 열려 있는 포지션 -->
+<div class="sec-title">
+  <span>⚡ 현재 열려 있는 숏 포지션</span>
+  <span style="font-size:12px;color:var(--text-sub);" id="posCountTxt">0건</span>
+</div>
+<div class="pos-list" id="posList"></div>
+
+<!-- 최근 3배 청산 내역 -->
+<div class="sec-title">
+  <span>📜 최근 청산 및 익절 내역</span>
+</div>
+<div class="hist-table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>종목</th>
+        <th>전략</th>
+        <th>진입가 → 청산가</th>
+        <th>손익(USDT)</th>
+        <th>결과</th>
+        <th>청산시각</th>
+      </tr>
+    </thead>
+    <tbody id="histBody"></tbody>
+  </table>
+</div>
+
+<footer>
+  <div id="footerMeta">동기화 시간: 불러오는 중...</div>
+</footer>
+
+<script>
+let CURRENT_DATA = null;
+let SELECTED_EX = 'okx';
+
+async function loadStatus() {
+  const btn = document.getElementById('btnRef');
+  btn.textContent = '↻ 갱신 중...';
+  try {
+    const res = await fetch('status.json?t=' + Date.now());
+    if (!res.ok) throw new Error('status ' + res.status);
+    CURRENT_DATA = await res.json();
+    render();
+  } catch (err) {
+    document.getElementById('btcPill').textContent = '데이터 읽기 실패';
+  } finally {
+    btn.textContent = '↻ 새로고침';
+  }
+}
+
+function switchEx(ex) {
+  SELECTED_EX = ex;
+  document.querySelectorAll('.ex-tab').forEach(el => {
+    el.classList.toggle('active', el.dataset.ex === ex);
+  });
+  render();
+}
+
+function render() {
+  if (!CURRENT_DATA) return;
+
+  // BTC 헤더
+  const btc = CURRENT_DATA.btc || {};
+  if (btc.price) {
+    const chg = btc.chg_24h != null ? (btc.chg_24h >= 0 ? '+' : '') + btc.chg_24h.toFixed(1) + '%' : '';
+    document.getElementById('btcPill').textContent = `BTC $${Math.round(btc.price).toLocaleString()} (${chg})`;
+  }
+
+  const exData = (CURRENT_DATA.exchanges || {})[SELECTED_EX] || {};
+  const apiKey = exData.api_key || {};
+  const stats = exData.stats || {};
+  const t3 = stats.three_x || {};
+  const t1 = stats.one_x || {};
+
+  // API 키 카드
+  document.getElementById('apiKeyTitle').textContent = `${exData.name} API 키: ${apiKey.label || '미등록'}`;
+  document.getElementById('apiKeyDesc').textContent = `발급일: ${apiKey.issued_date || '-'} · 만료일: ${apiKey.expires_date || '-'} · IP 화이트리스트: ${apiKey.ip_whitelist || '-'}`;
+  
+  const bBox = document.getElementById('apiBadgeBox');
+  bBox.textContent = '';
+  const bg = document.createElement('span');
+  if (apiKey.status === 'active') {
+    bg.className = 'api-badge ' + (apiKey.days_left <= 7 ? 'warn' : 'ok');
+    bg.textContent = `D-${apiKey.days_left}일 남음`;
+  } else {
+    bg.className = 'api-badge none';
+    bg.textContent = 'API 미등록';
+  }
+  bBox.appendChild(bg);
+
+  // 3배 카드
+  const eq3 = t3.eval || t3.confirmed || 0;
+  const pnl3 = eq3 - 1067.57;
+  const pnl3Pct = (pnl3 / 1067.57 * 100).toFixed(1);
+  document.getElementById('equity3x').textContent = eq3.toFixed(1) + ' USDT';
+  document.getElementById('equity3x').style.color = pnl3 >= 0 ? 'var(--green)' : 'var(--red)';
+  document.getElementById('sub3x').innerHTML = `확정 <strong>${(t3.confirmed||0).toFixed(1)} U</strong> (${pnl3Pct >= 0 ? '+' : ''}${pnl3Pct}%) · <strong>${t3.wins||0}승 ${t3.losses||0}패</strong>`;
+
+  // 1배 카드
+  const eq1 = t1.eval || t1.confirmed || 0;
+  const pnl1 = eq1 - 1000.0;
+  const pnl1Pct = (pnl1 / 1000.0 * 100).toFixed(1);
+  document.getElementById('equity1x').textContent = eq1.toFixed(1) + ' USDT';
+  document.getElementById('equity1x').style.color = pnl1 >= 0 ? 'var(--green)' : 'var(--red)';
+  document.getElementById('sub1x').innerHTML = `확정 <strong>${(t1.confirmed||0).toFixed(1)} U</strong> (${pnl1Pct >= 0 ? '+' : ''}${pnl1Pct}%) · <strong>${t1.wins||0}승 ${t1.losses||0}패</strong>`;
+
+  // 열린 포지션 목록
+  const pList = document.getElementById('posList');
+  pList.textContent = '';
+  const pos3 = t3.positions || [];
+  const pos1 = t1.positions || [];
+  const allPos = [...pos3.map(p => ({...p, st: '3x'})), ...pos1.map(p => ({...p, st: '1x'}))];
+  
+  document.getElementById('posCountTxt').textContent = `${allPos.length}건`;
+  if (allPos.length === 0) {
+    pList.innerHTML = `<div class="empty-box">${exData.name}에 열려 있는 숏 포지션이 없습니다.</div>`;
+  } else {
+    allPos.forEach(p => {
+      const isPlus = (p.pnl || 0) >= 0;
+      const el = document.createElement('div');
+      el.className = 'pos-item ' + (isPlus ? 'plus' : 'minus');
+      el.innerHTML = `
+        <div>
+          <div class="pos-sym">${p.symbol} <span style="font-size:12px;color:var(--text-sub);">[${p.st.toUpperCase()}]</span></div>
+          <div class="pos-detail">진입 $${p.entry_px} · 현재 $${p.now_px || '-'} · 펀비 ${(p.funding_fee||0).toFixed(2)}U</div>
+        </div>
+        <div class="pos-right">
+          <div class="pos-pnl mono ${isPlus ? 'p-plus' : 'p-minus'}">${isPlus ? '+' : ''}${(p.pnl||0).toFixed(2)} U</div>
+          <div class="pos-detail mono">${p.roe_pct ? (p.roe_pct >= 0 ? '+' : '') + p.roe_pct.toFixed(1) + '%' : ''}</div>
+        </div>
+      `;
+      pList.appendChild(el);
+    });
+  }
+
+  // 거래 내역
+  const hBody = document.getElementById('histBody');
+  hBody.textContent = '';
+  const hist = t3.history || t3.closed_recent || [];
+  if (hist.length === 0) {
+    hBody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--text-sub);padding:24px;">청산 내역이 없습니다.</td></tr>`;
+  } else {
+    hist.slice(0, 15).forEach(h => {
+      const isWin = (h.pnl || 0) > 0;
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td class="mono" style="font-weight:700;">${h.symbol}</td>
+        <td><span style="font-size:11px;background:var(--surface-sub);padding:2px 6px;border-radius:4px;">3배</span></td>
+        <td class="mono">$${h.entry_px || '-'} → $${h.exit_px || '-'}</td>
+        <td class="mono" style="font-weight:800;color:${isWin ? 'var(--green)' : 'var(--red)'};">${isWin ? '+' : ''}${(h.pnl||0).toFixed(2)}</td>
+        <td><span class="${isWin ? 'badge-win' : 'badge-loss'}">${isWin ? '익절' : '손절'}</span></td>
+        <td class="mono" style="font-size:12px;color:var(--text-sub);">${h.closed_at || '-'}</td>
+      `;
+      hBody.appendChild(tr);
+    });
+  }
+
+  document.getElementById('footerMeta').textContent = `최근 데이터 생성 시각: ${CURRENT_DATA.updated_at || '-'}`;
+}
+
+loadStatus();
+// 30초마다 자동 시세 새로고침
+setInterval(loadStatus, 30000);
+</script>
+</body>
+</html>

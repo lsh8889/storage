@@ -1,0 +1,1032 @@
+{
+  "updated_at": "2026-12-13 22:20:13 KST",
+  "btc": {
+    "chg_24h": -0.17,
+    "filter_ok": true,
+    "px": 47749.5
+  },
+  "active_exchange": "okx",
+  "exchanges": {
+    "okx": {
+      "name": "OKX",
+      "badge": "가동 중 (3배 실전은 일시정지)",
+      "api_key": {
+        "label": "picklebot (IP 미지정)",
+        "issued_date": "2026-11-26",
+        "expires_date": "2027-02-24",
+        "status": "active",
+        "days_left": 72,
+        "ip_whitelist": "미지정 (90일 만료형)"
+      },
+      "stats": {
+        "three_x": {
+          "closed": 32,
+          "closed_recent": [
+            {
+              "equity_after": 1993.134226248056,
+              "exit_ts": 1797135300.0,
+              "funding": -0.84,
+              "inst_id": "DATA-USDT-SWAP",
+              "legs": 1,
+              "realized": 40.96,
+              "source": "live_eval",
+              "status": "tp",
+              "symbol": "DATA"
+            }
+          ],
+          "confirmed": 1993.1,
+          "eval": 1999.2,
+          "history": [
+            {
+              "dt": "11-26 15:45",
+              "equity": 1067.6,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 0.0,
+              "result": "시작",
+              "roi_pct": 0.0,
+              "symbol": "시드 시작",
+              "ts": 1795675500.0
+            },
+            {
+              "dt": "11-29 11:46",
+              "equity": 1111.0,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 43.4,
+              "result": "익절",
+              "roi_pct": 4.1,
+              "symbol": "O",
+              "ts": 1795920360.0
+            },
+            {
+              "dt": "11-29 19:46",
+              "equity": 1152.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 41.2,
+              "result": "익절",
+              "roi_pct": 7.9,
+              "symbol": "O",
+              "ts": 1795949160.0
+            },
+            {
+              "dt": "11-30 02:13",
+              "equity": 1193.7,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 41.6,
+              "result": "익절",
+              "roi_pct": 11.8,
+              "symbol": "O",
+              "ts": 1795972380.0
+            },
+            {
+              "dt": "12-01 12:00",
+              "equity": 1228.7,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 35.0,
+              "result": "익절",
+              "roi_pct": 15.1,
+              "symbol": "CASHCAT",
+              "ts": 1796094000.0
+            },
+            {
+              "dt": "12-02 12:00",
+              "equity": 1263.7,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 35.0,
+              "result": "익절",
+              "roi_pct": 18.4,
+              "symbol": "ALGO",
+              "ts": 1796180400.0
+            },
+            {
+              "dt": "12-03 12:00",
+              "equity": 1298.7,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 35.0,
+              "result": "익절",
+              "roi_pct": 21.7,
+              "symbol": "BIGTIME",
+              "ts": 1796266800.0
+            },
+            {
+              "dt": "12-05 14:00",
+              "equity": 1334.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 35.4,
+              "result": "익절",
+              "roi_pct": 25.0,
+              "symbol": "STABLE",
+              "ts": 1796446800.0
+            },
+            {
+              "dt": "12-05 21:40",
+              "equity": 1146.1,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": -188.0,
+              "result": "손절",
+              "roi_pct": 7.4,
+              "symbol": "O",
+              "ts": 1796474400.0
+            },
+            {
+              "dt": "12-06 05:45",
+              "equity": 1215.1,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": 69.0,
+              "result": "익절",
+              "roi_pct": 13.8,
+              "symbol": "O",
+              "ts": 1796503500.0
+            },
+            {
+              "dt": "12-06 09:45",
+              "equity": 1250.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 35.0,
+              "result": "익절",
+              "roi_pct": 17.1,
+              "symbol": "O",
+              "ts": 1796517900.0
+            },
+            {
+              "dt": "12-07 02:20",
+              "equity": 1289.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 39.0,
+              "result": "익절",
+              "roi_pct": 20.8,
+              "symbol": "PIEVERSE",
+              "ts": 1796577600.0
+            },
+            {
+              "dt": "12-07 12:20",
+              "equity": 1101.1,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": -188.0,
+              "result": "손절",
+              "roi_pct": 3.1,
+              "symbol": "ESP",
+              "ts": 1796613600.0
+            },
+            {
+              "dt": "12-07 16:30",
+              "equity": 1140.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 39.0,
+              "result": "익절",
+              "roi_pct": 6.8,
+              "symbol": "AZTEC",
+              "ts": 1796628600.0
+            },
+            {
+              "dt": "12-07 22:00",
+              "equity": 1179.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 39.0,
+              "result": "익절",
+              "roi_pct": 10.4,
+              "symbol": "PIEVERSE",
+              "ts": 1796648400.0
+            },
+            {
+              "dt": "12-07 22:30",
+              "equity": 1218.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 39.0,
+              "result": "익절",
+              "roi_pct": 14.1,
+              "symbol": "AZTEC",
+              "ts": 1796650200.0
+            },
+            {
+              "dt": "12-08 02:00",
+              "equity": 1257.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 39.0,
+              "result": "익절",
+              "roi_pct": 17.8,
+              "symbol": "ESP",
+              "ts": 1796662800.0
+            },
+            {
+              "dt": "12-08 06:30",
+              "equity": 1296.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 39.0,
+              "result": "익절",
+              "roi_pct": 21.4,
+              "symbol": "ZETA",
+              "ts": 1796679000.0
+            },
+            {
+              "dt": "12-08 09:10",
+              "equity": 1374.1,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": 78.0,
+              "result": "익절",
+              "roi_pct": 28.7,
+              "symbol": "ESP",
+              "ts": 1796688600.0
+            },
+            {
+              "dt": "12-08 16:25",
+              "equity": 1452.1,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": 78.0,
+              "result": "익절",
+              "roi_pct": 36.0,
+              "symbol": "AZTEC",
+              "ts": 1796714700.0
+            },
+            {
+              "dt": "12-08 20:33",
+              "equity": 1494.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 42.0,
+              "result": "익절",
+              "roi_pct": 40.0,
+              "symbol": "ZETA",
+              "ts": 1796729580.0
+            },
+            {
+              "dt": "12-09 08:30",
+              "equity": 1731.0,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 237.0,
+              "result": "익절",
+              "roi_pct": 62.1,
+              "symbol": "PIEVERSE 등(오전)",
+              "ts": 1796772600.0
+            },
+            {
+              "dt": "12-09 12:15",
+              "equity": 1543.0,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": -188.0,
+              "result": "손절",
+              "roi_pct": 44.5,
+              "symbol": "TRUST",
+              "ts": 1796786100.0
+            },
+            {
+              "dt": "12-09 13:06",
+              "equity": 1579.0,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 36.0,
+              "result": "익절",
+              "roi_pct": 47.9,
+              "symbol": "ZETA",
+              "ts": 1796789160.0
+            },
+            {
+              "dt": "12-08 22:01",
+              "equity": 1556.8,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": -22.2,
+              "result": "만기",
+              "roi_pct": 45.8,
+              "symbol": "PEPE",
+              "ts": 1796734860.0
+            },
+            {
+              "dt": "12-09 17:35",
+              "equity": 1640.4,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": 83.6,
+              "result": "익절",
+              "roi_pct": 53.7,
+              "symbol": "ZETA",
+              "ts": 1796805300.0
+            },
+            {
+              "dt": "12-09 20:20",
+              "equity": 1682.2,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 41.8,
+              "result": "익절",
+              "roi_pct": 57.6,
+              "symbol": "ENA",
+              "ts": 1796815200.0
+            },
+            {
+              "dt": "12-09 21:40",
+              "equity": 1755.1,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": 72.9,
+              "result": "익절",
+              "roi_pct": 64.4,
+              "symbol": "KAT",
+              "ts": 1796820000.0
+            },
+            {
+              "dt": "12-10 23:00",
+              "equity": 1796.9,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 41.8,
+              "result": "익절",
+              "roi_pct": 68.3,
+              "symbol": "TRUST",
+              "ts": 1796911200.0
+            },
+            {
+              "dt": "12-11 19:55",
+              "equity": 1838.7,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 41.8,
+              "result": "익절",
+              "roi_pct": 72.2,
+              "symbol": "BARD",
+              "ts": 1796986500.0
+            },
+            {
+              "dt": "12-12 04:25",
+              "equity": 1910.3,
+              "funding": 0.0,
+              "legs": 2,
+              "pnl": 71.6,
+              "result": "익절",
+              "roi_pct": 78.9,
+              "symbol": "CAP",
+              "ts": 1797017100.0
+            },
+            {
+              "dt": "12-12 19:45",
+              "equity": 1952.2,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 41.8,
+              "result": "익절",
+              "roi_pct": 82.9,
+              "symbol": "PROS",
+              "ts": 1797072300.0
+            },
+            {
+              "dt": "12-13 13:15",
+              "equity": 1993.1,
+              "funding": -0.8,
+              "legs": 1,
+              "pnl": 41.0,
+              "result": "익절",
+              "roi_pct": 86.7,
+              "symbol": "DATA",
+              "ts": 1797135300.0
+            }
+          ],
+          "losses": 4,
+          "positions": [
+            {
+              "avg_entry": 0.12802,
+              "exit_ts": null,
+              "expire_at": "12-14 10:01",
+              "funding": 0.25248743016518,
+              "inst_id": "CAP-USDT-SWAP",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.12677,
+              "opened_at": "12-12 10:01",
+              "pnl_pct_3x": 2.929229807842527,
+              "realized": 0.0,
+              "rem_hours": 11.7,
+              "sl_dist_pct": 21.18324524729825,
+              "sl_px": 0.15362399999999998,
+              "status": "open",
+              "symbol": "CAP",
+              "tp_dist_pct": 6.082984933343857,
+              "tp_pct": 7,
+              "tp_px": 0.11905859999999999,
+              "unrealized": 6.110947045850235
+            }
+          ],
+          "roi_pct": 86.7,
+          "slots_max": 3,
+          "slots_used": 1,
+          "unrealized": 6.1,
+          "wins": 28
+        },
+        "one_x": {
+          "closed": 34,
+          "confirmed": 1419.98,
+          "eval": 1419.98,
+          "history": [
+            {
+              "dt": "11-22 19:25",
+              "equity": 1009.18,
+              "funding": -1.99,
+              "hours": 4.1,
+              "legs": 1,
+              "pnl": 9.13,
+              "result": "익절",
+              "roi_pct": 0.92,
+              "symbol": "AI",
+              "ts": 1795343100.0
+            },
+            {
+              "dt": "11-22 21:32",
+              "equity": 1040.83,
+              "funding": 0.04,
+              "hours": 10.9,
+              "legs": 2,
+              "pnl": 31.66,
+              "result": "익절",
+              "roi_pct": 4.08,
+              "symbol": "PIEVERSE",
+              "ts": 1795350720.0
+            },
+            {
+              "dt": "11-24 03:36",
+              "equity": 1049.94,
+              "funding": 0.07,
+              "hours": 28.8,
+              "legs": 1,
+              "pnl": 9.05,
+              "result": "익절",
+              "roi_pct": 4.99,
+              "symbol": "CASHCAT",
+              "ts": 1795458960.0
+            },
+            {
+              "dt": "11-24 12:05",
+              "equity": 1063.75,
+              "funding": -0.03,
+              "hours": 12.8,
+              "legs": 1,
+              "pnl": 13.79,
+              "result": "익절",
+              "roi_pct": 6.38,
+              "symbol": "JUP",
+              "ts": 1795489500.0
+            },
+            {
+              "dt": "11-24 17:45",
+              "equity": 1074.9,
+              "funding": -0.01,
+              "hours": 2.4,
+              "legs": 1,
+              "pnl": 12.53,
+              "result": "익절",
+              "roi_pct": 7.49,
+              "symbol": "MMT",
+              "ts": 1795509900.0
+            },
+            {
+              "dt": "11-24 21:00",
+              "equity": 1087.13,
+              "funding": -1.4,
+              "hours": 7.6,
+              "legs": 1,
+              "pnl": 10.83,
+              "result": "익절",
+              "roi_pct": 8.71,
+              "symbol": "SAHARA",
+              "ts": 1795521600.0
+            },
+            {
+              "dt": "11-25 08:38",
+              "equity": 1089.45,
+              "funding": 0.18,
+              "hours": 72.3,
+              "legs": 1,
+              "pnl": 2.47,
+              "result": "만기",
+              "roi_pct": 8.94,
+              "symbol": "VVV",
+              "ts": 1795563480.0
+            },
+            {
+              "dt": "11-26 10:49",
+              "equity": 1088.84,
+              "funding": -16.31,
+              "hours": 16.8,
+              "legs": 1,
+              "pnl": -0.69,
+              "result": "익절",
+              "roi_pct": 8.88,
+              "symbol": "BIGTIME",
+              "ts": 1795657740.0
+            },
+            {
+              "dt": "11-26 16:30",
+              "equity": 1105.62,
+              "funding": 0.06,
+              "hours": 24.3,
+              "legs": 1,
+              "pnl": 16.82,
+              "result": "익절",
+              "roi_pct": 10.56,
+              "symbol": "PROS",
+              "ts": 1795678200.0
+            },
+            {
+              "dt": "11-27 21:45",
+              "equity": 1121.29,
+              "funding": 0.13,
+              "hours": 41.2,
+              "legs": 1,
+              "pnl": 15.76,
+              "result": "익절",
+              "roi_pct": 12.13,
+              "symbol": "PIEVERSE",
+              "ts": 1795783500.0
+            },
+            {
+              "dt": "11-27 23:42",
+              "equity": 1136.81,
+              "funding": 0.03,
+              "hours": 11.6,
+              "legs": 1,
+              "pnl": 15.55,
+              "result": "익절",
+              "roi_pct": 13.68,
+              "symbol": "ZRO",
+              "ts": 1795790520.0
+            },
+            {
+              "dt": "11-29 04:12",
+              "equity": 1184.4,
+              "funding": 0.12,
+              "hours": 6.8,
+              "legs": 3,
+              "pnl": 47.54,
+              "result": "익절",
+              "roi_pct": 18.44,
+              "symbol": "O",
+              "ts": 1795893120.0
+            },
+            {
+              "dt": "11-29 17:20",
+              "equity": 1215.96,
+              "funding": 0.09,
+              "hours": 33.3,
+              "legs": 1,
+              "pnl": 16.0,
+              "result": "익절",
+              "roi_pct": 21.6,
+              "symbol": "WIF",
+              "ts": 1795940400.0
+            },
+            {
+              "dt": "11-29 17:22",
+              "equity": 1200.05,
+              "funding": -0.09,
+              "hours": 63.3,
+              "legs": 1,
+              "pnl": 15.54,
+              "result": "익절",
+              "roi_pct": 20.0,
+              "symbol": "SEI",
+              "ts": 1795940520.0
+            },
+            {
+              "dt": "11-30 18:41",
+              "equity": 1231.17,
+              "funding": 0.02,
+              "hours": 27.9,
+              "legs": 1,
+              "pnl": 15.21,
+              "result": "익절",
+              "roi_pct": 23.12,
+              "symbol": "SENT",
+              "ts": 1796031660.0
+            },
+            {
+              "dt": "11-30 21:45",
+              "equity": 1245.16,
+              "funding": -0.91,
+              "hours": 1.1,
+              "legs": 1,
+              "pnl": 14.71,
+              "result": "익절",
+              "roi_pct": 24.52,
+              "symbol": "RE",
+              "ts": 1796042700.0
+            },
+            {
+              "dt": "11-30 23:59",
+              "equity": 1276.77,
+              "funding": -0.35,
+              "hours": 13.8,
+              "legs": 2,
+              "pnl": 31.26,
+              "result": "익절",
+              "roi_pct": 27.68,
+              "symbol": "CASHCAT",
+              "ts": 1796050740.0
+            },
+            {
+              "dt": "12-02 03:20",
+              "equity": 1284.24,
+              "funding": -2.59,
+              "hours": 12.2,
+              "legs": 1,
+              "pnl": 8.31,
+              "result": "익절",
+              "roi_pct": 28.42,
+              "symbol": "BERA",
+              "ts": 1796149200.0
+            },
+            {
+              "dt": "12-03 08:01",
+              "equity": 1292.6,
+              "funding": 0.13,
+              "hours": 52.2,
+              "legs": 1,
+              "pnl": 8.63,
+              "result": "익절",
+              "roi_pct": 29.26,
+              "symbol": "LIT",
+              "ts": 1796252460.0
+            },
+            {
+              "dt": "12-03 20:38",
+              "equity": 1277.5,
+              "funding": -1.75,
+              "hours": 72.5,
+              "legs": 1,
+              "pnl": -16.59,
+              "result": "만기",
+              "roi_pct": 27.75,
+              "symbol": "ESP",
+              "ts": 1796297880.0
+            },
+            {
+              "dt": "12-04 22:14",
+              "equity": 1278.34,
+              "funding": 0.01,
+              "hours": 2.5,
+              "legs": 1,
+              "pnl": 8.19,
+              "result": "익절",
+              "roi_pct": 27.83,
+              "symbol": "O",
+              "ts": 1796390040.0
+            },
+            {
+              "dt": "12-05 03:44",
+              "equity": 1285.08,
+              "funding": -9.32,
+              "hours": 11.2,
+              "legs": 1,
+              "pnl": -0.32,
+              "result": "익절",
+              "roi_pct": 28.51,
+              "symbol": "BIGTIME",
+              "ts": 1796409840.0
+            },
+            {
+              "dt": "12-05 07:48",
+              "equity": 1298.45,
+              "funding": -0.3,
+              "hours": 35.4,
+              "legs": 1,
+              "pnl": 13.07,
+              "result": "익절",
+              "roi_pct": 29.85,
+              "symbol": "ALGO",
+              "ts": 1796424480.0
+            },
+            {
+              "dt": "12-06 10:37",
+              "equity": 1302.08,
+              "funding": 0.0,
+              "hours": 1.2,
+              "legs": 1,
+              "pnl": 3.63,
+              "result": "익절",
+              "roi_pct": 30.21,
+              "symbol": "ZETA",
+              "ts": 1796521020.0
+            },
+            {
+              "dt": "12-07 21:42",
+              "equity": 1315.16,
+              "funding": -0.03,
+              "hours": 22.8,
+              "legs": 1,
+              "pnl": 13.44,
+              "result": "익절",
+              "roi_pct": 31.52,
+              "symbol": "RAY",
+              "ts": 1796647320.0
+            },
+            {
+              "dt": "12-08 19:27",
+              "equity": 1328.63,
+              "funding": 0.82,
+              "hours": 50.6,
+              "legs": 1,
+              "pnl": 14.03,
+              "result": "익절",
+              "roi_pct": 32.86,
+              "symbol": "ARX",
+              "ts": 1796725620.0
+            },
+            {
+              "dt": "12-08 21:00",
+              "equity": 1345.49,
+              "funding": 0.0,
+              "hours": 0.9,
+              "legs": 1,
+              "pnl": 16.88,
+              "result": "익절",
+              "roi_pct": 34.55,
+              "symbol": "NMR",
+              "ts": 1796731200.0
+            },
+            {
+              "dt": "12-08 21:47",
+              "equity": 1377.11,
+              "funding": -1.01,
+              "hours": 46.5,
+              "legs": 2,
+              "pnl": 30.61,
+              "result": "익절",
+              "roi_pct": 37.71,
+              "symbol": "ESP",
+              "ts": 1796734020.0
+            },
+            {
+              "dt": "12-09 01:46",
+              "equity": 1386.28,
+              "funding": -0.05,
+              "hours": 0.9,
+              "legs": 1,
+              "pnl": 9.15,
+              "result": "익절",
+              "roi_pct": 38.63,
+              "symbol": "LINEA",
+              "ts": 1796748360.0
+            },
+            {
+              "dt": "12-09 01:53",
+              "equity": 1398.32,
+              "funding": 0.01,
+              "hours": 2.8,
+              "legs": 1,
+              "pnl": 12.05,
+              "result": "익절",
+              "roi_pct": 39.83,
+              "symbol": "SLX",
+              "ts": 1796748780.0
+            },
+            {
+              "dt": "12-10 04:36",
+              "equity": 1413.88,
+              "funding": 0.01,
+              "hours": 25.0,
+              "legs": 1,
+              "pnl": 15.48,
+              "result": "익절",
+              "roi_pct": 41.39,
+              "symbol": "ENA",
+              "ts": 1796844960.0
+            },
+            {
+              "dt": "12-11 01:18",
+              "equity": 1427.74,
+              "funding": 0.08,
+              "hours": 34.1,
+              "legs": 1,
+              "pnl": 13.88,
+              "result": "익절",
+              "roi_pct": 42.77,
+              "symbol": "PONS",
+              "ts": 1796919480.0
+            },
+            {
+              "dt": "12-11 04:08",
+              "equity": 1410.04,
+              "funding": 0.13,
+              "hours": 72.3,
+              "legs": 1,
+              "pnl": -17.57,
+              "result": "만기",
+              "roi_pct": 41.0,
+              "symbol": "GRVT",
+              "ts": 1796929680.0
+            },
+            {
+              "dt": "12-12 00:19",
+              "equity": 1419.98,
+              "funding": -4.0,
+              "hours": 1.5,
+              "legs": 1,
+              "pnl": 9.94,
+              "result": "익절",
+              "roi_pct": 42.0,
+              "symbol": "BARD",
+              "ts": 1797002340.0
+            }
+          ],
+          "losses": 4,
+          "positions": [],
+          "roi_pct": 42.0,
+          "unrealized": 0.0,
+          "virtuals": [
+            {
+              "entry_px": 5.09,
+              "gain_pct": 10.0,
+              "inst_id": "ETC-USDT-SWAP",
+              "now_px": 4.859,
+              "opened_at": "12-13 17:08",
+              "pnl_pct": 4.54,
+              "rem_hours": 66.8,
+              "rsi": 85.8,
+              "score": 40.6,
+              "symbol": "ETC",
+              "to_trigger_pct": 9.99,
+              "trigger_px": 5.3445
+            },
+            {
+              "entry_px": 0.0264,
+              "gain_pct": 16.0,
+              "inst_id": "XPL-USDT-SWAP",
+              "now_px": 0.02561,
+              "opened_at": "12-12 13:08",
+              "pnl_pct": 2.99,
+              "rem_hours": 38.8,
+              "rsi": 74.5,
+              "score": 32.8,
+              "symbol": "XPL",
+              "to_trigger_pct": 8.24,
+              "trigger_px": 0.02772
+            },
+            {
+              "entry_px": 2.1146,
+              "gain_pct": 11.5,
+              "inst_id": "LIT-USDT-SWAP",
+              "now_px": 2.1098,
+              "opened_at": "12-13 17:08",
+              "pnl_pct": 0.23,
+              "rem_hours": 66.8,
+              "rsi": 77.0,
+              "score": 32.1,
+              "symbol": "LIT",
+              "to_trigger_pct": 5.24,
+              "trigger_px": 2.2203299999999997
+            },
+            {
+              "entry_px": 0.01285,
+              "gain_pct": 11.8,
+              "inst_id": "SPK-USDT-SWAP",
+              "now_px": 0.01286,
+              "opened_at": "12-12 14:08",
+              "pnl_pct": -0.08,
+              "rem_hours": 39.8,
+              "rsi": 74.9,
+              "score": 30.2,
+              "symbol": "SPK",
+              "to_trigger_pct": 4.92,
+              "trigger_px": 0.013492500000000001
+            },
+            {
+              "entry_px": 11.87,
+              "gain_pct": 10.0,
+              "inst_id": "COMP-USDT-SWAP",
+              "now_px": 11.6,
+              "opened_at": "12-12 07:08",
+              "pnl_pct": 2.27,
+              "rem_hours": 32.8,
+              "rsi": 80.4,
+              "score": 28.0,
+              "symbol": "COMP",
+              "to_trigger_pct": 7.44,
+              "trigger_px": 12.4635
+            }
+          ],
+          "wins": 30
+        }
+      }
+    },
+    "bybit": {
+      "name": "Bybit",
+      "badge": "준비 중 (확장 대기)",
+      "api_key": {
+        "label": "미등록",
+        "issued_date": "-",
+        "expires_date": "-",
+        "status": "not_registered",
+        "days_left": null,
+        "ip_whitelist": "-"
+      },
+      "stats": {
+        "three_x": {
+          "confirmed": 0.0,
+          "eval": 0.0,
+          "unrealized": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "positions": [],
+          "closed_recent": [],
+          "history": []
+        },
+        "one_x": {
+          "confirmed": 0.0,
+          "eval": 0.0,
+          "unrealized": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "positions": [],
+          "virtuals": [],
+          "history": []
+        }
+      }
+    },
+    "bitget": {
+      "name": "Bitget",
+      "badge": "준비 중 (확장 대기)",
+      "api_key": {
+        "label": "미등록",
+        "issued_date": "-",
+        "expires_date": "-",
+        "status": "not_registered",
+        "days_left": null,
+        "ip_whitelist": "-"
+      },
+      "stats": {
+        "three_x": {
+          "confirmed": 0.0,
+          "eval": 0.0,
+          "unrealized": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "positions": [],
+          "closed_recent": [],
+          "history": []
+        },
+        "one_x": {
+          "confirmed": 0.0,
+          "eval": 0.0,
+          "unrealized": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "positions": [],
+          "virtuals": [],
+          "history": []
+        }
+      }
+    },
+    "binance": {
+      "name": "Binance",
+      "badge": "준비 중 (확장 대기)",
+      "api_key": {
+        "label": "미등록",
+        "issued_date": "-",
+        "expires_date": "-",
+        "status": "not_registered",
+        "days_left": null,
+        "ip_whitelist": "-"
+      },
+      "stats": {
+        "three_x": {
+          "confirmed": 0.0,
+          "eval": 0.0,
+          "unrealized": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "positions": [],
+          "closed_recent": [],
+          "history": []
+        },
+        "one_x": {
+          "confirmed": 0.0,
+          "eval": 0.0,
+          "unrealized": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "positions": [],
+          "virtuals": [],
+          "history": []
+        }
+      }
+    }
+  }
+}
