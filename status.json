@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14 10:22:12 KST",
+  "updated_at": "2026-12-14 10:22:30 KST",
   "btc": {
-    "chg_24h": -0.42,
+    "chg_24h": -0.37,
     "filter_ok": true,
-    "px": 47656.3
+    "px": 47679.9
   },
   "active_exchange": "okx",
   "exchanges": {
@@ -434,7 +434,7 @@
         "one_x": {
           "closed": 34,
           "confirmed": 1419.8,
-          "eval": 1428.57,
+          "eval": 1428.64,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -865,44 +865,44 @@
               "legs": 1,
               "next_dca": 0.035999964,
               "notional": 200.0,
-              "now_px": 0.02674,
+              "now_px": 0.02673,
               "opened_at": "12-14 06:39",
-              "pnl_pct": 3.44,
+              "pnl_pct": 3.47,
               "rem_hours": 68.3,
               "symbol": "XPL",
               "tp_px": 0.025476897600000003,
-              "unrealized": 6.88
+              "unrealized": 6.95
             }
           ],
           "roi_pct": 41.98,
-          "unrealized": 8.77,
+          "unrealized": 8.84,
           "virtuals": [
             {
               "entry_px": 5.09,
               "gain_pct": 10.0,
               "inst_id": "ETC-USDT-SWAP",
-              "now_px": 4.934,
+              "now_px": 4.929,
               "opened_at": "12-13 17:08",
-              "pnl_pct": 3.06,
+              "pnl_pct": 3.16,
               "rem_hours": 54.8,
               "rsi": 85.8,
               "score": 40.6,
               "symbol": "ETC",
-              "to_trigger_pct": 8.32,
+              "to_trigger_pct": 8.43,
               "trigger_px": 5.3445
             },
             {
               "entry_px": 2.1146,
               "gain_pct": 11.5,
               "inst_id": "LIT-USDT-SWAP",
-              "now_px": 2.1,
+              "now_px": 2.1005,
               "opened_at": "12-13 17:08",
-              "pnl_pct": 0.69,
+              "pnl_pct": 0.67,
               "rem_hours": 54.8,
               "rsi": 77.0,
               "score": 32.1,
               "symbol": "LIT",
-              "to_trigger_pct": 5.73,
+              "to_trigger_pct": 5.7,
               "trigger_px": 2.2203299999999997
             },
             {
