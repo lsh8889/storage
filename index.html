@@ -717,6 +717,11 @@ function visibleAccounts() {
   }
   return ACCOUNTS.filter(function (a) { return a.ex === SELECTED_EX; });
 }
+/* OKX 탭에서는 3배·1배 카드를 둘 다 보여 주고 선택된 쪽만 강조한다 */
+function cardAccounts() {
+  if (SELECTED_EX === 'okx') return ACCOUNTS.filter(function (a) { return a.ex === 'okx'; });
+  return visibleAccounts();
+}
 function viewLabel() {
   if (SELECTED_EX === 'all') return '전체 합산';
   if (SELECTED_EX === 'okx') return SELECTED_STRAT === 'three_x' ? 'OKX · 3배 유지 가정' : 'OKX · 1배 페이퍼';
@@ -1007,7 +1012,7 @@ function renderCards() {
     return;
   }
 
-  var accts = visibleAccounts();
+  var accts = cardAccounts();
   wrap.innerHTML = accts.map(function (a) {
     var d = acctData(a) || {};
     var seed = acctSeed(a, d);
