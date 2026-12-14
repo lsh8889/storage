@@ -992,6 +992,7 @@ function renderCards() {
   wrap.textContent = '';
 
   if (SELECTED_EX === 'all') {
+    wrap.style.gridTemplateColumns = '';
     wrap.innerHTML = ACCOUNTS.map(function (a) {
       var d = acctData(a);
       if (!d) return '';
@@ -1013,6 +1014,7 @@ function renderCards() {
   }
 
   var accts = cardAccounts();
+  wrap.style.gridTemplateColumns = (accts.length === 1) ? '1fr' : '';
   wrap.innerHTML = accts.map(function (a) {
     var d = acctData(a) || {};
     var seed = acctSeed(a, d);
