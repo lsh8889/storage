@@ -1078,13 +1078,17 @@ function renderPositions() {
     var fund = Number(p.funding || 0);
     var stLabel = r.a.strat === 'one_x' ? '1배' : '3배';
     var legs = p.legs || 1;
+    var legChip = (r.a.ex === 'okx') ? (legs + '다리') : (stLabel + ' · ' + legs + '다리');
+    var slHtml = (p.sl_px === null || p.sl_px === undefined || p.sl_px === '')
+      ? '<span>손절 없음</span>'
+      : '<span>손절 $' + fmtPx(p.sl_px) + '</span>';
     var extra = [];
     if (p.rem_hours !== undefined && p.rem_hours !== null) extra.push('남은 만기 ' + Number(p.rem_hours).toFixed(1) + 'h');
     if (p.expire_at) extra.push('만기 ' + p.expire_at);
     return '<div class="pos-card">' +
       '<div class="pos-top">' +
         '<div class="pos-name"><span>' + p.symbol + '</span>' + posTagHtml(r.a) +
-          '<span class="chip">' + stLabel + ' · ' + legs + '다리</span></div>' +
+          '<span class="chip">' + legChip + '</span></div>' +
         '<div class="pos-pnl mono ' + (isPlus ? 'up' : 'dn') + '">' +
           fmtPct(pct) + ' (' + fmtU(unreal, true) + ' U)</div>' +
       '</div>' +
@@ -1096,7 +1100,7 @@ function renderPositions() {
       '</div>' +
       '<div class="pos-targets mono">' +
         '<span>익절 $' + fmtPx(p.tp_px) + (p.tp_pct ? ' (' + p.tp_pct + '%)' : '') + '</span>' +
-        '<span>손절 $' + fmtPx(p.sl_px) + '</span>' +
+        slHtml +
         (extra.length ? '<span>' + extra.join(' · ') + '</span>' : '') +
       '</div>' +
     '</div>';
