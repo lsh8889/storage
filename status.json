@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 06:22:42 KST",
+  "updated_at": "2026-12-15 07:36:14 KST",
   "btc": {
-    "chg_24h": -3.21,
+    "chg_24h": -4.34,
     "filter_ok": true,
-    "px": 46341.8
+    "px": 45740.5
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -452,7 +452,7 @@
         "one_x": {
           "closed": 35,
           "confirmed": 1435.5,
-          "eval": 1351.82,
+          "eval": 1325.62,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -883,13 +883,13 @@
               "legs": 2,
               "next_dca": 1.157048544,
               "notional": 400.0,
-              "now_px": 1.0112,
+              "now_px": 1.0675,
               "opened_at": "12-14 13:11",
-              "pnl_pct": -23.7,
-              "rem_hours": 54.8,
+              "pnl_pct": -30.58,
+              "rem_hours": 53.6,
               "symbol": "O",
               "tp_px": 0.7520815536000001,
-              "unrealized": -94.79
+              "unrealized": -122.34
             },
             {
               "avg_entry": 0.01344731,
@@ -897,30 +897,30 @@
               "legs": 1,
               "next_dca": 0.017481503000000002,
               "notional": 200.0,
-              "now_px": 0.0127,
+              "now_px": 0.01261,
               "opened_at": "12-14 07:31",
-              "pnl_pct": 5.56,
-              "rem_hours": 49.1,
+              "pnl_pct": 6.23,
+              "rem_hours": 47.9,
               "symbol": "SPK",
               "tp_px": 0.0123715252,
-              "unrealized": 11.11
+              "unrealized": 12.45
             }
           ],
           "roi_pct": 43.55,
-          "unrealized": -83.67,
+          "unrealized": -109.88,
           "virtuals": [
             {
               "entry_px": 2.1146,
               "gain_pct": 11.5,
               "inst_id": "LIT-USDT-SWAP",
-              "now_px": 2.0403,
+              "now_px": 1.9882,
               "opened_at": "12-13 17:08",
-              "pnl_pct": 3.51,
-              "rem_hours": 34.8,
+              "pnl_pct": 5.98,
+              "rem_hours": 33.5,
               "rsi": 77.0,
               "score": 32.1,
               "symbol": "LIT",
-              "to_trigger_pct": 8.82,
+              "to_trigger_pct": 11.68,
               "trigger_px": 2.2203299999999997
             }
           ],
@@ -944,12 +944,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.4,
+            "chg_24h": -4.36,
             "filter_ok": true,
-            "px": 46339.7
+            "px": 45732.7
           },
-          "closed": 5,
+          "closed": 6,
           "closed_recent": [
+            {
+              "equity_after": 1160.0078,
+              "exit_ts": 1797287400.0,
+              "funding": -0.62,
+              "inst_id": "TAIKOUSDT",
+              "legs": 1,
+              "realized": 41.18,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "TAIKO"
+            },
             {
               "equity_after": 1118.8252,
               "exit_ts": 1797264600.0,
@@ -1006,8 +1017,8 @@
               "symbol": "MIRA"
             }
           ],
-          "confirmed": 1224.45,
-          "eval": 1255.84,
+          "confirmed": 1265.64,
+          "eval": 1274.25,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1074,6 +1085,17 @@
               "roi_pct": 22.45,
               "symbol": "MIRA",
               "ts": 1797264600.0
+            },
+            {
+              "dt": "12-15 07:30",
+              "equity": 1265.6,
+              "funding": -0.62,
+              "legs": 1,
+              "pnl": 41.18,
+              "result": "익절",
+              "roi_pct": 26.56,
+              "symbol": "TAIKO",
+              "ts": 1797287400.0
             }
           ],
           "key": "bitget",
@@ -1082,55 +1104,34 @@
           "losses": 0,
           "positions": [
             {
-              "avg_entry": 0.05861,
-              "expire_at": "12-17 04:08",
-              "funding": -0.44,
-              "inst_id": "TAIKOUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.05746,
-              "opened_at": "12-15 04:08",
-              "pnl_pct_3x": 5.886367514076122,
-              "realized": 0.0,
-              "rem_hours": 45.8,
-              "sl_dist_pct": 22.4016707274626,
-              "sl_px": 0.070332,
-              "status": "open",
-              "symbol": "TAIKO",
-              "tp_dist_pct": 5.138705186216491,
-              "tp_pct": 7,
-              "tp_px": 0.0545073,
-              "unrealized": 11.34
-            },
-            {
               "avg_entry": 0.03412,
               "expire_at": "12-17 05:23",
               "funding": 0.0,
               "inst_id": "MIRAUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.03298,
+              "now_px": 0.03363,
               "opened_at": "12-15 05:23",
-              "pnl_pct_3x": 10.023446658851073,
+              "pnl_pct_3x": 4.308323563892123,
               "realized": 0.0,
-              "rem_hours": 47.0,
-              "sl_dist_pct": 24.14796846573678,
+              "rem_hours": 45.8,
+              "sl_dist_pct": 21.748438893844764,
               "sl_px": 0.040943999999999994,
               "status": "open",
               "symbol": "MIRA",
-              "tp_dist_pct": 3.785324439053983,
+              "tp_dist_pct": 5.644959857270298,
               "tp_pct": 7,
               "tp_px": 0.0317316,
-              "unrealized": 20.05
+              "unrealized": 8.62
             }
           ],
-          "roi_pct": 22.45,
+          "roi_pct": 26.56,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 2,
-          "unrealized": 31.38,
-          "wins": 5
+          "slots_used": 1,
+          "unrealized": 8.62,
+          "wins": 6
         },
         "one_x": {}
       },
@@ -1150,12 +1151,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.35,
+            "chg_24h": -4.38,
             "filter_ok": true,
-            "px": 46350.5
+            "px": 45733.1
           },
-          "closed": 5,
+          "closed": 6,
           "closed_recent": [
+            {
+              "equity_after": 1159.9634039999999,
+              "exit_ts": 1797287400.0,
+              "funding": -0.65,
+              "inst_id": "TAIKOUSDT",
+              "legs": 1,
+              "realized": 41.15,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "TAIKO"
+            },
             {
               "equity_after": 1118.813606,
               "exit_ts": 1797264600.0,
@@ -1212,8 +1224,8 @@
               "symbol": "MIRA"
             }
           ],
-          "confirmed": 1224.2,
-          "eval": 1236.52,
+          "confirmed": 1265.35,
+          "eval": 1265.35,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1280,42 +1292,31 @@
               "roi_pct": 22.42,
               "symbol": "MIRA",
               "ts": 1797264600.0
+            },
+            {
+              "dt": "12-15 07:30",
+              "equity": 1265.4,
+              "funding": -0.65,
+              "legs": 1,
+              "pnl": 41.15,
+              "result": "익절",
+              "roi_pct": 26.54,
+              "symbol": "TAIKO",
+              "ts": 1797287400.0
             }
           ],
           "key": "binance",
           "label": "Binance",
           "live": true,
           "losses": 0,
-          "positions": [
-            {
-              "avg_entry": 0.05873,
-              "expire_at": "12-17 04:08",
-              "funding": -0.45,
-              "inst_id": "TAIKOUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.05748,
-              "opened_at": "12-15 04:08",
-              "pnl_pct_3x": 6.385152392303734,
-              "realized": 0.0,
-              "rem_hours": 45.8,
-              "sl_dist_pct": 22.609603340292264,
-              "sl_px": 0.070476,
-              "status": "open",
-              "symbol": "TAIKO",
-              "tp_dist_pct": 4.977557411273508,
-              "tp_pct": 7,
-              "tp_px": 0.05461889999999999,
-              "unrealized": 12.32
-            }
-          ],
-          "roi_pct": 22.42,
+          "positions": [],
+          "roi_pct": 26.54,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": 12.32,
-          "wins": 5
+          "slots_used": 0,
+          "unrealized": 0.0,
+          "wins": 6
         },
         "one_x": {}
       },
