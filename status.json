@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 10:35:15 KST",
+  "updated_at": "2026-12-15 11:05:22 KST",
   "btc": {
-    "chg_24h": -3.29,
+    "chg_24h": -4.16,
     "filter_ok": true,
-    "px": 45586.5
+    "px": 45684.8
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -439,9 +439,9 @@
           "seed": 1067.57
         },
         "one_x": {
-          "closed": 35,
-          "confirmed": 1435.53,
-          "eval": 1330.23,
+          "closed": 36,
+          "confirmed": 1450.72,
+          "eval": 1327.75,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -862,6 +862,18 @@
               "roi_pct": 43.55,
               "symbol": "XPL",
               "ts": 1797279420.0
+            },
+            {
+              "dt": "12-15 10:09",
+              "equity": 1450.72,
+              "funding": -0.17,
+              "hours": 26.6,
+              "legs": 1,
+              "pnl": 15.02,
+              "result": "익절",
+              "roi_pct": 45.07,
+              "symbol": "SPK",
+              "ts": 1797296940.0
             }
           ],
           "losses": 4,
@@ -872,48 +884,34 @@
               "legs": 2,
               "next_dca": 1.157048544,
               "notional": 400.0,
-              "now_px": 1.0639,
+              "now_px": 1.0688,
               "opened_at": "12-14 13:11",
-              "pnl_pct": -30.14,
-              "rem_hours": 50.6,
+              "pnl_pct": -30.74,
+              "rem_hours": 50.1,
               "symbol": "O",
               "tp_px": 0.7520815536000001,
-              "unrealized": -120.58
-            },
-            {
-              "avg_entry": 0.01344731,
-              "funding": -0.17,
-              "legs": 1,
-              "next_dca": 0.017481503000000002,
-              "notional": 200.0,
-              "now_px": 0.01242,
-              "opened_at": "12-14 07:31",
-              "pnl_pct": 7.64,
-              "rem_hours": 44.9,
-              "symbol": "SPK",
-              "tp_px": 0.0123715252,
-              "unrealized": 15.28
+              "unrealized": -122.97
             }
           ],
-          "roi_pct": 43.55,
-          "unrealized": -105.3,
+          "roi_pct": 45.07,
+          "unrealized": -122.97,
           "virtuals": [
             {
               "entry_px": 2.1146,
               "gain_pct": 11.5,
               "inst_id": "LIT-USDT-SWAP",
-              "now_px": 1.9914,
+              "now_px": 2.0084,
               "opened_at": "12-13 17:08",
-              "pnl_pct": 5.83,
-              "rem_hours": 30.6,
+              "pnl_pct": 5.02,
+              "rem_hours": 30.0,
               "rsi": 77.0,
               "score": 32.1,
               "symbol": "LIT",
-              "to_trigger_pct": 11.5,
+              "to_trigger_pct": 10.55,
               "trigger_px": 2.2203299999999997
             }
           ],
-          "wins": 31,
+          "wins": 32,
           "seed": 1000.0
         }
       },
@@ -933,9 +931,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -4.0,
+            "chg_24h": -3.24,
             "filter_ok": true,
-            "px": 45582.1
+            "px": 45678.8
           },
           "closed": 7,
           "closed_recent": [
@@ -1018,7 +1016,7 @@
             }
           ],
           "confirmed": 1048.4,
-          "eval": 1048.4,
+          "eval": 1048.74,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1113,13 +1111,35 @@
           "label": "Bitget",
           "live": true,
           "losses": 1,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 1.0692,
+              "expire_at": "12-17 11:05",
+              "funding": 0.0,
+              "inst_id": "OUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 1.0686,
+              "opened_at": "12-15 11:05",
+              "pnl_pct_3x": 0.16835016835014982,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 20.067377877596854,
+              "sl_px": 1.28304,
+              "status": "open",
+              "symbol": "O",
+              "tp_dist_pct": 5.947220662549134,
+              "tp_pct": 6,
+              "tp_px": 1.005048,
+              "unrealized": 0.34
+            }
+          ],
           "roi_pct": 4.84,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0.0,
+          "slots_used": 1,
+          "unrealized": 0.34,
           "wins": 6
         },
         "one_x": {}
@@ -1140,12 +1160,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.94,
+            "chg_24h": -3.18,
             "filter_ok": true,
-            "px": 45591.9
+            "px": 45684.0
           },
-          "closed": 6,
+          "closed": 7,
           "closed_recent": [
+            {
+              "equity_after": 1042.1397833333335,
+              "exit_ts": 1797299400.0,
+              "funding": 0.0,
+              "inst_id": "CFGUSDT",
+              "legs": 1,
+              "realized": 35.8,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "CFG"
+            },
             {
               "equity_after": 1006.3397833333336,
               "exit_ts": 1797287400.0,
@@ -1213,8 +1244,8 @@
               "symbol": "MIRA"
             }
           ],
-          "confirmed": 1006.34,
-          "eval": 1006.98,
+          "confirmed": 1042.14,
+          "eval": 1042.14,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1292,6 +1323,17 @@
               "roi_pct": 0.63,
               "symbol": "TAIKO",
               "ts": 1797287400.0
+            },
+            {
+              "dt": "12-15 10:50",
+              "equity": 1042.1,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 35.8,
+              "result": "익절",
+              "roi_pct": 4.21,
+              "symbol": "CFG",
+              "ts": 1797299400.0
             }
           ],
           "key": "binance",
@@ -1300,34 +1342,34 @@
           "losses": 1,
           "positions": [
             {
-              "avg_entry": 0.05602,
-              "expire_at": "12-17 10:35",
+              "avg_entry": 1.0714,
+              "expire_at": "12-17 11:05",
               "funding": 0.0,
-              "inst_id": "CFGUSDT",
+              "inst_id": "OUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.05596,
-              "opened_at": "12-15 10:35",
-              "pnl_pct_3x": 0.3213138164940961,
+              "now_px": 1.0714,
+              "opened_at": "12-15 11:05",
+              "pnl_pct_3x": 0.0,
               "realized": 0.0,
               "rem_hours": 48.0,
-              "sl_dist_pct": 20.12866333095066,
-              "sl_px": 0.06722399999999999,
+              "sl_dist_pct": 20.000000000000004,
+              "sl_px": 1.28568,
               "status": "open",
-              "symbol": "CFG",
-              "tp_dist_pct": 5.899213724088641,
+              "symbol": "O",
+              "tp_dist_pct": 6.000000000000001,
               "tp_pct": 6,
-              "tp_px": 0.0526588,
-              "unrealized": 0.64
+              "tp_px": 1.007116,
+              "unrealized": 0.0
             }
           ],
-          "roi_pct": 0.63,
+          "roi_pct": 4.21,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": 0.64,
-          "wins": 5
+          "unrealized": 0.0,
+          "wins": 6
         },
         "one_x": {}
       },
