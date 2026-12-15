@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 09:07:54 KST",
+  "updated_at": "2026-12-15 10:35:15 KST",
   "btc": {
-    "chg_24h": -3.99,
+    "chg_24h": -3.29,
     "filter_ok": true,
-    "px": 45792.7
+    "px": 45586.5
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -38,17 +38,6 @@
               "source": "live_eval",
               "status": "sl",
               "symbol": "O"
-            },
-            {
-              "equity_after": 1993.8374935971628,
-              "exit_ts": 1797210061.3806164,
-              "funding": 0.34,
-              "inst_id": "CAP-USDT-SWAP",
-              "legs": 1,
-              "realized": 0.7,
-              "source": "live_eval",
-              "status": "expire",
-              "symbol": "CAP"
             }
           ],
           "confirmed": 1806.4,
@@ -451,8 +440,8 @@
         },
         "one_x": {
           "closed": 35,
-          "confirmed": 1435.5,
-          "eval": 1327.8,
+          "confirmed": 1435.53,
+          "eval": 1330.23,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -879,48 +868,48 @@
           "positions": [
             {
               "avg_entry": 0.8174799495652174,
-              "funding": 0.04,
+              "funding": 0.06,
               "legs": 2,
               "next_dca": 1.157048544,
               "notional": 400.0,
-              "now_px": 1.0603,
+              "now_px": 1.0639,
               "opened_at": "12-14 13:11",
-              "pnl_pct": -29.7,
-              "rem_hours": 52.1,
+              "pnl_pct": -30.14,
+              "rem_hours": 50.6,
               "symbol": "O",
               "tp_px": 0.7520815536000001,
-              "unrealized": -118.81
+              "unrealized": -120.58
             },
             {
               "avg_entry": 0.01344731,
-              "funding": -0.18,
+              "funding": -0.17,
               "legs": 1,
               "next_dca": 0.017481503000000002,
               "notional": 200.0,
-              "now_px": 0.0127,
+              "now_px": 0.01242,
               "opened_at": "12-14 07:31",
-              "pnl_pct": 5.56,
-              "rem_hours": 46.4,
+              "pnl_pct": 7.64,
+              "rem_hours": 44.9,
               "symbol": "SPK",
               "tp_px": 0.0123715252,
-              "unrealized": 11.11
+              "unrealized": 15.28
             }
           ],
           "roi_pct": 43.55,
-          "unrealized": -107.7,
+          "unrealized": -105.3,
           "virtuals": [
             {
               "entry_px": 2.1146,
               "gain_pct": 11.5,
               "inst_id": "LIT-USDT-SWAP",
-              "now_px": 1.9839,
+              "now_px": 1.9914,
               "opened_at": "12-13 17:08",
-              "pnl_pct": 6.18,
-              "rem_hours": 32.0,
+              "pnl_pct": 5.83,
+              "rem_hours": 30.6,
               "rsi": 77.0,
               "score": 32.1,
               "symbol": "LIT",
-              "to_trigger_pct": 11.92,
+              "to_trigger_pct": 11.5,
               "trigger_px": 2.2203299999999997
             }
           ],
@@ -944,9 +933,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.92,
+            "chg_24h": -4.0,
             "filter_ok": true,
-            "px": 45792.0
+            "px": 45582.1
           },
           "closed": 7,
           "closed_recent": [
@@ -1151,9 +1140,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.95,
+            "chg_24h": -3.94,
             "filter_ok": true,
-            "px": 45793.2
+            "px": 45591.9
           },
           "closed": 6,
           "closed_recent": [
@@ -1225,7 +1214,7 @@
             }
           ],
           "confirmed": 1006.34,
-          "eval": 1006.34,
+          "eval": 1006.98,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1309,13 +1298,35 @@
           "label": "Binance",
           "live": true,
           "losses": 1,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.05602,
+              "expire_at": "12-17 10:35",
+              "funding": 0.0,
+              "inst_id": "CFGUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.05596,
+              "opened_at": "12-15 10:35",
+              "pnl_pct_3x": 0.3213138164940961,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 20.12866333095066,
+              "sl_px": 0.06722399999999999,
+              "status": "open",
+              "symbol": "CFG",
+              "tp_dist_pct": 5.899213724088641,
+              "tp_pct": 6,
+              "tp_px": 0.0526588,
+              "unrealized": 0.64
+            }
+          ],
           "roi_pct": 0.63,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0.0,
+          "slots_used": 1,
+          "unrealized": 0.64,
           "wins": 5
         },
         "one_x": {}
