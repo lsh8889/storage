@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 23:35:24 KST",
+  "updated_at": "2026-12-17 01:08:28 KST",
   "btc": {
-    "chg_24h": -3.58,
+    "chg_24h": -4.78,
     "filter_ok": true,
-    "px": 43429.7
+    "px": 42827.1
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -21,7 +21,7 @@
         "issued_date": "2026-11-26",
         "expires_date": "2027-02-24",
         "status": "active",
-        "days_left": 69,
+        "days_left": 68,
         "ip_whitelist": "미지정 (90일 만료형)"
       },
       "stats": {
@@ -38,17 +38,6 @@
               "source": "live_eval",
               "status": "tp",
               "symbol": "BARD"
-            },
-            {
-              "equity_after": 1955.563648203703,
-              "exit_ts": 1797350400.0,
-              "funding": 0.01,
-              "inst_id": "O-USDT-SWAP",
-              "legs": 1,
-              "realized": 41.81,
-              "source": "live_eval",
-              "status": "tp",
-              "symbol": "O"
             }
           ],
           "confirmed": 1991.4,
@@ -495,8 +484,8 @@
         },
         "one_x": {
           "closed": 36,
-          "confirmed": 1449.34,
-          "eval": 1396.85,
+          "confirmed": 1446.7,
+          "eval": 1326.43,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -935,76 +924,76 @@
           "positions": [
             {
               "avg_entry": 0.077554486,
-              "funding": -2.0,
+              "funding": -4.92,
               "legs": 1,
               "next_dca": 0.10082083180000001,
               "notional": 200.0,
-              "now_px": 0.07811,
+              "now_px": 0.07788,
               "opened_at": "12-16 22:30",
-              "pnl_pct": -0.72,
-              "rem_hours": 70.9,
+              "pnl_pct": -0.42,
+              "rem_hours": 69.4,
               "symbol": "BARD",
               "tp_px": 0.07135012712000001,
-              "unrealized": -1.43
+              "unrealized": -0.84
             },
             {
               "avg_entry": 0.9061223537349398,
-              "funding": 0.66,
+              "funding": 0.93,
               "legs": 3,
               "next_dca": null,
               "notional": 600.0,
-              "now_px": 1.0033,
+              "now_px": 1.1099,
               "opened_at": "12-14 13:11",
-              "pnl_pct": -10.72,
-              "rem_hours": 13.6,
+              "pnl_pct": -22.49,
+              "rem_hours": 12.0,
               "symbol": "O",
               "tp_px": 0.8336325654361446,
-              "unrealized": -64.35
+              "unrealized": -134.93
             },
             {
               "avg_entry": 25.5958798,
-              "funding": 0.02,
+              "funding": 0.03,
               "legs": 1,
               "next_dca": 33.27464374,
               "notional": 200.0,
-              "now_px": 23.895,
+              "now_px": 23.612,
               "opened_at": "12-16 20:37",
-              "pnl_pct": 6.65,
-              "rem_hours": 69.0,
+              "pnl_pct": 7.75,
+              "rem_hours": 67.5,
               "symbol": "VVV",
               "tp_px": 23.548209416,
-              "unrealized": 13.29
+              "unrealized": 15.5
             }
           ],
-          "roi_pct": 44.93,
-          "unrealized": -52.49,
+          "roi_pct": 44.67,
+          "unrealized": -120.27,
           "virtuals": [
             {
               "entry_px": 0.1917,
               "gain_pct": 14.7,
               "inst_id": "EDGE-USDT-SWAP",
-              "now_px": 0.196,
+              "now_px": 0.1806,
               "opened_at": "12-16 21:08",
-              "pnl_pct": -2.24,
-              "rem_hours": 69.5,
+              "pnl_pct": 5.79,
+              "rem_hours": 68.0,
               "rsi": 76.2,
               "score": 38.6,
               "symbol": "EDGE",
-              "to_trigger_pct": 2.7,
+              "to_trigger_pct": 11.45,
               "trigger_px": 0.20128500000000002
             },
             {
               "entry_px": 0.07534,
               "gain_pct": 11.1,
               "inst_id": "IMX-USDT-SWAP",
-              "now_px": 0.07196,
+              "now_px": 0.07026,
               "opened_at": "12-16 14:08",
-              "pnl_pct": 4.49,
-              "rem_hours": 62.5,
+              "pnl_pct": 6.74,
+              "rem_hours": 61.0,
               "rsi": 76.6,
               "score": 20.9,
               "symbol": "IMX",
-              "to_trigger_pct": 9.93,
+              "to_trigger_pct": 12.59,
               "trigger_px": 0.07910700000000001
             }
           ],
@@ -1028,9 +1017,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.32,
+            "chg_24h": -4.8,
             "filter_ok": true,
-            "px": 43422.1
+            "px": 42820.0
           },
           "closed": 13,
           "closed_recent": [
@@ -1268,9 +1257,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.56,
+            "chg_24h": -4.94,
             "filter_ok": true,
-            "px": 43441.5
+            "px": 42827.4
           },
           "closed": 12,
           "closed_recent": [
