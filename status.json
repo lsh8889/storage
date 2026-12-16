@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 04:08:23 KST",
+  "updated_at": "2026-12-17 05:05:24 KST",
   "btc": {
-    "chg_24h": -4.28,
+    "chg_24h": -3.47,
     "filter_ok": true,
-    "px": 43509.8
+    "px": 43844.4
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -484,8 +484,8 @@
         },
         "one_x": {
           "closed": 37,
-          "confirmed": 1462.22,
-          "eval": 1285.91,
+          "confirmed": 1461.85,
+          "eval": 1359.45,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -936,17 +936,17 @@
           "positions": [
             {
               "avg_entry": 0.077554486,
-              "funding": -6.07,
+              "funding": -6.44,
               "legs": 1,
               "next_dca": 0.10082083180000001,
               "notional": 200.0,
-              "now_px": 0.07642,
+              "now_px": 0.07801,
               "opened_at": "12-16 22:30",
-              "pnl_pct": 1.46,
-              "rem_hours": 66.4,
+              "pnl_pct": -0.59,
+              "rem_hours": 65.4,
               "symbol": "BARD",
               "tp_px": 0.07135012712000001,
-              "unrealized": 2.93
+              "unrealized": -1.17
             },
             {
               "avg_entry": 0.9061223537349398,
@@ -954,17 +954,17 @@
               "legs": 3,
               "next_dca": null,
               "notional": 600.0,
-              "now_px": 1.1768,
+              "now_px": 1.059,
               "opened_at": "12-14 13:11",
-              "pnl_pct": -29.87,
-              "rem_hours": 9.0,
+              "pnl_pct": -16.87,
+              "rem_hours": 8.1,
               "symbol": "O",
               "tp_px": 0.8336325654361446,
-              "unrealized": -179.23
+              "unrealized": -101.23
             }
           ],
-          "roi_pct": 46.22,
-          "unrealized": -176.31,
+          "roi_pct": 46.19,
+          "unrealized": -102.4,
           "virtuals": [],
           "wins": 33,
           "seed": 1000.0
@@ -986,12 +986,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -4.31,
+            "chg_24h": -3.52,
             "filter_ok": true,
-            "px": 43514.6
+            "px": 43837.3
           },
-          "closed": 13,
+          "closed": 14,
           "closed_recent": [
+            {
+              "equity_after": 1269.2085333333332,
+              "exit_ts": 1797450600.0,
+              "funding": 0.0,
+              "inst_id": "FFUSDT",
+              "legs": 1,
+              "realized": 35.8,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "FF"
+            },
             {
               "equity_after": 1273.4983333333332,
               "exit_ts": 1797426000.0,
@@ -1004,8 +1015,8 @@
               "symbol": "TAIKO"
             }
           ],
-          "confirmed": 1337.49,
-          "eval": 1341.01,
+          "confirmed": 1373.29,
+          "eval": 1373.29,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1160,42 +1171,31 @@
               "roi_pct": 33.75,
               "symbol": "TAIKO",
               "ts": 1797426000.0
+            },
+            {
+              "dt": "12-17 04:50",
+              "equity": 1373.3,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 35.8,
+              "result": "익절",
+              "roi_pct": 37.33,
+              "symbol": "FF",
+              "ts": 1797450600.0
             }
           ],
           "key": "bitget",
           "label": "Bitget",
           "live": true,
           "losses": 1,
-          "positions": [
-            {
-              "avg_entry": 0.04602,
-              "expire_at": "12-19 04:07",
-              "funding": 0.0,
-              "inst_id": "FFUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.04575,
-              "opened_at": "12-17 04:07",
-              "pnl_pct_3x": 1.7601043024771799,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 20.708196721311467,
-              "sl_px": 0.055223999999999995,
-              "status": "open",
-              "symbol": "FF",
-              "tp_dist_pct": 5.445245901639358,
-              "tp_pct": 6,
-              "tp_px": 0.04325879999999999,
-              "unrealized": 3.52
-            }
-          ],
-          "roi_pct": 33.75,
+          "positions": [],
+          "roi_pct": 37.33,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": 3.52,
-          "wins": 12
+          "slots_used": 0,
+          "unrealized": 0.0,
+          "wins": 13
         },
         "one_x": {}
       },
@@ -1215,12 +1215,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -4.46,
+            "chg_24h": -3.65,
             "filter_ok": true,
-            "px": 43509.2
+            "px": 43833.6
           },
-          "closed": 12,
+          "closed": 13,
           "closed_recent": [
+            {
+              "equity_after": 1227.1657813333334,
+              "exit_ts": 1797450600.0,
+              "funding": 0.0,
+              "inst_id": "FFUSDT",
+              "legs": 1,
+              "realized": 35.8,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "FF"
+            },
             {
               "equity_after": 1231.2318773333334,
               "exit_ts": 1797425700.0,
@@ -1244,8 +1255,8 @@
               "symbol": "MIRA"
             }
           ],
-          "confirmed": 1293.37,
-          "eval": 1295.46,
+          "confirmed": 1329.17,
+          "eval": 1329.17,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1389,42 +1400,31 @@
               "roi_pct": 29.34,
               "symbol": "TAIKO",
               "ts": 1797425700.0
+            },
+            {
+              "dt": "12-17 04:50",
+              "equity": 1329.2,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 35.8,
+              "result": "익절",
+              "roi_pct": 32.92,
+              "symbol": "FF",
+              "ts": 1797450600.0
             }
           ],
           "key": "binance",
           "label": "Binance",
           "live": true,
           "losses": 1,
-          "positions": [
-            {
-              "avg_entry": 0.046,
-              "expire_at": "12-19 04:07",
-              "funding": 0.0,
-              "inst_id": "FFUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.04584,
-              "opened_at": "12-17 04:07",
-              "pnl_pct_3x": 1.043478260869568,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 20.41884816753927,
-              "sl_px": 0.0552,
-              "status": "open",
-              "symbol": "FF",
-              "tp_dist_pct": 5.671902268760919,
-              "tp_pct": 6,
-              "tp_px": 0.043239999999999994,
-              "unrealized": 2.09
-            }
-          ],
-          "roi_pct": 29.34,
+          "positions": [],
+          "roi_pct": 32.92,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": 2.09,
-          "wins": 11
+          "slots_used": 0,
+          "unrealized": 0.0,
+          "wins": 12
         },
         "one_x": {}
       },
