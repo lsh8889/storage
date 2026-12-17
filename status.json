@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 05:05:24 KST",
+  "updated_at": "2026-12-17 09:50:24 KST",
   "btc": {
-    "chg_24h": -3.47,
+    "chg_24h": -0.11,
     "filter_ok": true,
-    "px": 43844.4
+    "px": 44402.6
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -41,7 +41,7 @@
             }
           ],
           "confirmed": 1991.4,
-          "eval": 1991.4,
+          "eval": 1990.3,
           "history": [
             {
               "dt": "11-26 15:45",
@@ -474,18 +474,41 @@
             }
           ],
           "losses": 5,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 1.1519,
+              "exit_ts": null,
+              "expire_at": "12-19 09:46",
+              "funding": 0.0,
+              "inst_id": "O-USDT-SWAP",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 1.154,
+              "opened_at": "12-17 09:46",
+              "pnl_pct_3x": -0.5469224759093648,
+              "realized": 0.0,
+              "rem_hours": 47.9,
+              "sl_dist_pct": 19.781629116117855,
+              "sl_px": 1.38228,
+              "status": "open",
+              "symbol": "O",
+              "tp_dist_pct": 7.169237435008681,
+              "tp_pct": 7,
+              "tp_px": 1.0712669999999997,
+              "unrealized": -1.0938449518187296
+            }
+          ],
           "roi_pct": 86.5,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0,
+          "slots_used": 1,
+          "unrealized": -1.1,
           "wins": 33,
           "seed": 1067.57
         },
         "one_x": {
           "closed": 37,
-          "confirmed": 1461.85,
-          "eval": 1359.45,
+          "confirmed": 1459.35,
+          "eval": 1294.67,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -936,35 +959,49 @@
           "positions": [
             {
               "avg_entry": 0.077554486,
-              "funding": -6.44,
+              "funding": -9.12,
               "legs": 1,
               "next_dca": 0.10082083180000001,
               "notional": 200.0,
-              "now_px": 0.07801,
+              "now_px": 0.07778,
               "opened_at": "12-16 22:30",
-              "pnl_pct": -0.59,
-              "rem_hours": 65.4,
+              "pnl_pct": -0.29,
+              "rem_hours": 60.7,
               "symbol": "BARD",
               "tp_px": 0.07135012712000001,
-              "unrealized": -1.17
+              "unrealized": -0.58
             },
             {
               "avg_entry": 0.9061223537349398,
-              "funding": 0.93,
+              "funding": 1.12,
               "legs": 3,
               "next_dca": null,
               "notional": 600.0,
-              "now_px": 1.059,
+              "now_px": 1.154,
               "opened_at": "12-14 13:11",
-              "pnl_pct": -16.87,
-              "rem_hours": 8.1,
+              "pnl_pct": -27.36,
+              "rem_hours": 3.3,
               "symbol": "O",
               "tp_px": 0.8336325654361446,
-              "unrealized": -101.23
+              "unrealized": -164.14
+            },
+            {
+              "avg_entry": 0.027434512,
+              "funding": 0.0,
+              "legs": 1,
+              "next_dca": 0.035664865600000005,
+              "notional": 200.0,
+              "now_px": 0.02743,
+              "opened_at": "12-17 09:28",
+              "pnl_pct": 0.02,
+              "rem_hours": 71.6,
+              "symbol": "SENT",
+              "tp_px": 0.02523975104,
+              "unrealized": 0.03
             }
           ],
-          "roi_pct": 46.19,
-          "unrealized": -102.4,
+          "roi_pct": 45.94,
+          "unrealized": -164.68,
           "virtuals": [],
           "wins": 33,
           "seed": 1000.0
@@ -986,9 +1023,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.52,
+            "chg_24h": -0.02,
             "filter_ok": true,
-            "px": 43837.3
+            "px": 44397.3
           },
           "closed": 14,
           "closed_recent": [
@@ -1016,7 +1053,7 @@
             }
           ],
           "confirmed": 1373.29,
-          "eval": 1373.29,
+          "eval": 1367.85,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1188,13 +1225,35 @@
           "label": "Bitget",
           "live": true,
           "losses": 1,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 1.1479,
+              "expire_at": "12-19 09:50",
+              "funding": 0.0,
+              "inst_id": "OUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 1.1583,
+              "opened_at": "12-17 09:50",
+              "pnl_pct_3x": -2.7180067950170366,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 18.922558922558895,
+              "sl_px": 1.3774799999999998,
+              "status": "open",
+              "symbol": "O",
+              "tp_dist_pct": 7.83501683501686,
+              "tp_pct": 7,
+              "tp_px": 1.0675469999999998,
+              "unrealized": -5.44
+            }
+          ],
           "roi_pct": 37.33,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0.0,
+          "slots_used": 1,
+          "unrealized": -5.44,
           "wins": 13
         },
         "one_x": {}
@@ -1215,9 +1274,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.65,
+            "chg_24h": -0.23,
             "filter_ok": true,
-            "px": 43833.6
+            "px": 44390.0
           },
           "closed": 13,
           "closed_recent": [
@@ -1256,7 +1315,7 @@
             }
           ],
           "confirmed": 1329.17,
-          "eval": 1329.17,
+          "eval": 1334.93,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1417,13 +1476,35 @@
           "label": "Binance",
           "live": true,
           "losses": 1,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 1.1569,
+              "expire_at": "12-19 09:50",
+              "funding": 0.0,
+              "inst_id": "OUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 1.1458,
+              "opened_at": "12-17 09:50",
+              "pnl_pct_3x": 2.8783818826173677,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 21.16250654564497,
+              "sl_px": 1.38828,
+              "status": "open",
+              "symbol": "O",
+              "tp_dist_pct": 6.099057427125146,
+              "tp_pct": 7,
+              "tp_px": 1.075917,
+              "unrealized": 5.76
+            }
+          ],
           "roi_pct": 32.92,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0.0,
+          "slots_used": 1,
+          "unrealized": 5.76,
           "wins": 12
         },
         "one_x": {}
