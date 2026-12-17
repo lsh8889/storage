@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 13:05:29 KST",
+  "updated_at": "2026-12-17 15:23:07 KST",
   "btc": {
-    "chg_24h": 0.2,
+    "chg_24h": 1.39,
     "filter_ok": true,
-    "px": 45128.1
+    "px": 44997.7
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -26,8 +26,19 @@
       },
       "stats": {
         "three_x": {
-          "closed": 39,
+          "closed": 40,
           "closed_recent": [
+            {
+              "equity_after": 2168.3636482037027,
+              "exit_ts": 1797487500.0,
+              "funding": -8.0,
+              "inst_id": "NOT-USDT-SWAP",
+              "legs": 2,
+              "realized": 135.2,
+              "source": "live_eval",
+              "status": "tp",
+              "symbol": "NOT"
+            },
             {
               "equity_after": 2033.163648203703,
               "exit_ts": 1797479100.0,
@@ -51,8 +62,8 @@
               "symbol": "BARD"
             }
           ],
-          "confirmed": 2033.2,
-          "eval": 2039.1,
+          "confirmed": 2168.4,
+          "eval": 2184.2,
           "history": [
             {
               "dt": "11-26 15:45",
@@ -493,6 +504,17 @@
               "roi_pct": 90.4,
               "symbol": "O",
               "ts": 1797479100.0
+            },
+            {
+              "dt": "12-17 15:05",
+              "equity": 2168.4,
+              "funding": -8.0,
+              "legs": 2,
+              "pnl": 135.2,
+              "result": "익절",
+              "roi_pct": 103.1,
+              "symbol": "NOT",
+              "ts": 1797487500.0
             }
           ],
           "losses": 5,
@@ -501,36 +523,36 @@
               "avg_entry": 0.02734,
               "exit_ts": null,
               "expire_at": "12-19 10:16",
-              "funding": 0.01,
+              "funding": 0.02,
               "inst_id": "SENT-USDT-SWAP",
               "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.02707,
+              "notional": 400.0,
+              "now_px": 0.02698,
               "opened_at": "12-17 10:16",
-              "pnl_pct_3x": 2.9626920263350334,
+              "pnl_pct_3x": 3.9502560351133784,
               "realized": 0.0,
-              "rem_hours": 45.2,
-              "sl_dist_pct": 21.196896933875127,
+              "rem_hours": 42.9,
+              "sl_dist_pct": 21.601186063750912,
               "sl_px": 0.032808,
               "status": "open",
               "symbol": "SENT",
-              "tp_dist_pct": 5.062430735131144,
+              "tp_dist_pct": 4.745737583395111,
               "tp_pct": 6,
               "tp_px": 0.0256996,
-              "unrealized": 5.935384052670067
+              "unrealized": 15.821024140453513
             }
           ],
-          "roi_pct": 90.4,
+          "roi_pct": 103.1,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": 5.9,
-          "wins": 34,
+          "unrealized": 15.8,
+          "wins": 35,
           "seed": 1067.57
         },
         "one_x": {
-          "closed": 37,
-          "confirmed": 1458.02,
-          "eval": 1359.29,
+          "closed": 39,
+          "confirmed": 1416.77,
+          "eval": 1419.83,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -975,57 +997,82 @@
               "roi_pct": 46.34,
               "symbol": "VVV",
               "ts": 1797438960.0
+            },
+            {
+              "dt": "12-17 13:38",
+              "equity": 1402.91,
+              "funding": 1.15,
+              "hours": 72.5,
+              "legs": 3,
+              "pnl": -53.62,
+              "result": "만기",
+              "roi_pct": 40.29,
+              "symbol": "O",
+              "ts": 1797482280.0
+            },
+            {
+              "dt": "12-17 15:06",
+              "equity": 1416.77,
+              "funding": 0.0,
+              "hours": 1.0,
+              "legs": 1,
+              "pnl": 15.18,
+              "result": "익절",
+              "roi_pct": 41.68,
+              "symbol": "NOT",
+              "ts": 1797487560.0
             }
           ],
-          "losses": 4,
+          "losses": 5,
           "positions": [
             {
               "avg_entry": 0.077554486,
-              "funding": -10.45,
+              "funding": -12.16,
               "legs": 1,
               "next_dca": 0.10082083180000001,
               "notional": 200.0,
-              "now_px": 0.07574,
+              "now_px": 0.07765,
               "opened_at": "12-16 22:30",
-              "pnl_pct": 2.34,
-              "rem_hours": 57.4,
+              "pnl_pct": -0.12,
+              "rem_hours": 55.1,
               "symbol": "BARD",
               "tp_px": 0.07135012712000001,
-              "unrealized": 4.68
-            },
-            {
-              "avg_entry": 0.9061223537349398,
-              "funding": 1.12,
-              "legs": 3,
-              "next_dca": null,
-              "notional": 600.0,
-              "now_px": 1.0663,
-              "opened_at": "12-14 13:11",
-              "pnl_pct": -17.68,
-              "rem_hours": 0.1,
-              "symbol": "O",
-              "tp_px": 0.8336325654361446,
-              "unrealized": -106.06
+              "unrealized": -0.25
             },
             {
               "avg_entry": 0.027434512,
-              "funding": 0.0,
+              "funding": 0.01,
               "legs": 1,
               "next_dca": 0.035664865600000005,
               "notional": 200.0,
-              "now_px": 0.02707,
+              "now_px": 0.02698,
               "opened_at": "12-17 09:28",
-              "pnl_pct": 1.33,
-              "rem_hours": 68.4,
+              "pnl_pct": 1.66,
+              "rem_hours": 66.1,
               "symbol": "SENT",
               "tp_px": 0.02523975104,
-              "unrealized": 2.66
+              "unrealized": 3.31
             }
           ],
-          "roi_pct": 45.8,
-          "unrealized": -98.73,
-          "virtuals": [],
-          "wins": 33,
+          "roi_pct": 41.68,
+          "unrealized": 3.07,
+          "virtuals": [
+            {
+              "entry_px": 0.10858,
+              "gain_pct": 12.3,
+              "inst_id": "ENA-USDT-SWAP",
+              "now_px": 0.10847,
+              "opened_at": "12-17 15:08",
+              "pnl_pct": 0.1,
+              "rem_hours": 71.8,
+              "rsi": 75.0,
+              "score": 30.3,
+              "symbol": "ENA",
+              "to_trigger_pct": 5.11,
+              "trigger_px": 0.114009
+            }
+          ],
+          "wins": 34,
           "seed": 1000.0
         }
       },
@@ -1045,12 +1092,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.28,
+            "chg_24h": 1.14,
             "filter_ok": true,
-            "px": 45126.1
+            "px": 44999.9
           },
-          "closed": 15,
+          "closed": 16,
           "closed_recent": [
+            {
+              "equity_after": 1352.8085333333331,
+              "exit_ts": 1797487500.0,
+              "funding": 0.0,
+              "inst_id": "NOTUSDT",
+              "legs": 1,
+              "realized": 41.8,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "NOT"
+            },
             {
               "equity_after": 1311.0085333333332,
               "exit_ts": 1797479400.0,
@@ -1085,8 +1143,8 @@
               "symbol": "TAIKO"
             }
           ],
-          "confirmed": 1415.09,
-          "eval": 1416.6,
+          "confirmed": 1456.89,
+          "eval": 1456.89,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1263,42 +1321,31 @@
               "roi_pct": 41.51,
               "symbol": "O",
               "ts": 1797479400.0
+            },
+            {
+              "dt": "12-17 15:05",
+              "equity": 1456.9,
+              "funding": 0.0,
+              "legs": 1,
+              "pnl": 41.8,
+              "result": "익절",
+              "roi_pct": 45.69,
+              "symbol": "NOT",
+              "ts": 1797487500.0
             }
           ],
           "key": "bitget",
           "label": "Bitget",
           "live": true,
           "losses": 1,
-          "positions": [
-            {
-              "avg_entry": 0.000437,
-              "expire_at": "12-19 13:05",
-              "funding": 0.0,
-              "inst_id": "NOTUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.0004359,
-              "opened_at": "12-17 13:05",
-              "pnl_pct_3x": 0.7551487414187454,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 20.30282174810735,
-              "sl_px": 0.0005244,
-              "status": "open",
-              "symbol": "NOT",
-              "tp_dist_pct": 6.765313145216808,
-              "tp_pct": 7,
-              "tp_px": 0.00040640999999999995,
-              "unrealized": 1.51
-            }
-          ],
-          "roi_pct": 41.51,
+          "positions": [],
+          "roi_pct": 45.69,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": 1.51,
-          "wins": 14
+          "slots_used": 0,
+          "unrealized": 0.0,
+          "wins": 15
         },
         "one_x": {}
       },
@@ -1318,9 +1365,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.16,
+            "chg_24h": 0.96,
             "filter_ok": true,
-            "px": 45122.6
+            "px": 44998.9
           },
           "closed": 14,
           "closed_recent": [
