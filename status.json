@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 03:05:51 KST",
+  "updated_at": "2026-12-19 07:08:05 KST",
   "btc": {
-    "chg_24h": -0.82,
+    "chg_24h": 0.6,
     "filter_ok": true,
-    "px": 45808.8
+    "px": 45991.1
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -60,21 +60,10 @@
               "source": "live_eval",
               "status": "tp",
               "symbol": "NOT"
-            },
-            {
-              "equity_after": 2488.9546321455114,
-              "exit_ts": 1797541800.0,
-              "funding": 0.0,
-              "inst_id": "O-USDT-SWAP",
-              "legs": 1,
-              "realized": 71.6,
-              "source": "live_eval",
-              "status": "tp",
-              "symbol": "O"
             }
           ],
           "confirmed": 1727.5,
-          "eval": 1733.1,
+          "eval": 1744.5,
           "history": [
             {
               "dt": "11-26 15:45",
@@ -600,58 +589,80 @@
               "avg_entry": 0.02734,
               "exit_ts": null,
               "expire_at": "12-19 10:16",
-              "funding": 0.09928071626867999,
+              "funding": 0.10928071626867998,
               "inst_id": "SENT-USDT-SWAP",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.02706,
+              "now_px": 0.02745,
               "opened_at": "12-17 10:16",
-              "pnl_pct_3x": 3.0724213606437347,
+              "pnl_pct_3x": -1.207022677395746,
               "realized": 0.0,
-              "rem_hours": 7.2,
-              "sl_dist_pct": 21.241685144124155,
+              "rem_hours": 3.1,
+              "sl_dist_pct": 19.519125683060103,
               "sl_px": 0.032808,
               "status": "open",
               "symbol": "SENT",
-              "tp_dist_pct": 6.037694013303774,
+              "tp_dist_pct": 7.372677595628413,
               "tp_pct": 7,
               "tp_px": 0.0254262,
-              "unrealized": 6.24412343755615
+              "unrealized": -2.304764638522812
             },
             {
               "avg_entry": 0.0002933,
               "exit_ts": null,
               "expire_at": "12-20 12:46",
-              "funding": -2.05871516269594,
+              "funding": -2.3997784822217203,
               "inst_id": "NOT-USDT-SWAP",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.0002926,
+              "now_px": 0.0002872,
               "opened_at": "12-18 12:46",
-              "pnl_pct_3x": 0.7159904534605825,
+              "pnl_pct_3x": 6.239345380156822,
               "realized": 0.0,
-              "rem_hours": 33.7,
-              "sl_dist_pct": 20.287081339712902,
+              "rem_hours": 29.6,
+              "sl_dist_pct": 22.54874651810584,
               "sl_px": 0.00035195999999999996,
               "status": "open",
               "symbol": "NOT",
-              "tp_dist_pct": 6.777511961722505,
+              "tp_dist_pct": 5.024721448467975,
               "tp_pct": 7,
               "tp_px": 0.00027276899999999996,
-              "unrealized": -0.626734255774775
+              "unrealized": 10.078912278091924
+            },
+            {
+              "avg_entry": 0.155,
+              "exit_ts": null,
+              "expire_at": "12-21 07:01",
+              "funding": 0.0,
+              "inst_id": "MMT-USDT-SWAP",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.1526,
+              "opened_at": "12-19 07:01",
+              "pnl_pct_3x": 4.6451612903225525,
+              "realized": 0.0,
+              "rem_hours": 47.9,
+              "sl_dist_pct": 21.887287024901692,
+              "sl_px": 0.186,
+              "status": "open",
+              "symbol": "MMT",
+              "tp_dist_pct": 5.537352555701188,
+              "tp_pct": 7,
+              "tp_px": 0.14415,
+              "unrealized": 9.290322580645105
             }
           ],
           "roi_pct": 61.8,
           "slots_max": 3,
-          "slots_used": 2,
-          "unrealized": 5.6,
+          "slots_used": 3,
+          "unrealized": 17.1,
           "wins": 39,
           "seed": 1067.57
         },
         "one_x": {
           "closed": 39,
-          "confirmed": 1410.98,
-          "eval": 1414.65,
+          "confirmed": 1410.73,
+          "eval": 1400.17,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -1126,17 +1137,17 @@
           "positions": [
             {
               "avg_entry": 0.077554486,
-              "funding": -18.11,
+              "funding": -18.37,
               "legs": 1,
               "next_dca": 0.10082083180000001,
               "notional": 200.0,
-              "now_px": 0.07604,
+              "now_px": 0.07586,
               "opened_at": "12-16 22:30",
-              "pnl_pct": 1.95,
-              "rem_hours": 19.4,
+              "pnl_pct": 2.18,
+              "rem_hours": 15.4,
               "symbol": "BARD",
               "tp_px": 0.07135012712000001,
-              "unrealized": 3.91
+              "unrealized": 4.37
             },
             {
               "avg_entry": 0.113517292,
@@ -1144,72 +1155,86 @@
               "legs": 1,
               "next_dca": 0.1475724796,
               "notional": 200.0,
-              "now_px": 0.1152,
+              "now_px": 0.12193,
               "opened_at": "12-17 23:01",
-              "pnl_pct": -1.48,
-              "rem_hours": 43.9,
+              "pnl_pct": -7.41,
+              "rem_hours": 39.9,
               "symbol": "ENA",
               "tp_px": 0.10443590864,
-              "unrealized": -2.96
+              "unrealized": -14.82
             },
             {
               "avg_entry": 0.027434512,
-              "funding": 0.1,
+              "funding": 0.11,
               "legs": 1,
               "next_dca": 0.035664865600000005,
               "notional": 200.0,
-              "now_px": 0.02706,
+              "now_px": 0.02745,
               "opened_at": "12-17 09:28",
-              "pnl_pct": 1.37,
-              "rem_hours": 30.4,
+              "pnl_pct": -0.06,
+              "rem_hours": 26.3,
               "symbol": "SENT",
               "tp_px": 0.02523975104,
-              "unrealized": 2.73
+              "unrealized": -0.11
             }
           ],
-          "roi_pct": 41.1,
-          "unrealized": 3.67,
+          "roi_pct": 41.07,
+          "unrealized": -10.57,
           "virtuals": [
             {
               "entry_px": 7.584,
               "gain_pct": 10.9,
               "inst_id": "LINK-USDT-SWAP",
-              "now_px": 7.734,
+              "now_px": 7.832,
               "opened_at": "12-18 00:08",
-              "pnl_pct": -1.98,
-              "rem_hours": 45.0,
+              "pnl_pct": -3.27,
+              "rem_hours": 41.0,
               "rsi": 84.7,
               "score": 42.2,
               "symbol": "LINK",
-              "to_trigger_pct": 2.96,
+              "to_trigger_pct": 1.68,
               "trigger_px": 7.9632
             },
             {
               "entry_px": 0.05576,
               "gain_pct": 10.6,
               "inst_id": "AVNT-USDT-SWAP",
-              "now_px": 0.05658,
+              "now_px": 0.05673,
               "opened_at": "12-17 19:08",
-              "pnl_pct": -1.47,
-              "rem_hours": 40.0,
+              "pnl_pct": -1.74,
+              "rem_hours": 36.0,
               "rsi": 81.8,
               "score": 29.4,
               "symbol": "AVNT",
-              "to_trigger_pct": 3.48,
+              "to_trigger_pct": 3.2,
               "trigger_px": 0.058548
+            },
+            {
+              "entry_px": 0.1983,
+              "gain_pct": 13.3,
+              "inst_id": "STX-USDT-SWAP",
+              "now_px": 0.1983,
+              "opened_at": "12-19 05:08",
+              "pnl_pct": 0.0,
+              "rem_hours": 70.0,
+              "rsi": 72.3,
+              "score": 29.3,
+              "symbol": "STX",
+              "to_trigger_pct": 5.0,
+              "trigger_px": 0.208215
             },
             {
               "entry_px": 0.2542,
               "gain_pct": 10.8,
               "inst_id": "TIA-USDT-SWAP",
-              "now_px": 0.2496,
+              "now_px": 0.2529,
               "opened_at": "12-18 02:38",
-              "pnl_pct": 1.81,
-              "rem_hours": 47.5,
+              "pnl_pct": 0.51,
+              "rem_hours": 43.5,
               "rsi": 74.0,
               "score": 28.6,
               "symbol": "TIA",
-              "to_trigger_pct": 6.94,
+              "to_trigger_pct": 5.54,
               "trigger_px": 0.26691
             }
           ],
@@ -1233,9 +1258,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -0.93,
+            "chg_24h": 0.43,
             "filter_ok": true,
-            "px": 45814.1
+            "px": 45995.1
           },
           "closed": 21,
           "closed_recent": [
@@ -1534,12 +1559,34 @@
           "label": "Bitget",
           "live": true,
           "losses": 4,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.1528,
+              "expire_at": "12-21 07:07",
+              "funding": 0.0,
+              "inst_id": "MMTUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.1528,
+              "opened_at": "12-19 07:07",
+              "pnl_pct_3x": 0.0,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 20.000000000000004,
+              "sl_px": 0.18336,
+              "status": "open",
+              "symbol": "MMT",
+              "tp_dist_pct": 7.000000000000008,
+              "tp_pct": 7,
+              "tp_px": 0.14210399999999998,
+              "unrealized": 0.0
+            }
+          ],
           "roi_pct": -3.12,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
+          "slots_used": 1,
           "unrealized": 0.0,
           "wins": 17
         },
@@ -1561,9 +1608,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -1.0,
+            "chg_24h": 0.38,
             "filter_ok": true,
-            "px": 45786.0
+            "px": 46007.6
           },
           "closed": 20,
           "closed_recent": [
@@ -1613,7 +1660,7 @@
             }
           ],
           "confirmed": 1205.75,
-          "eval": 1199.75,
+          "eval": 1210.7,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1855,31 +1902,52 @@
             {
               "avg_entry": 0.0002899,
               "expire_at": "12-20 14:36",
-              "funding": -1.24,
+              "funding": -1.63,
               "inst_id": "NOTUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.0002922,
+              "now_px": 0.0002871,
               "opened_at": "12-18 14:36",
-              "pnl_pct_3x": -2.380131079682651,
+              "pnl_pct_3x": 2.897550879613674,
               "realized": 0.0,
-              "rem_hours": 35.5,
-              "sl_dist_pct": 19.055441478439427,
+              "rem_hours": 31.5,
+              "sl_dist_pct": 21.17032392894463,
               "sl_px": 0.00034788,
               "status": "open",
               "symbol": "NOT",
-              "tp_dist_pct": 7.732032854209447,
+              "tp_dist_pct": 6.092998955067917,
               "tp_pct": 7,
               "tp_px": 0.000269607,
-              "unrealized": -6.0
+              "unrealized": 4.16
+            },
+            {
+              "avg_entry": 0.1527,
+              "expire_at": "12-21 07:07",
+              "funding": 0.0,
+              "inst_id": "MMTUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.1525,
+              "opened_at": "12-19 07:07",
+              "pnl_pct_3x": 0.3929273084479484,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 20.157377049180322,
+              "sl_px": 0.18324,
+              "status": "open",
+              "symbol": "MMT",
+              "tp_dist_pct": 6.878032786885245,
+              "tp_pct": 7,
+              "tp_px": 0.142011,
+              "unrealized": 0.79
             }
           ],
           "roi_pct": 20.58,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": -6.0,
+          "slots_used": 2,
+          "unrealized": 4.95,
           "wins": 17
         },
         "one_x": {}
