@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 19:35:23 KST",
+  "updated_at": "2026-12-19 19:35:25 KST",
   "btc": {
     "chg_24h": 5.41,
     "filter_ok": false,
-    "px": 47005.1
+    "px": 47005.0
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -1229,14 +1229,14 @@
               "entry_px": 0.2542,
               "gain_pct": 10.8,
               "inst_id": "TIA-USDT-SWAP",
-              "now_px": 0.2568,
+              "now_px": 0.2567,
               "opened_at": "12-18 02:38",
-              "pnl_pct": -1.02,
+              "pnl_pct": -0.98,
               "rem_hours": 31.0,
               "rsi": 74.0,
               "score": 28.6,
               "symbol": "TIA",
-              "to_trigger_pct": 3.94,
+              "to_trigger_pct": 3.98,
               "trigger_px": 0.26691
             }
           ],
