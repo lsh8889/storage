@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 17:20:24 KST",
+  "updated_at": "2026-12-20 21:50:19 KST",
   "btc": {
-    "chg_24h": -0.99,
+    "chg_24h": -1.5,
     "filter_ok": true,
-    "px": 46541.1
+    "px": 46472.4
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -26,8 +26,19 @@
       },
       "stats": {
         "three_x": {
-          "closed": 53,
+          "closed": 54,
           "closed_recent": [
+            {
+              "equity_after": 1822.726812160551,
+              "exit_ts": 1797770400.0,
+              "funding": -0.52,
+              "inst_id": "MMT-USDT-SWAP",
+              "legs": 1,
+              "realized": 83.08,
+              "source": "live_eval",
+              "status": "tp",
+              "symbol": "MMT"
+            },
             {
               "equity_after": 1739.642790418402,
               "exit_ts": 1797739200.0,
@@ -60,32 +71,10 @@
               "source": "live_eval",
               "status": "tp",
               "symbol": "MMT"
-            },
-            {
-              "equity_after": 1615.1152689207063,
-              "exit_ts": 1797675900.0,
-              "funding": 0.01,
-              "inst_id": "MMT-USDT-SWAP",
-              "legs": 2,
-              "realized": -187.46,
-              "source": "live_eval",
-              "status": "sl",
-              "symbol": "MMT"
-            },
-            {
-              "equity_after": 1802.570746743416,
-              "exit_ts": 1797675000.0,
-              "funding": 0.0,
-              "inst_id": "VIRTUAL-USDT-SWAP",
-              "legs": 1,
-              "realized": 35.8,
-              "source": "live_eval",
-              "status": "tp",
-              "symbol": "VIRTUAL"
             }
           ],
-          "confirmed": 1739.6,
-          "eval": 1767.1,
+          "confirmed": 1822.7,
+          "eval": 1822.7,
           "history": [
             {
               "dt": "11-26 15:45",
@@ -680,44 +669,32 @@
               "roi_pct": 63.0,
               "symbol": "MMT",
               "ts": 1797739200.0
+            },
+            {
+              "dt": "12-20 21:40",
+              "equity": 1822.7,
+              "funding": -0.5,
+              "legs": 1,
+              "pnl": 83.1,
+              "result": "익절",
+              "roi_pct": 70.7,
+              "symbol": "MMT",
+              "ts": 1797770400.0
             }
           ],
           "losses": 8,
-          "positions": [
-            {
-              "avg_entry": 0.1531,
-              "exit_ts": null,
-              "expire_at": "12-22 17:01",
-              "funding": 0.0,
-              "inst_id": "MMT-USDT-SWAP",
-              "legs": 1,
-              "notional": 400.0,
-              "now_px": 0.1496,
-              "opened_at": "12-20 17:01",
-              "pnl_pct_3x": 6.85826257348139,
-              "realized": 0.0,
-              "rem_hours": 47.7,
-              "sl_dist_pct": 22.80748663101605,
-              "sl_px": 0.18372000000000002,
-              "status": "open",
-              "symbol": "MMT",
-              "tp_dist_pct": 4.824197860962568,
-              "tp_pct": 7,
-              "tp_px": 0.142383,
-              "unrealized": 27.43305029392556
-            }
-          ],
-          "roi_pct": 63.0,
+          "positions": [],
+          "roi_pct": 70.7,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": 27.4,
-          "wins": 45,
+          "slots_used": 0,
+          "unrealized": 0,
+          "wins": 46,
           "seed": 1067.57
         },
         "one_x": {
           "closed": 41,
           "confirmed": 1399.52,
-          "eval": 1376.47,
+          "eval": 1371.46,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -1220,32 +1197,32 @@
               "legs": 1,
               "next_dca": 0.1475724796,
               "notional": 200.0,
-              "now_px": 0.1266,
+              "now_px": 0.12607,
               "opened_at": "12-17 23:01",
-              "pnl_pct": -11.52,
-              "rem_hours": 5.7,
+              "pnl_pct": -11.06,
+              "rem_hours": 1.2,
               "symbol": "ENA",
               "tp_px": 0.10443590864,
-              "unrealized": -23.05
+              "unrealized": -22.12
+            },
+            {
+              "avg_entry": 0.686118195,
+              "funding": 0.0,
+              "legs": 1,
+              "next_dca": 0.8919536535000001,
+              "notional": 200.0,
+              "now_px": 0.7065,
+              "opened_at": "12-20 21:24",
+              "pnl_pct": -2.97,
+              "rem_hours": 71.6,
+              "symbol": "PROS",
+              "tp_px": 0.6312287394,
+              "unrealized": -5.94
             }
           ],
           "roi_pct": 39.95,
-          "unrealized": -23.05,
+          "unrealized": -28.06,
           "virtuals": [
-            {
-              "entry_px": 0.01391,
-              "gain_pct": 10.5,
-              "inst_id": "BIO-USDT-SWAP",
-              "now_px": 0.013,
-              "opened_at": "12-19 13:38",
-              "pnl_pct": 6.54,
-              "rem_hours": 44.3,
-              "rsi": 83.8,
-              "score": 39.2,
-              "symbol": "BIO",
-              "to_trigger_pct": 12.35,
-              "trigger_px": 0.0146055
-            },
             {
               "entry_px": 0.00289,
               "gain_pct": 12.2,
@@ -1253,7 +1230,7 @@
               "now_px": 0.002871,
               "opened_at": "12-19 13:38",
               "pnl_pct": 0.66,
-              "rem_hours": 44.3,
+              "rem_hours": 39.8,
               "rsi": 81.8,
               "score": 38.8,
               "symbol": "PUMP",
@@ -1261,45 +1238,31 @@
               "trigger_px": 0.0030345000000000003
             },
             {
-              "entry_px": 0.05576,
-              "gain_pct": 10.6,
-              "inst_id": "AVNT-USDT-SWAP",
-              "now_px": 0.05363,
-              "opened_at": "12-17 19:08",
-              "pnl_pct": 3.82,
-              "rem_hours": 1.8,
-              "rsi": 81.8,
-              "score": 29.4,
-              "symbol": "AVNT",
-              "to_trigger_pct": 9.17,
-              "trigger_px": 0.058548
-            },
-            {
               "entry_px": 0.1983,
               "gain_pct": 13.3,
               "inst_id": "STX-USDT-SWAP",
-              "now_px": 0.1959,
+              "now_px": 0.1952,
               "opened_at": "12-19 05:08",
-              "pnl_pct": 1.21,
-              "rem_hours": 35.8,
+              "pnl_pct": 1.56,
+              "rem_hours": 31.3,
               "rsi": 72.3,
               "score": 29.3,
               "symbol": "STX",
-              "to_trigger_pct": 6.29,
+              "to_trigger_pct": 6.67,
               "trigger_px": 0.208215
             },
             {
               "entry_px": 0.2542,
               "gain_pct": 10.8,
               "inst_id": "TIA-USDT-SWAP",
-              "now_px": 0.2518,
+              "now_px": 0.2476,
               "opened_at": "12-18 02:38",
-              "pnl_pct": 0.94,
-              "rem_hours": 9.3,
+              "pnl_pct": 2.6,
+              "rem_hours": 4.8,
               "rsi": 74.0,
               "score": 28.6,
               "symbol": "TIA",
-              "to_trigger_pct": 6.0,
+              "to_trigger_pct": 7.8,
               "trigger_px": 0.26691
             }
           ],
@@ -1323,9 +1286,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -1.5,
+            "chg_24h": -1.53,
             "filter_ok": true,
-            "px": 46541.4
+            "px": 46469.9
           },
           "closed": 24,
           "closed_recent": [
@@ -1350,21 +1313,10 @@
               "source": "virtual_scan",
               "status": "tp",
               "symbol": "MMT"
-            },
-            {
-              "equity_after": 864.6307333333331,
-              "exit_ts": 1797672900.0,
-              "funding": 0.04,
-              "inst_id": "MMTUSDT",
-              "legs": 2,
-              "realized": -187.43,
-              "source": "virtual_scan",
-              "status": "sl",
-              "symbol": "MMT"
             }
           ],
           "confirmed": 864.02,
-          "eval": 864.82,
+          "eval": 902.18,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1650,23 +1602,23 @@
             {
               "avg_entry": 0.1498,
               "expire_at": "12-22 17:20",
-              "funding": 0.0,
+              "funding": -0.29,
               "inst_id": "MMTUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.1496,
+              "now_px": 0.1402,
               "opened_at": "12-20 17:20",
-              "pnl_pct_3x": 0.40053404539381443,
+              "pnl_pct_3x": 19.225634178905203,
               "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 20.160427807486606,
+              "rem_hours": 43.5,
+              "sl_dist_pct": 28.216833095577737,
               "sl_px": 0.17975999999999998,
               "status": "open",
               "symbol": "MMT",
-              "tp_dist_pct": 6.875668449197872,
+              "tp_dist_pct": 0.6319543509272454,
               "tp_pct": 7,
               "tp_px": 0.139314,
-              "unrealized": 0.8
+              "unrealized": 38.16
             }
           ],
           "roi_pct": -13.6,
@@ -1674,7 +1626,7 @@
           "since_ts": 1797217200.0,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": 0.8,
+          "unrealized": 38.16,
           "wins": 19
         },
         "one_x": {}
@@ -1695,9 +1647,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -1.68,
+            "chg_24h": -1.57,
             "filter_ok": true,
-            "px": 46537.8
+            "px": 46457.4
           },
           "closed": 24,
           "closed_recent": [
@@ -1733,21 +1685,10 @@
               "source": "virtual_scan",
               "status": "tp",
               "symbol": "MMT"
-            },
-            {
-              "equity_after": 1103.4371720000001,
-              "exit_ts": 1797672900.0,
-              "funding": 0.04,
-              "inst_id": "MMTUSDT",
-              "legs": 2,
-              "realized": -187.43,
-              "source": "virtual_scan",
-              "status": "sl",
-              "symbol": "MMT"
             }
           ],
           "confirmed": 1127.45,
-          "eval": 1127.45,
+          "eval": 1163.67,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -2033,23 +1974,23 @@
             {
               "avg_entry": 0.1495,
               "expire_at": "12-22 17:20",
-              "funding": 0.0,
+              "funding": -0.3,
               "inst_id": "MMTUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.1495,
+              "now_px": 0.1404,
               "opened_at": "12-20 17:20",
-              "pnl_pct_3x": 0.0,
+              "pnl_pct_3x": 18.260869565217387,
               "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 19.99999999999999,
+              "rem_hours": 43.5,
+              "sl_dist_pct": 27.77777777777776,
               "sl_px": 0.17939999999999998,
               "status": "open",
               "symbol": "MMT",
-              "tp_dist_pct": 7.000000000000002,
+              "tp_dist_pct": 0.9722222222222259,
               "tp_pct": 7,
               "tp_px": 0.139035,
-              "unrealized": 0.0
+              "unrealized": 36.22
             }
           ],
           "roi_pct": 12.75,
@@ -2057,7 +1998,7 @@
           "since_ts": 1797217200.0,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": 0.0,
+          "unrealized": 36.22,
           "wins": 19
         },
         "one_x": {}
