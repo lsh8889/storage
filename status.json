@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 13:50:34 KST",
+  "updated_at": "2026-12-22 17:51:07 KST",
   "btc": {
-    "chg_24h": 0.0,
+    "chg_24h": 0.38,
     "filter_ok": true,
-    "px": 45662.4
+    "px": 45447.8
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -60,21 +60,10 @@
               "source": "live_eval",
               "status": "tp",
               "symbol": "HOME"
-            },
-            {
-              "equity_after": 1894.0074139254941,
-              "exit_ts": 1797833100.0,
-              "funding": -0.32,
-              "inst_id": "STRK-USDT-SWAP",
-              "legs": 1,
-              "realized": 71.28,
-              "source": "live_eval",
-              "status": "tp",
-              "symbol": "STRK"
             }
           ],
           "confirmed": 2227.9,
-          "eval": 2227.9,
+          "eval": 2250.7,
           "history": [
             {
               "dt": "11-26 15:45",
@@ -727,18 +716,41 @@
             }
           ],
           "losses": 8,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.006511,
+              "exit_ts": null,
+              "expire_at": "12-24 17:46",
+              "funding": 0.0,
+              "inst_id": "HOME-USDT-SWAP",
+              "legs": 1,
+              "notional": 400.0,
+              "now_px": 0.006387,
+              "opened_at": "12-22 17:46",
+              "pnl_pct_3x": 5.713408078636153,
+              "realized": 0.0,
+              "rem_hours": 47.9,
+              "sl_dist_pct": 22.32973226867072,
+              "sl_px": 0.0078132,
+              "status": "open",
+              "symbol": "HOME",
+              "tp_dist_pct": 5.194457491780184,
+              "tp_pct": 7,
+              "tp_px": 0.00605523,
+              "unrealized": 22.853632314544612
+            }
+          ],
           "roi_pct": 108.7,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0,
+          "slots_used": 1,
+          "unrealized": 22.9,
           "wins": 50,
           "seed": 1067.57
         },
         "one_x": {
           "closed": 45,
-          "confirmed": 1407.15,
-          "eval": 1416.07,
+          "confirmed": 1407.18,
+          "eval": 1412.17,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -1285,35 +1297,35 @@
           "positions": [
             {
               "avg_entry": 0.24035192,
-              "funding": 0.01,
+              "funding": 0.02,
               "legs": 1,
               "next_dca": 0.312457496,
               "notional": 200.0,
-              "now_px": 0.2411,
+              "now_px": 0.2419,
               "opened_at": "12-22 08:46",
-              "pnl_pct": -0.31,
-              "rem_hours": 66.9,
+              "pnl_pct": -0.64,
+              "rem_hours": 62.9,
               "symbol": "EDGE",
               "tp_px": 0.2211237664,
-              "unrealized": -0.62
+              "unrealized": -1.29
             },
             {
               "avg_entry": 0.686118195,
-              "funding": 0.18,
+              "funding": 0.2,
               "legs": 1,
               "next_dca": 0.8919536535000001,
               "notional": 200.0,
-              "now_px": 0.6534,
+              "now_px": 0.6646,
               "opened_at": "12-20 21:24",
-              "pnl_pct": 4.77,
-              "rem_hours": 31.6,
+              "pnl_pct": 3.14,
+              "rem_hours": 27.5,
               "symbol": "PROS",
               "tp_px": 0.6312287394,
-              "unrealized": 9.54
+              "unrealized": 6.27
             }
           ],
           "roi_pct": 40.72,
-          "unrealized": 8.91,
+          "unrealized": 4.98,
           "virtuals": [],
           "wins": 37,
           "seed": 1000.0
@@ -1335,9 +1347,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -0.03,
+            "chg_24h": -0.23,
             "filter_ok": true,
-            "px": 45663.6
+            "px": 45443.8
           },
           "closed": 29,
           "closed_recent": [
@@ -1373,21 +1385,10 @@
               "source": "virtual_scan",
               "status": "tp",
               "symbol": "HOME"
-            },
-            {
-              "equity_after": 1024.534333333333,
-              "exit_ts": 1797833400.0,
-              "funding": -0.07,
-              "inst_id": "STRKUSDT",
-              "legs": 1,
-              "realized": 35.73,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "STRK"
             }
           ],
           "confirmed": 1108.24,
-          "eval": 1108.24,
+          "eval": 1110.59,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1724,13 +1725,35 @@
           "label": "Bitget",
           "live": true,
           "losses": 5,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.006399,
+              "expire_at": "12-24 17:50",
+              "funding": 0.0,
+              "inst_id": "HOMEUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.006374,
+              "opened_at": "12-22 17:50",
+              "pnl_pct_3x": 1.1720581340834435,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 20.470662064637576,
+              "sl_px": 0.0076787999999999995,
+              "status": "open",
+              "symbol": "HOME",
+              "tp_dist_pct": 6.635236899905871,
+              "tp_pct": 7,
+              "tp_px": 0.00595107,
+              "unrealized": 2.34
+            }
+          ],
           "roi_pct": 10.82,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0.0,
+          "slots_used": 1,
+          "unrealized": 2.34,
           "wins": 24
         },
         "one_x": {}
@@ -1751,9 +1774,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -0.05,
+            "chg_24h": -0.22,
             "filter_ok": true,
-            "px": 45664.9
+            "px": 45453.0
           },
           "closed": 29,
           "closed_recent": [
@@ -1789,21 +1812,10 @@
               "source": "virtual_scan",
               "status": "tp",
               "symbol": "HOME"
-            },
-            {
-              "equity_after": 1304.3142060000002,
-              "exit_ts": 1797833400.0,
-              "funding": -0.1,
-              "inst_id": "STRKUSDT",
-              "legs": 1,
-              "realized": 35.7,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "STRK"
             }
           ],
           "confirmed": 1371.91,
-          "eval": 1371.91,
+          "eval": 1374.25,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -2140,13 +2152,35 @@
           "label": "Binance",
           "live": true,
           "losses": 5,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.006403,
+              "expire_at": "12-24 17:50",
+              "funding": 0.0,
+              "inst_id": "HOMEUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.006378,
+              "opened_at": "12-22 17:50",
+              "pnl_pct_3x": 1.1713259409651655,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 20.470366886171206,
+              "sl_px": 0.0076836,
+              "status": "open",
+              "symbol": "HOME",
+              "tp_dist_pct": 6.635465663217313,
+              "tp_pct": 7,
+              "tp_px": 0.00595479,
+              "unrealized": 2.34
+            }
+          ],
           "roi_pct": 37.19,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0.0,
+          "slots_used": 1,
+          "unrealized": 2.34,
           "wins": 24
         },
         "one_x": {}
