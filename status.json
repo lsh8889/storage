@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 21:20:53 KST",
+  "updated_at": "2026-12-22 22:05:19 KST",
   "btc": {
-    "chg_24h": 0.79,
+    "chg_24h": 0.16,
     "filter_ok": true,
-    "px": 45397.3
+    "px": 45210.0
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -749,7 +749,7 @@
         "one_x": {
           "closed": 45,
           "confirmed": 1407.23,
-          "eval": 1423.48,
+          "eval": 1437.66,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -1300,13 +1300,13 @@
               "legs": 1,
               "next_dca": 0.312457496,
               "notional": 200.0,
-              "now_px": 0.2319,
+              "now_px": 0.2192,
               "opened_at": "12-22 08:46",
-              "pnl_pct": 3.52,
-              "rem_hours": 59.4,
+              "pnl_pct": 8.8,
+              "rem_hours": 58.7,
               "symbol": "EDGE",
               "tp_px": 0.2211237664,
-              "unrealized": 7.03
+              "unrealized": 17.6
             },
             {
               "avg_entry": 0.686118195,
@@ -1314,44 +1314,44 @@
               "legs": 1,
               "next_dca": 0.8919536535000001,
               "notional": 200.0,
-              "now_px": 0.6545,
+              "now_px": 0.6421,
               "opened_at": "12-20 21:24",
-              "pnl_pct": 4.61,
-              "rem_hours": 24.1,
+              "pnl_pct": 6.42,
+              "rem_hours": 23.3,
               "symbol": "PROS",
               "tp_px": 0.6312287394,
-              "unrealized": 9.22
+              "unrealized": 12.83
             }
           ],
           "roi_pct": 40.72,
-          "unrealized": 16.25,
+          "unrealized": 30.43,
           "virtuals": [
             {
               "entry_px": 0.0846,
               "gain_pct": 12.3,
               "inst_id": "CC-USDT-SWAP",
-              "now_px": 0.08332,
+              "now_px": 0.08189,
               "opened_at": "12-22 18:08",
-              "pnl_pct": 1.51,
-              "rem_hours": 68.8,
+              "pnl_pct": 3.2,
+              "rem_hours": 68.1,
               "rsi": 77.2,
               "score": 37.4,
               "symbol": "CC",
-              "to_trigger_pct": 6.61,
+              "to_trigger_pct": 8.47,
               "trigger_px": 0.08882999999999999
             },
             {
               "entry_px": 0.2646,
               "gain_pct": 12.4,
               "inst_id": "WLD-USDT-SWAP",
-              "now_px": 0.2464,
+              "now_px": 0.2451,
               "opened_at": "12-22 20:08",
-              "pnl_pct": 6.88,
-              "rem_hours": 70.8,
+              "pnl_pct": 7.37,
+              "rem_hours": 70.1,
               "rsi": 81.5,
               "score": 34.0,
               "symbol": "WLD",
-              "to_trigger_pct": 12.76,
+              "to_trigger_pct": 13.35,
               "trigger_px": 0.27783
             }
           ],
@@ -1375,9 +1375,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.88,
+            "chg_24h": 0.18,
             "filter_ok": true,
-            "px": 45390.5
+            "px": 45208.0
           },
           "closed": 30,
           "closed_recent": [
@@ -1802,9 +1802,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.91,
+            "chg_24h": 0.15,
             "filter_ok": true,
-            "px": 45396.2
+            "px": 45209.0
           },
           "closed": 30,
           "closed_recent": [
