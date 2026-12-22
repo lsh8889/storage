@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 22:05:19 KST",
+  "updated_at": "2026-12-22 22:35:27 KST",
   "btc": {
-    "chg_24h": 0.16,
+    "chg_24h": 0.15,
     "filter_ok": true,
-    "px": 45210.0
+    "px": 45204.7
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -747,9 +747,9 @@
           "seed": 1067.57
         },
         "one_x": {
-          "closed": 45,
-          "confirmed": 1407.23,
-          "eval": 1437.66,
+          "closed": 46,
+          "confirmed": 1422.56,
+          "eval": 1444.46,
           "history": [
             {
               "dt": "11-22 19:25",
@@ -1290,72 +1290,70 @@
               "roi_pct": 40.71,
               "symbol": "TRUST",
               "ts": 1797910140.0
+            },
+            {
+              "dt": "12-22 21:59",
+              "equity": 1422.56,
+              "funding": 0.03,
+              "hours": 13.2,
+              "legs": 1,
+              "pnl": 15.36,
+              "result": "익절",
+              "roi_pct": 42.26,
+              "symbol": "EDGE",
+              "ts": 1797944340.0
             }
           ],
           "losses": 8,
           "positions": [
-            {
-              "avg_entry": 0.24035192,
-              "funding": 0.03,
-              "legs": 1,
-              "next_dca": 0.312457496,
-              "notional": 200.0,
-              "now_px": 0.2192,
-              "opened_at": "12-22 08:46",
-              "pnl_pct": 8.8,
-              "rem_hours": 58.7,
-              "symbol": "EDGE",
-              "tp_px": 0.2211237664,
-              "unrealized": 17.6
-            },
             {
               "avg_entry": 0.686118195,
               "funding": 0.24,
               "legs": 1,
               "next_dca": 0.8919536535000001,
               "notional": 200.0,
-              "now_px": 0.6421,
+              "now_px": 0.611,
               "opened_at": "12-20 21:24",
-              "pnl_pct": 6.42,
-              "rem_hours": 23.3,
+              "pnl_pct": 10.95,
+              "rem_hours": 22.8,
               "symbol": "PROS",
               "tp_px": 0.6312287394,
-              "unrealized": 12.83
+              "unrealized": 21.9
             }
           ],
-          "roi_pct": 40.72,
-          "unrealized": 30.43,
+          "roi_pct": 42.26,
+          "unrealized": 21.9,
           "virtuals": [
             {
               "entry_px": 0.0846,
               "gain_pct": 12.3,
               "inst_id": "CC-USDT-SWAP",
-              "now_px": 0.08189,
+              "now_px": 0.08168,
               "opened_at": "12-22 18:08",
-              "pnl_pct": 3.2,
-              "rem_hours": 68.1,
+              "pnl_pct": 3.45,
+              "rem_hours": 67.5,
               "rsi": 77.2,
               "score": 37.4,
               "symbol": "CC",
-              "to_trigger_pct": 8.47,
+              "to_trigger_pct": 8.75,
               "trigger_px": 0.08882999999999999
             },
             {
               "entry_px": 0.2646,
               "gain_pct": 12.4,
               "inst_id": "WLD-USDT-SWAP",
-              "now_px": 0.2451,
+              "now_px": 0.2468,
               "opened_at": "12-22 20:08",
-              "pnl_pct": 7.37,
-              "rem_hours": 70.1,
+              "pnl_pct": 6.73,
+              "rem_hours": 69.5,
               "rsi": 81.5,
               "score": 34.0,
               "symbol": "WLD",
-              "to_trigger_pct": 13.35,
+              "to_trigger_pct": 12.57,
               "trigger_px": 0.27783
             }
           ],
-          "wins": 37,
+          "wins": 38,
           "seed": 1000.0
         }
       },
@@ -1375,9 +1373,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.18,
+            "chg_24h": 0.54,
             "filter_ok": true,
-            "px": 45208.0
+            "px": 45198.8
           },
           "closed": 30,
           "closed_recent": [
@@ -1427,7 +1425,7 @@
             }
           ],
           "confirmed": 1191.84,
-          "eval": 1191.84,
+          "eval": 1192.25,
           "history": [
             {
               "dt": "12-14 12:00",
@@ -1775,13 +1773,35 @@
           "label": "Bitget",
           "live": true,
           "losses": 5,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.02943,
+              "expire_at": "12-24 22:35",
+              "funding": 0.0,
+              "inst_id": "MIRAUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.02941,
+              "opened_at": "12-22 22:35",
+              "pnl_pct_3x": 0.20387359836903826,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 20.081604896293783,
+              "sl_px": 0.035316,
+              "status": "open",
+              "symbol": "MIRA",
+              "tp_dist_pct": 5.9360761645698705,
+              "tp_pct": 6,
+              "tp_px": 0.0276642,
+              "unrealized": 0.41
+            }
+          ],
           "roi_pct": 19.18,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
-          "unrealized": 0.0,
+          "slots_used": 1,
+          "unrealized": 0.41,
           "wins": 25
         },
         "one_x": {}
@@ -1802,9 +1822,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.15,
+            "chg_24h": 0.42,
             "filter_ok": true,
-            "px": 45209.0
+            "px": 45199.5
           },
           "closed": 30,
           "closed_recent": [
@@ -2202,12 +2222,34 @@
           "label": "Binance",
           "live": true,
           "losses": 5,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.02952,
+              "expire_at": "12-24 22:35",
+              "funding": 0.0,
+              "inst_id": "MIRAUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.02952,
+              "opened_at": "12-22 22:35",
+              "pnl_pct_3x": 0.0,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 19.999999999999986,
+              "sl_px": 0.035424,
+              "status": "open",
+              "symbol": "MIRA",
+              "tp_dist_pct": 6.000000000000002,
+              "tp_pct": 6,
+              "tp_px": 0.0277488,
+              "unrealized": 0.0
+            }
+          ],
           "roi_pct": 45.55,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
+          "slots_used": 1,
           "unrealized": 0.0,
           "wins": 25
         },
