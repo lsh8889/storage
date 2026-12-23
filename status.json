@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24 02:50:35 KST",
+  "updated_at": "2026-12-24 04:20:29 KST",
   "btc": {
-    "chg_24h": 4.42,
+    "chg_24h": 3.5,
     "filter_ok": true,
-    "px": 47034.7,
+    "px": 47013.8,
     "sma50": 57964.7,
     "sma50_days": 50,
-    "sma50_pct": -18.86
+    "sma50_pct": -18.89
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -29,8 +29,19 @@
       },
       "stats": {
         "three_x": {
-          "closed": 61,
+          "closed": 62,
           "closed_recent": [
+            {
+              "equity_after": 2103.7464086563564,
+              "exit_ts": 1798053000.0,
+              "funding": 0.0,
+              "inst_id": "BSB-USDT-SWAP",
+              "legs": 1,
+              "realized": 83.6,
+              "source": "live_eval",
+              "status": "tp",
+              "symbol": "BSB"
+            },
             {
               "equity_after": 2020.1464086563565,
               "exit_ts": 1798037100.0,
@@ -54,8 +65,8 @@
               "symbol": "HOME"
             }
           ],
-          "confirmed": 2020.1,
-          "eval": 2027.5,
+          "confirmed": 2103.7,
+          "eval": 2103.7,
           "f25": {
             "closed": 13,
             "confirmed": 1860.9,
@@ -233,7 +244,7 @@
             "losses": 1,
             "n": 13,
             "pnl": 793.3,
-            "recorded": 34,
+            "recorded": 35,
             "roi_pct": 74.31,
             "seed": 1067.6,
             "threshold": 25.0,
@@ -985,38 +996,27 @@
               "roi_pct": 89.2,
               "symbol": "HOME",
               "ts": 1798037100.0
+            },
+            {
+              "dt": "12-24 04:10",
+              "equity": 2103.7,
+              "funding": 0.0,
+              "gain24": 21.7525,
+              "legs": 1,
+              "pnl": 83.6,
+              "result": "익절",
+              "roi_pct": 97.1,
+              "symbol": "BSB",
+              "ts": 1798053000.0
             }
           ],
           "losses": 9,
-          "positions": [
-            {
-              "avg_entry": 0.07162,
-              "exit_ts": null,
-              "expire_at": "12-26 02:01",
-              "funding": 0.0,
-              "inst_id": "BSB-USDT-SWAP",
-              "legs": 1,
-              "notional": 400.0,
-              "now_px": 0.07118,
-              "opened_at": "12-24 02:01",
-              "pnl_pct_3x": 1.8430605975984773,
-              "realized": 0.0,
-              "rem_hours": 47.2,
-              "sl_dist_pct": 20.74178139926948,
-              "sl_px": 0.085944,
-              "status": "open",
-              "symbol": "BSB",
-              "tp_dist_pct": 6.425119415566159,
-              "tp_pct": 7,
-              "tp_px": 0.0666066,
-              "unrealized": 7.372242390393909
-            }
-          ],
-          "roi_pct": 89.2,
+          "positions": [],
+          "roi_pct": 97.1,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": 7.4,
-          "wins": 52,
+          "slots_used": 0,
+          "unrealized": 0,
+          "wins": 53,
           "seed": 1067.57
         },
         "one_x": {
@@ -1688,70 +1688,70 @@
               "entry_px": 0.07046,
               "gain_pct": 22.3,
               "inst_id": "BSB-USDT-SWAP",
-              "now_px": 0.07118,
+              "now_px": 0.06608,
               "opened_at": "12-24 02:08",
-              "pnl_pct": -1.02,
-              "rem_hours": 71.3,
+              "pnl_pct": 6.22,
+              "rem_hours": 69.8,
               "rsi": 83.2,
               "score": 50.9,
               "symbol": "BSB",
-              "to_trigger_pct": 3.94,
+              "to_trigger_pct": 11.96,
               "trigger_px": 0.073983
             },
             {
               "entry_px": 0.06534,
               "gain_pct": 11.4,
               "inst_id": "OP-USDT-SWAP",
-              "now_px": 0.06392,
+              "now_px": 0.06374,
               "opened_at": "12-23 08:08",
-              "pnl_pct": 2.17,
-              "rem_hours": 53.3,
+              "pnl_pct": 2.45,
+              "rem_hours": 51.8,
               "rsi": 80.1,
               "score": 36.5,
               "symbol": "OP",
-              "to_trigger_pct": 7.33,
+              "to_trigger_pct": 7.64,
               "trigger_px": 0.068607
             },
             {
               "entry_px": 0.008571,
               "gain_pct": 15.8,
               "inst_id": "MON-USDT-SWAP",
-              "now_px": 0.008253,
+              "now_px": 0.008217,
               "opened_at": "12-23 22:08",
-              "pnl_pct": 3.71,
-              "rem_hours": 67.3,
+              "pnl_pct": 4.13,
+              "rem_hours": 65.8,
               "rsi": 75.5,
               "score": 35.6,
               "symbol": "MON",
-              "to_trigger_pct": 9.05,
+              "to_trigger_pct": 9.52,
               "trigger_px": 0.00899955
             },
             {
               "entry_px": 0.1126,
               "gain_pct": 10.8,
               "inst_id": "KAITO-USDT-SWAP",
-              "now_px": 0.1116,
+              "now_px": 0.111,
               "opened_at": "12-23 15:08",
-              "pnl_pct": 0.89,
-              "rem_hours": 60.3,
+              "pnl_pct": 1.42,
+              "rem_hours": 58.8,
               "rsi": 72.1,
               "score": 25.9,
               "symbol": "KAITO",
-              "to_trigger_pct": 5.94,
+              "to_trigger_pct": 6.51,
               "trigger_px": 0.11823000000000002
             },
             {
               "entry_px": 0.10803,
               "gain_pct": 10.6,
               "inst_id": "ALGO-USDT-SWAP",
-              "now_px": 0.1062,
+              "now_px": 0.10735,
               "opened_at": "12-23 07:08",
-              "pnl_pct": 1.69,
-              "rem_hours": 52.3,
+              "pnl_pct": 0.63,
+              "rem_hours": 50.8,
               "rsi": 72.7,
               "score": 25.8,
               "symbol": "ALGO",
-              "to_trigger_pct": 6.81,
+              "to_trigger_pct": 5.67,
               "trigger_px": 0.1134315
             }
           ],
@@ -1775,12 +1775,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 4.15,
+            "chg_24h": 3.97,
             "filter_ok": true,
-            "px": 47028.3
+            "px": 47011.1
           },
-          "closed": 34,
+          "closed": 35,
           "closed_recent": [
+            {
+              "equity_after": 1248.852666666666,
+              "exit_ts": 1798053300.0,
+              "funding": 0.0,
+              "inst_id": "BSBUSDT",
+              "legs": 1,
+              "realized": 41.8,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "BSB"
+            },
             {
               "equity_after": 1207.052666666666,
               "exit_ts": 1798037100.0,
@@ -1815,8 +1826,8 @@
               "symbol": "HOME"
             }
           ],
-          "confirmed": 1123.78,
-          "eval": 1125.94,
+          "confirmed": 1165.58,
+          "eval": 1150.41,
           "f25": {
             "closed": 19,
             "confirmed": 1649.33,
@@ -2066,7 +2077,7 @@
             "losses": 1,
             "n": 19,
             "pnl": 649.33,
-            "recorded": 34,
+            "recorded": 35,
             "roi_pct": 64.93,
             "seed": 1000.0,
             "threshold": 25.0,
@@ -2494,6 +2505,18 @@
               "roi_pct": 12.38,
               "symbol": "HOME",
               "ts": 1798037100.0
+            },
+            {
+              "dt": "12-24 04:15",
+              "equity": 1165.6,
+              "funding": 0.0,
+              "gain24": 22.2,
+              "legs": 1,
+              "pnl": 41.8,
+              "result": "익절",
+              "roi_pct": 16.56,
+              "symbol": "BSB",
+              "ts": 1798053300.0
             }
           ],
           "key": "bitget",
@@ -2504,53 +2527,32 @@
             {
               "avg_entry": 0.1827,
               "expire_at": "12-25 21:50",
-              "funding": -10.32,
+              "funding": -12.54,
               "inst_id": "DIAUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.1789,
+              "now_px": 0.1835,
               "opened_at": "12-23 21:50",
-              "pnl_pct_3x": 6.23973727422003,
+              "pnl_pct_3x": -1.3136288998357883,
               "realized": 0.0,
-              "rem_hours": 43.0,
-              "sl_dist_pct": 22.548910005589708,
+              "rem_hours": 41.5,
+              "sl_dist_pct": 19.476839237057217,
               "sl_px": 0.21924,
               "status": "open",
               "symbol": "DIA",
-              "tp_dist_pct": 5.024594745667985,
+              "tp_dist_pct": 7.4054495912806635,
               "tp_pct": 7,
               "tp_px": 0.16991099999999998,
-              "unrealized": 2.16
-            },
-            {
-              "avg_entry": 0.07116,
-              "expire_at": "12-26 02:50",
-              "funding": 0.0,
-              "inst_id": "BSBUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.07116,
-              "opened_at": "12-24 02:50",
-              "pnl_pct_3x": 0.0,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 19.999999999999993,
-              "sl_px": 0.085392,
-              "status": "open",
-              "symbol": "BSB",
-              "tp_dist_pct": 7.000000000000008,
-              "tp_pct": 7,
-              "tp_px": 0.0661788,
-              "unrealized": 0.0
+              "unrealized": -15.16
             }
           ],
-          "roi_pct": 12.38,
+          "roi_pct": 16.56,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 2,
-          "unrealized": 2.16,
-          "wins": 28
+          "slots_used": 1,
+          "unrealized": -15.16,
+          "wins": 29
         },
         "one_x": {}
       },
@@ -2570,12 +2572,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 4.17,
+            "chg_24h": 4.06,
             "filter_ok": true,
-            "px": 47033.9
+            "px": 47018.6
           },
-          "closed": 33,
+          "closed": 34,
           "closed_recent": [
+            {
+              "equity_after": 1758.192578,
+              "exit_ts": 1798053000.0,
+              "funding": 0.0,
+              "inst_id": "BSBUSDT",
+              "legs": 1,
+              "realized": 41.8,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "BSB"
+            },
             {
               "equity_after": 1716.392578,
               "exit_ts": 1798025400.0,
@@ -2599,8 +2612,8 @@
               "symbol": "HOME"
             }
           ],
-          "confirmed": 1616.72,
-          "eval": 1580.87,
+          "confirmed": 1658.52,
+          "eval": 1630.72,
           "f25": {
             "closed": 16,
             "confirmed": 1531.83,
@@ -2814,7 +2827,7 @@
             "losses": 1,
             "n": 16,
             "pnl": 531.83,
-            "recorded": 33,
+            "recorded": 34,
             "roi_pct": 53.18,
             "seed": 1000.0,
             "threshold": 25.0,
@@ -3230,6 +3243,18 @@
               "roi_pct": 61.67,
               "symbol": "HOME",
               "ts": 1798025400.0
+            },
+            {
+              "dt": "12-24 04:10",
+              "equity": 1658.5,
+              "funding": 0.0,
+              "gain24": 22.2,
+              "legs": 1,
+              "pnl": 41.8,
+              "result": "익절",
+              "roi_pct": 65.85,
+              "symbol": "BSB",
+              "ts": 1798053000.0
             }
           ],
           "key": "binance",
@@ -3240,23 +3265,23 @@
             {
               "avg_entry": 0.1743,
               "expire_at": "12-26 02:05",
-              "funding": 0.0,
+              "funding": -1.71,
               "inst_id": "DIAUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.178,
+              "now_px": 0.1834,
               "opened_at": "12-24 02:05",
-              "pnl_pct_3x": -6.3683304647159735,
+              "pnl_pct_3x": -15.66265060240963,
               "realized": 0.0,
-              "rem_hours": 47.2,
-              "sl_dist_pct": 17.5056179775281,
+              "rem_hours": 45.8,
+              "sl_dist_pct": 14.045801526717561,
               "sl_px": 0.20916,
               "status": "open",
               "symbol": "DIA",
-              "tp_dist_pct": 8.93314606741573,
+              "tp_dist_pct": 11.614503816793901,
               "tp_pct": 7,
               "tp_px": 0.162099,
-              "unrealized": -12.74
+              "unrealized": -33.03
             },
             {
               "avg_entry": 0.00815,
@@ -3265,49 +3290,28 @@
               "inst_id": "HOMEUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.008464,
+              "now_px": 0.008079,
               "opened_at": "12-24 02:05",
-              "pnl_pct_3x": -11.55828220858896,
+              "pnl_pct_3x": 2.6134969325153334,
               "realized": 0.0,
-              "rem_hours": 47.2,
-              "sl_dist_pct": 15.548204158790165,
+              "rem_hours": 45.8,
+              "sl_dist_pct": 21.05458596360935,
               "sl_px": 0.009779999999999999,
               "status": "open",
               "symbol": "HOME",
-              "tp_dist_pct": 10.450141776937627,
+              "tp_dist_pct": 6.182695878202758,
               "tp_pct": 7,
               "tp_px": 0.0075794999999999986,
-              "unrealized": -23.12
-            },
-            {
-              "avg_entry": 0.0712,
-              "expire_at": "12-26 02:50",
-              "funding": 0.0,
-              "inst_id": "BSBUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.0712,
-              "opened_at": "12-24 02:50",
-              "pnl_pct_3x": 0.0,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 20.000000000000004,
-              "sl_px": 0.08544,
-              "status": "open",
-              "symbol": "BSB",
-              "tp_dist_pct": 7.0000000000000036,
-              "tp_pct": 7,
-              "tp_px": 0.066216,
-              "unrealized": 0.0
+              "unrealized": 5.23
             }
           ],
-          "roi_pct": 61.67,
+          "roi_pct": 65.85,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 3,
-          "unrealized": -35.85,
-          "wins": 28
+          "slots_used": 2,
+          "unrealized": -27.8,
+          "wins": 29
         },
         "one_x": {}
       },
