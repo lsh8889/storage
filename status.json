@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25 16:35:25 KST",
+  "updated_at": "2026-12-25 22:20:37 KST",
   "btc": {
-    "chg_24h": 3.72,
+    "chg_24h": 2.12,
     "filter_ok": true,
-    "px": 49578.7,
+    "px": 49592.6,
     "sma50": 57346.2,
     "sma50_days": 50,
-    "sma50_pct": -13.54
+    "sma50_pct": -13.52
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -32,7 +32,7 @@
           "closed": 62,
           "closed_recent": [],
           "confirmed": 2103.7,
-          "eval": 2146.7,
+          "eval": 1925.2,
           "f25": {
             "closed": 13,
             "confirmed": 1860.9,
@@ -982,36 +982,36 @@
               "avg_entry": 0.008070923076923076,
               "exit_ts": null,
               "expire_at": "12-26 15:31",
-              "funding": 0.15120962886800002,
+              "funding": 0.16619771894384003,
               "inst_id": "HOME-USDT-SWAP",
               "legs": 2,
               "notional": 800.0,
-              "now_px": 0.007927,
+              "now_px": 0.008672,
               "opened_at": "12-24 15:31",
-              "pnl_pct_3x": 5.349688339909621,
+              "pnl_pct_3x": -22.342311431348996,
               "realized": 0.0,
-              "rem_hours": 22.9,
-              "sl_dist_pct": 17.65358899962155,
+              "rem_hours": 17.2,
+              "sl_dist_pct": 7.546125461254627,
               "sl_px": 0.0093264,
               "status": "open",
               "symbol": "HOME",
-              "tp_dist_pct": 5.311486545496906,
+              "tp_dist_pct": 13.446050950894131,
               "tp_pct": 7,
               "tp_px": 0.00750595846153846,
-              "unrealized": 42.94871634814497
+              "unrealized": -178.57229373184816
             }
           ],
           "roi_pct": 97.1,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": 42.9,
+          "unrealized": -178.6,
           "wins": 53,
           "seed": 1067.57
         },
         "one_x": {
           "closed": 48,
           "confirmed": 1453.25,
-          "eval": 1464.53,
+          "eval": 1467.83,
           "f25": {
             "closed": 0,
             "confirmed": 1000.0,
@@ -1672,106 +1672,106 @@
           "positions": [
             {
               "avg_entry": 0.11278743799999999,
-              "funding": 0.02,
+              "funding": 0.03,
               "legs": 1,
               "next_dca": 0.1466236694,
               "notional": 200.0,
-              "now_px": 0.10876,
+              "now_px": 0.10614,
               "opened_at": "12-25 01:27",
-              "pnl_pct": 3.57,
-              "rem_hours": 56.9,
+              "pnl_pct": 5.89,
+              "rem_hours": 51.1,
               "symbol": "ALGO",
               "tp_pct": 8,
               "tp_px": 0.10376444296,
-              "unrealized": 7.14
+              "unrealized": 11.79
             },
             {
               "avg_entry": 0.008963207,
-              "funding": 0.01,
+              "funding": -0.0,
               "legs": 1,
               "next_dca": 0.011652169100000002,
               "notional": 200.0,
-              "now_px": 0.008778,
+              "now_px": 0.008838,
               "opened_at": "12-25 07:39",
-              "pnl_pct": 2.07,
-              "rem_hours": 63.1,
+              "pnl_pct": 1.4,
+              "rem_hours": 57.3,
               "symbol": "MON",
               "tp_pct": 8,
               "tp_px": 0.00824615044,
-              "unrealized": 4.13
+              "unrealized": 2.79
             }
           ],
           "roi_pct": 45.33,
-          "unrealized": 11.27,
+          "unrealized": 14.58,
           "virtuals": [
             {
               "entry_px": 0.06534,
               "gain_pct": 11.4,
               "inst_id": "OP-USDT-SWAP",
-              "now_px": 0.06566,
+              "now_px": 0.0652,
               "opened_at": "12-23 08:08",
-              "pnl_pct": -0.49,
-              "rem_hours": 15.5,
+              "pnl_pct": 0.21,
+              "rem_hours": 9.8,
               "rsi": 80.1,
               "score": 36.5,
               "symbol": "OP",
-              "to_trigger_pct": 4.49,
+              "to_trigger_pct": 5.23,
               "trigger_px": 0.068607
             },
             {
               "entry_px": 0.0675,
               "gain_pct": 17.1,
               "inst_id": "STRK-USDT-SWAP",
-              "now_px": 0.06378,
+              "now_px": 0.0627,
               "opened_at": "12-25 01:38",
-              "pnl_pct": 5.51,
-              "rem_hours": 57.0,
+              "pnl_pct": 7.11,
+              "rem_hours": 51.3,
               "rsi": 78.0,
               "score": 36.3,
               "symbol": "STRK",
-              "to_trigger_pct": 11.12,
+              "to_trigger_pct": 13.04,
               "trigger_px": 0.07087500000000001
             },
             {
               "entry_px": 0.01576,
               "gain_pct": 12.1,
               "inst_id": "SPK-USDT-SWAP",
-              "now_px": 0.01506,
+              "now_px": 0.01481,
               "opened_at": "12-24 10:08",
-              "pnl_pct": 4.44,
-              "rem_hours": 41.5,
+              "pnl_pct": 6.03,
+              "rem_hours": 35.8,
               "rsi": 78.7,
               "score": 35.0,
               "symbol": "SPK",
-              "to_trigger_pct": 9.88,
+              "to_trigger_pct": 11.74,
               "trigger_px": 0.016548
             },
             {
               "entry_px": 0.003123,
               "gain_pct": 11.8,
               "inst_id": "PUMP-USDT-SWAP",
-              "now_px": 0.003112,
+              "now_px": 0.003072,
               "opened_at": "12-25 08:08",
-              "pnl_pct": 0.35,
-              "rem_hours": 63.5,
+              "pnl_pct": 1.63,
+              "rem_hours": 57.8,
               "rsi": 75.1,
               "score": 32.2,
               "symbol": "PUMP",
-              "to_trigger_pct": 5.37,
+              "to_trigger_pct": 6.74,
               "trigger_px": 0.00327915
             },
             {
               "entry_px": 0.1126,
               "gain_pct": 10.8,
               "inst_id": "KAITO-USDT-SWAP",
-              "now_px": 0.1124,
+              "now_px": 0.1129,
               "opened_at": "12-23 15:08",
-              "pnl_pct": 0.18,
-              "rem_hours": 22.5,
+              "pnl_pct": -0.27,
+              "rem_hours": 16.8,
               "rsi": 72.1,
               "score": 25.9,
               "symbol": "KAITO",
-              "to_trigger_pct": 5.19,
+              "to_trigger_pct": 4.72,
               "trigger_px": 0.11823000000000002
             }
           ],
@@ -1795,41 +1795,30 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 3.75,
+            "chg_24h": 2.12,
             "filter_ok": true,
-            "px": 49568.3
+            "px": 49562.9
           },
-          "closed": 37,
+          "closed": 38,
           "closed_recent": [
             {
-              "equity_after": 1270.7128000000002,
-              "exit_ts": 1798114800.0,
-              "funding": -62.06,
-              "inst_id": "DIAUSDT",
-              "legs": 2,
-              "realized": 21.54,
+              "equity_after": 1310.5308000000002,
+              "exit_ts": 1798204500.0,
+              "funding": -1.98,
+              "inst_id": "SUPERUSDT",
+              "legs": 1,
+              "realized": 39.82,
               "source": "virtual_scan",
               "status": "tp",
-              "symbol": "DIA"
-            },
-            {
-              "equity_after": 1249.1748000000002,
-              "exit_ts": 1798113000.0,
-              "funding": -0.0,
-              "inst_id": "HOMEUSDT",
-              "legs": 2,
-              "realized": 83.6,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "HOME"
+              "symbol": "SUPER"
             }
           ],
-          "confirmed": 1270.71,
-          "eval": 1266.3,
+          "confirmed": 1310.53,
+          "eval": 1171.66,
           "f25": {
-            "closed": 20,
-            "confirmed": 1670.87,
-            "eval": 1670.87,
+            "closed": 21,
+            "confirmed": 1710.69,
+            "eval": 1710.69,
             "history": [
               {
                 "dt": "12-14 12:00",
@@ -2081,19 +2070,31 @@
                 "roi_pct": 67.09,
                 "symbol": "DIA",
                 "ts": 1798114800.0
+              },
+              {
+                "dt": "12-25 22:15",
+                "equity": 1710.7,
+                "funding": -1.98,
+                "gain24": 27.7,
+                "legs": 1,
+                "pnl": 39.82,
+                "result": "익절",
+                "roi_pct": 71.07,
+                "symbol": "SUPER",
+                "ts": 1798204500.0
               }
             ],
             "label": "24h≥25%",
             "losses": 1,
-            "n": 20,
-            "pnl": 670.87,
-            "recorded": 37,
-            "roi_pct": 67.09,
+            "n": 21,
+            "pnl": 710.69,
+            "recorded": 38,
+            "roi_pct": 71.07,
             "seed": 1000.0,
             "threshold": 25.0,
             "unrealized": 0.0,
             "unrecorded": 0,
-            "wins": 19
+            "wins": 20
           },
           "history": [
             {
@@ -2551,6 +2552,18 @@
               "roi_pct": 27.07,
               "symbol": "DIA",
               "ts": 1798114800.0
+            },
+            {
+              "dt": "12-25 22:15",
+              "equity": 1310.5,
+              "funding": -1.98,
+              "gain24": 27.7,
+              "legs": 1,
+              "pnl": 39.82,
+              "result": "익절",
+              "roi_pct": 31.05,
+              "symbol": "SUPER",
+              "ts": 1798204500.0
             }
           ],
           "key": "bitget",
@@ -2561,53 +2574,32 @@
             {
               "avg_entry": 0.09974423076923078,
               "expire_at": "12-26 16:35",
-              "funding": 0.11,
+              "funding": 0.15,
               "inst_id": "BIRBUSDT",
               "legs": 2,
               "notional": 400.0,
-              "now_px": 0.10012,
+              "now_px": 0.1113,
               "opened_at": "12-24 16:35",
-              "pnl_pct_3x": -1.1301983920411534,
+              "pnl_pct_3x": -34.75620336630223,
               "realized": 0.0,
-              "rem_hours": 24.0,
-              "sl_dist_pct": 15.121853775469424,
+              "rem_hours": 18.2,
+              "sl_dist_pct": 3.557951482479776,
               "sl_px": 0.11525999999999999,
               "status": "open",
               "symbol": "BIRB",
-              "tp_dist_pct": 7.349046528780849,
+              "tp_dist_pct": 16.65576404727348,
               "tp_pct": 7,
               "tp_px": 0.09276213461538461,
-              "unrealized": -4.41
-            },
-            {
-              "avg_entry": 0.111,
-              "expire_at": "12-27 16:35",
-              "funding": 0.0,
-              "inst_id": "SUPERUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.111,
-              "opened_at": "12-25 16:35",
-              "pnl_pct_3x": 0.0,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 19.999999999999986,
-              "sl_px": 0.13319999999999999,
-              "status": "open",
-              "symbol": "SUPER",
-              "tp_dist_pct": 7.0000000000000115,
-              "tp_pct": 7,
-              "tp_px": 0.10322999999999999,
-              "unrealized": 0.0
+              "unrealized": -138.87
             }
           ],
-          "roi_pct": 27.07,
+          "roi_pct": 31.05,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 2,
-          "unrealized": -4.41,
-          "wins": 31
+          "slots_used": 1,
+          "unrealized": -138.87,
+          "wins": 32
         },
         "one_x": {}
       },
@@ -2627,30 +2619,30 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 3.86,
+            "chg_24h": 2.1,
             "filter_ok": true,
-            "px": 49577.6
+            "px": 49582.6
           },
-          "closed": 37,
+          "closed": 38,
           "closed_recent": [
             {
-              "equity_after": 1530.740834748075,
-              "exit_ts": 1798111800.0,
-              "funding": -3.93,
-              "inst_id": "DIAUSDT",
+              "equity_after": 1570.3369107480748,
+              "exit_ts": 1798204500.0,
+              "funding": -2.2,
+              "inst_id": "SUPERUSDT",
               "legs": 1,
-              "realized": 37.87,
+              "realized": 39.6,
               "source": "virtual_scan",
               "status": "tp",
-              "symbol": "DIA"
+              "symbol": "SUPER"
             }
           ],
-          "confirmed": 1530.74,
-          "eval": 1562.33,
+          "confirmed": 1570.34,
+          "eval": 1468.31,
           "f25": {
-            "closed": 17,
-            "confirmed": 1324.2,
-            "eval": 1324.2,
+            "closed": 18,
+            "confirmed": 1363.8,
+            "eval": 1363.8,
             "history": [
               {
                 "dt": "12-14 12:00",
@@ -2866,19 +2858,31 @@
                 "roi_pct": 32.42,
                 "symbol": "DIA",
                 "ts": 1798075800.0
+              },
+              {
+                "dt": "12-25 22:15",
+                "equity": 1363.8,
+                "funding": -2.2,
+                "gain24": 27.6,
+                "legs": 1,
+                "pnl": 39.6,
+                "result": "익절",
+                "roi_pct": 36.38,
+                "symbol": "SUPER",
+                "ts": 1798204500.0
               }
             ],
             "label": "24h≥25%",
             "losses": 2,
-            "n": 17,
-            "pnl": 324.2,
-            "recorded": 37,
-            "roi_pct": 32.42,
+            "n": 18,
+            "pnl": 363.8,
+            "recorded": 38,
+            "roi_pct": 36.38,
             "seed": 1000.0,
             "threshold": 25.0,
             "unrealized": 0.0,
             "unrecorded": 0,
-            "wins": 15
+            "wins": 16
           },
           "history": [
             {
@@ -3336,6 +3340,18 @@
               "roi_pct": 53.07,
               "symbol": "DIA",
               "ts": 1798111800.0
+            },
+            {
+              "dt": "12-25 22:15",
+              "equity": 1570.3,
+              "funding": -2.2,
+              "gain24": 27.6,
+              "legs": 1,
+              "pnl": 39.6,
+              "result": "익절",
+              "roi_pct": 57.03,
+              "symbol": "SUPER",
+              "ts": 1798204500.0
             }
           ],
           "key": "binance",
@@ -3346,53 +3362,32 @@
             {
               "avg_entry": 0.10289076923076924,
               "expire_at": "12-26 17:50",
-              "funding": 0.09,
+              "funding": 0.13,
               "inst_id": "BIRBUSDT",
               "legs": 2,
               "notional": 400.0,
-              "now_px": 0.10019,
+              "now_px": 0.11165,
               "opened_at": "12-24 17:50",
-              "pnl_pct_3x": 7.874669178665983,
+              "pnl_pct_3x": -25.539406988740815,
               "realized": 0.0,
-              "rem_hours": 25.3,
-              "sl_dist_pct": 18.670526000598862,
+              "rem_hours": 19.5,
+              "sl_dist_pct": 6.489923869234217,
               "sl_px": 0.118896,
               "status": "open",
               "symbol": "BIRB",
-              "tp_dist_pct": 4.493047824518023,
+              "tp_dist_pct": 14.296090116779764,
               "tp_pct": 7,
               "tp_px": 0.0956884153846154,
-              "unrealized": 31.59
-            },
-            {
-              "avg_entry": 0.11123,
-              "expire_at": "12-27 16:35",
-              "funding": 0.0,
-              "inst_id": "SUPERUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.11123,
-              "opened_at": "12-25 16:35",
-              "pnl_pct_3x": 0.0,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 19.99999999999999,
-              "sl_px": 0.13347599999999998,
-              "status": "open",
-              "symbol": "SUPER",
-              "tp_dist_pct": 7.0000000000000036,
-              "tp_pct": 7,
-              "tp_px": 0.10344389999999999,
-              "unrealized": 0.0
+              "unrealized": -102.03
             }
           ],
-          "roi_pct": 53.07,
+          "roi_pct": 57.03,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 2,
-          "unrealized": 31.59,
-          "wins": 31
+          "slots_used": 1,
+          "unrealized": -102.03,
+          "wins": 32
         },
         "one_x": {}
       },
