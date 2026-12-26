@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27 00:20:20 KST",
+  "updated_at": "2026-12-27 03:20:19 KST",
   "btc": {
-    "chg_24h": -0.09,
+    "chg_24h": 0.25,
     "filter_ok": true,
-    "px": 49395.1,
-    "sma50": 56815.0,
+    "px": 49590.6,
+    "sma50": 56285.7,
     "sma50_days": 50,
-    "sma50_pct": -13.06
+    "sma50_pct": -11.89
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -44,7 +44,7 @@
             }
           ],
           "confirmed": 2003.4,
-          "eval": 1961.5,
+          "eval": 2019.6,
           "f25": {
             "closed": 13,
             "confirmed": 1860.9,
@@ -1006,36 +1006,36 @@
               "avg_entry": 0.004795615384615384,
               "exit_ts": null,
               "expire_at": "12-28 12:01",
-              "funding": -55.76429829944775,
+              "funding": -64.21115892262887,
               "inst_id": "MOVE-USDT-SWAP",
               "legs": 2,
               "notional": 800.0,
-              "now_px": 0.004768,
+              "now_px": 0.004635,
               "opened_at": "12-26 12:01",
-              "pnl_pct_3x": 1.7275395794235118,
+              "pnl_pct_3x": 10.04763967085315,
               "realized": 0.0,
-              "rem_hours": 35.7,
-              "sl_dist_pct": 16.224832214765105,
+              "rem_hours": 32.7,
+              "sl_dist_pct": 19.559870550161804,
               "sl_px": 0.0055416,
               "status": "open",
               "symbol": "MOVE",
-              "tp_dist_pct": 6.461360996386167,
+              "tp_dist_pct": 3.7772964899178634,
               "tp_pct": 7,
               "tp_px": 0.004459922307692307,
-              "unrealized": -41.94398166405966
+              "unrealized": 16.16995844419631
             }
           ],
           "roi_pct": 87.7,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": -41.9,
+          "unrealized": 16.2,
           "wins": 53,
           "seed": 1067.57
         },
         "one_x": {
-          "closed": 48,
-          "confirmed": 1444.39,
-          "eval": 1457.99,
+          "closed": 49,
+          "confirmed": 1459.1,
+          "eval": 1468.5,
           "f25": {
             "closed": 0,
             "confirmed": 1000.0,
@@ -1063,7 +1063,7 @@
             "seed": 1000.0,
             "threshold": 25.0,
             "unrealized": 0.0,
-            "unrecorded": 48,
+            "unrecorded": 49,
             "wins": 0
           },
           "history": [
@@ -1690,103 +1690,115 @@
               "roi_pct": 45.32,
               "symbol": "WLFI",
               "ts": 1798028280.0
+            },
+            {
+              "dt": "12-27 01:10",
+              "equity": 1459.1,
+              "funding": -9.73,
+              "gain24": null,
+              "hours": 7.5,
+              "legs": 1,
+              "pnl": 5.89,
+              "result": "익절",
+              "roi_pct": 45.91,
+              "symbol": "MOVE",
+              "ts": 1798301400.0
             }
           ],
           "losses": 8,
           "positions": [
             {
               "avg_entry": 0.11278743799999999,
-              "funding": 0.03,
+              "funding": 0.01,
               "legs": 1,
               "next_dca": 0.1466236694,
               "notional": 200.0,
-              "now_px": 0.10899,
+              "now_px": 0.10808,
               "opened_at": "12-25 01:27",
-              "pnl_pct": 3.37,
-              "rem_hours": 25.1,
+              "pnl_pct": 4.17,
+              "rem_hours": 22.1,
               "symbol": "ALGO",
               "tp_pct": 8,
               "tp_px": 0.10376444296,
-              "unrealized": 6.73
+              "unrealized": 8.35
             },
             {
               "avg_entry": 0.008963207,
-              "funding": -0.01,
+              "funding": -0.03,
               "legs": 1,
               "next_dca": 0.011652169100000002,
               "notional": 200.0,
-              "now_px": 0.009152,
+              "now_px": 0.008916,
               "opened_at": "12-25 07:39",
-              "pnl_pct": -2.11,
-              "rem_hours": 31.3,
+              "pnl_pct": 0.53,
+              "rem_hours": 28.3,
               "symbol": "MON",
               "tp_pct": 8,
               "tp_px": 0.00824615044,
-              "unrealized": -4.21
-            },
-            {
-              "avg_entry": 0.0050475474000000005,
-              "funding": -8.85,
-              "legs": 1,
-              "next_dca": 0.006561811620000001,
-              "notional": 200.0,
-              "now_px": 0.004768,
-              "opened_at": "12-26 17:43",
-              "pnl_pct": 5.54,
-              "rem_hours": 65.4,
-              "symbol": "MOVE",
-              "tp_pct": 8,
-              "tp_px": 0.004643743608000001,
-              "unrealized": 11.08
+              "unrealized": 1.05
             }
           ],
-          "roi_pct": 44.44,
-          "unrealized": 13.6,
+          "roi_pct": 45.91,
+          "unrealized": 9.4,
           "virtuals": [
             {
               "entry_px": 0.06669,
               "gain_pct": 11.0,
               "inst_id": "BREV-USDT-SWAP",
-              "now_px": 0.06539,
+              "now_px": 0.06493,
               "opened_at": "12-25 22:38",
-              "pnl_pct": 1.95,
-              "rem_hours": 46.3,
+              "pnl_pct": 2.64,
+              "rem_hours": 43.3,
               "rsi": 88.4,
               "score": 46.2,
               "symbol": "BREV",
-              "to_trigger_pct": 7.09,
+              "to_trigger_pct": 7.85,
               "trigger_px": 0.0700245
             },
             {
               "entry_px": 0.01576,
               "gain_pct": 12.1,
               "inst_id": "SPK-USDT-SWAP",
-              "now_px": 0.01485,
+              "now_px": 0.01502,
               "opened_at": "12-24 10:08",
-              "pnl_pct": 5.77,
-              "rem_hours": 9.8,
+              "pnl_pct": 4.7,
+              "rem_hours": 6.8,
               "rsi": 78.7,
               "score": 35.0,
               "symbol": "SPK",
-              "to_trigger_pct": 11.43,
+              "to_trigger_pct": 10.17,
               "trigger_px": 0.016548
+            },
+            {
+              "entry_px": 4.493,
+              "gain_pct": 12.3,
+              "inst_id": "PIEVERSE-USDT-SWAP",
+              "now_px": 4.3559,
+              "opened_at": "12-27 01:08",
+              "pnl_pct": 3.05,
+              "rem_hours": 69.8,
+              "rsi": 77.8,
+              "score": 34.4,
+              "symbol": "PIEVERSE",
+              "to_trigger_pct": 8.3,
+              "trigger_px": 4.717650000000001
             },
             {
               "entry_px": 0.003123,
               "gain_pct": 11.8,
               "inst_id": "PUMP-USDT-SWAP",
-              "now_px": 0.003079,
+              "now_px": 0.003052,
               "opened_at": "12-25 08:08",
-              "pnl_pct": 1.41,
-              "rem_hours": 31.8,
+              "pnl_pct": 2.27,
+              "rem_hours": 28.8,
               "rsi": 75.1,
               "score": 32.2,
               "symbol": "PUMP",
-              "to_trigger_pct": 6.5,
+              "to_trigger_pct": 7.44,
               "trigger_px": 0.00327915
             }
           ],
-          "wins": 40,
+          "wins": 41,
           "seed": 1000.0
         }
       },
@@ -1806,12 +1818,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.24,
+            "chg_24h": 0.25,
             "filter_ok": true,
-            "px": 49393.1
+            "px": 49586.6
           },
-          "closed": 40,
+          "closed": 41,
           "closed_recent": [
+            {
+              "equity_after": 1212.9901333333341,
+              "exit_ts": 1798308900.0,
+              "funding": -35.62,
+              "inst_id": "MOVEUSDT",
+              "legs": 2,
+              "realized": 47.98,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "MOVE"
+            },
             {
               "equity_after": 1165.0141333333338,
               "exit_ts": 1798297800.0,
@@ -1824,12 +1847,12 @@
               "symbol": "ID"
             }
           ],
-          "confirmed": 1165.01,
-          "eval": 1163.28,
+          "confirmed": 1212.99,
+          "eval": 1212.99,
           "f25": {
-            "closed": 21,
-            "confirmed": 1710.69,
-            "eval": 1710.69,
+            "closed": 22,
+            "confirmed": 1758.67,
+            "eval": 1758.67,
             "history": [
               {
                 "dt": "12-14 12:00",
@@ -2093,19 +2116,31 @@
                 "roi_pct": 71.07,
                 "symbol": "SUPER",
                 "ts": 1798204500.0
+              },
+              {
+                "dt": "12-27 03:15",
+                "equity": 1758.7,
+                "funding": -35.62,
+                "gain24": 29.3,
+                "legs": 2,
+                "pnl": 47.98,
+                "result": "익절",
+                "roi_pct": 75.87,
+                "symbol": "MOVE",
+                "ts": 1798308900.0
               }
             ],
             "label": "24h≥25%",
             "losses": 1,
-            "n": 21,
-            "pnl": 710.69,
-            "recorded": 40,
-            "roi_pct": 71.07,
+            "n": 22,
+            "pnl": 758.67,
+            "recorded": 41,
+            "roi_pct": 75.87,
             "seed": 1000.0,
             "threshold": 25.0,
             "unrealized": 0.0,
             "unrecorded": 0,
-            "wins": 20
+            "wins": 21
           },
           "history": [
             {
@@ -2599,42 +2634,32 @@
               "roi_pct": 16.5,
               "symbol": "ID",
               "ts": 1798297800.0
+            },
+            {
+              "dt": "12-27 03:15",
+              "equity": 1213.0,
+              "funding": -35.62,
+              "gain24": 29.3,
+              "legs": 2,
+              "pnl": 47.98,
+              "result": "익절",
+              "roi_pct": 21.3,
+              "symbol": "MOVE",
+              "ts": 1798308900.0
             }
           ],
           "key": "bitget",
           "label": "Bitget",
           "live": true,
           "losses": 7,
-          "positions": [
-            {
-              "avg_entry": 0.0049025769230769236,
-              "expire_at": "12-28 12:05",
-              "funding": -31.49,
-              "inst_id": "MOVEUSDT",
-              "legs": 2,
-              "notional": 400.0,
-              "now_px": 0.004781,
-              "opened_at": "12-26 12:05",
-              "pnl_pct_3x": 7.43957259526,
-              "realized": 0.0,
-              "rem_hours": 35.7,
-              "sl_dist_pct": 18.494038903994998,
-              "sl_px": 0.0056652000000000004,
-              "status": "open",
-              "symbol": "MOVE",
-              "tp_dist_pct": 4.6350859974578755,
-              "tp_pct": 7,
-              "tp_px": 0.004559396538461539,
-              "unrealized": -1.73
-            }
-          ],
-          "roi_pct": 16.5,
+          "positions": [],
+          "roi_pct": 21.3,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": -1.73,
-          "wins": 33
+          "slots_used": 0,
+          "unrealized": 0.0,
+          "wins": 34
         },
         "one_x": {}
       },
@@ -2654,9 +2679,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.25,
+            "chg_24h": 0.21,
             "filter_ok": true,
-            "px": 49401.4
+            "px": 49591.8
           },
           "closed": 40,
           "closed_recent": [
