@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27 22:50:24 KST",
+  "updated_at": "2026-12-27 23:20:20 KST",
   "btc": {
-    "chg_24h": 0.01,
+    "chg_24h": 0.86,
     "filter_ok": true,
-    "px": 49437.5,
+    "px": 49732.7,
     "sma50": 56285.7,
     "sma50_days": 50,
-    "sma50_pct": -12.17
+    "sma50_pct": -11.64
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -1071,7 +1071,7 @@
         "one_x": {
           "closed": 51,
           "confirmed": 1482.57,
-          "eval": 1479.59,
+          "eval": 1477.18,
           "f25": {
             "closed": 0,
             "confirmed": 1000.0,
@@ -1775,73 +1775,73 @@
               "legs": 1,
               "next_dca": 0.011652169100000002,
               "notional": 200.0,
-              "now_px": 0.009097,
+              "now_px": 0.009205,
               "opened_at": "12-25 07:39",
-              "pnl_pct": -1.49,
-              "rem_hours": 8.8,
+              "pnl_pct": -2.7,
+              "rem_hours": 8.3,
               "symbol": "MON",
               "tp_pct": 8,
               "tp_px": 0.00824615044,
-              "unrealized": -2.99
+              "unrealized": -5.4
             }
           ],
           "roi_pct": 48.26,
-          "unrealized": -2.99,
+          "unrealized": -5.4,
           "virtuals": [
             {
               "entry_px": 0.06669,
               "gain_pct": 11.0,
               "inst_id": "BREV-USDT-SWAP",
-              "now_px": 0.06598,
+              "now_px": 0.06644,
               "opened_at": "12-25 22:38",
-              "pnl_pct": 1.06,
-              "rem_hours": 23.8,
+              "pnl_pct": 0.37,
+              "rem_hours": 23.3,
               "rsi": 88.4,
               "score": 46.2,
               "symbol": "BREV",
-              "to_trigger_pct": 6.13,
+              "to_trigger_pct": 5.4,
               "trigger_px": 0.0700245
             },
             {
               "entry_px": 0.05331,
               "gain_pct": 13.0,
               "inst_id": "CASHCAT-USDT-SWAP",
-              "now_px": 0.05054,
+              "now_px": 0.05099,
               "opened_at": "12-27 20:08",
-              "pnl_pct": 5.2,
-              "rem_hours": 69.3,
+              "pnl_pct": 4.35,
+              "rem_hours": 68.8,
               "rsi": 81.2,
               "score": 42.0,
               "symbol": "CASHCAT",
-              "to_trigger_pct": 10.75,
+              "to_trigger_pct": 9.78,
               "trigger_px": 0.055975500000000004
             },
             {
               "entry_px": 187.37,
               "gain_pct": 11.6,
               "inst_id": "TAO-USDT-SWAP",
-              "now_px": 186.47,
+              "now_px": 186.12,
               "opened_at": "12-27 05:08",
-              "pnl_pct": 0.48,
-              "rem_hours": 54.3,
+              "pnl_pct": 0.67,
+              "rem_hours": 53.8,
               "rsi": 79.6,
               "score": 40.3,
               "symbol": "TAO",
-              "to_trigger_pct": 5.51,
+              "to_trigger_pct": 5.71,
               "trigger_px": 196.73850000000002
             },
             {
               "entry_px": 0.003123,
               "gain_pct": 11.8,
               "inst_id": "PUMP-USDT-SWAP",
-              "now_px": 0.003135,
+              "now_px": 0.003146,
               "opened_at": "12-25 08:08",
-              "pnl_pct": -0.38,
-              "rem_hours": 9.3,
+              "pnl_pct": -0.74,
+              "rem_hours": 8.8,
               "rsi": 75.1,
               "score": 32.2,
               "symbol": "PUMP",
-              "to_trigger_pct": 4.6,
+              "to_trigger_pct": 4.23,
               "trigger_px": 0.00327915
             }
           ],
@@ -1865,9 +1865,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.2,
+            "chg_24h": 0.79,
             "filter_ok": true,
-            "px": 49447.6
+            "px": 49740.0
           },
           "closed": 41,
           "closed_recent": [
@@ -1895,7 +1895,7 @@
             }
           ],
           "confirmed": 1212.99,
-          "eval": 1233.3,
+          "eval": 1238.5,
           "f25": {
             "closed": 22,
             "confirmed": 1758.67,
@@ -2703,23 +2703,23 @@
             {
               "avg_entry": 0.005321,
               "expire_at": "12-29 12:20",
-              "funding": -11.6,
+              "funding": -12.04,
               "inst_id": "BIGTIMEUSDT",
               "legs": 1,
               "notional": 200.0,
-              "now_px": 0.005038,
+              "now_px": 0.004988,
               "opened_at": "12-27 12:20",
-              "pnl_pct_3x": 15.955647434692741,
+              "pnl_pct_3x": 18.7746664160872,
               "realized": 0.0,
-              "rem_hours": 37.5,
-              "sl_dist_pct": 26.74077014688368,
+              "rem_hours": 37.0,
+              "sl_dist_pct": 28.01122694466719,
               "sl_px": 0.0063852,
               "status": "open",
               "symbol": "BIGTIME",
-              "tp_dist_pct": 1.7759031361651518,
+              "tp_dist_pct": 0.7912991178829321,
               "tp_pct": 7,
               "tp_px": 0.00494853,
-              "unrealized": 20.31
+              "unrealized": 25.51
             }
           ],
           "roi_pct": 21.3,
@@ -2727,7 +2727,7 @@
           "since_ts": 1797217200.0,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": 20.31,
+          "unrealized": 25.51,
           "wins": 34
         },
         "one_x": {}
@@ -2748,18 +2748,30 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.21,
+            "chg_24h": 0.76,
             "filter_ok": true,
-            "px": 49444.8
+            "px": 49748.2
           },
-          "closed": 40,
-          "closed_recent": [],
-          "confirmed": 1394.57,
-          "eval": 1416.74,
+          "closed": 41,
+          "closed_recent": [
+            {
+              "equity_after": 1424.6532275143247,
+              "exit_ts": 1798380900.0,
+              "funding": -11.72,
+              "inst_id": "BIGTIMEUSDT",
+              "legs": 1,
+              "realized": 30.08,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "BIGTIME"
+            }
+          ],
+          "confirmed": 1424.65,
+          "eval": 1424.65,
           "f25": {
-            "closed": 18,
-            "confirmed": 1363.8,
-            "eval": 1363.8,
+            "closed": 19,
+            "confirmed": 1393.88,
+            "eval": 1393.88,
             "history": [
               {
                 "dt": "12-14 12:00",
@@ -2987,19 +2999,31 @@
                 "roi_pct": 36.38,
                 "symbol": "SUPER",
                 "ts": 1798204500.0
+              },
+              {
+                "dt": "12-27 23:15",
+                "equity": 1393.9,
+                "funding": -11.72,
+                "gain24": 31.3,
+                "legs": 1,
+                "pnl": 30.08,
+                "result": "익절",
+                "roi_pct": 39.39,
+                "symbol": "BIGTIME",
+                "ts": 1798380900.0
               }
             ],
             "label": "24h≥25%",
             "losses": 2,
-            "n": 18,
-            "pnl": 363.8,
-            "recorded": 40,
-            "roi_pct": 36.38,
+            "n": 19,
+            "pnl": 393.88,
+            "recorded": 41,
+            "roi_pct": 39.39,
             "seed": 1000.0,
             "threshold": 25.0,
             "unrealized": 0.0,
             "unrecorded": 0,
-            "wins": 16
+            "wins": 17
           },
           "history": [
             {
@@ -3493,42 +3517,32 @@
               "roi_pct": 39.46,
               "symbol": "BIRB",
               "ts": 1798275031.2247655
+            },
+            {
+              "dt": "12-27 23:15",
+              "equity": 1424.7,
+              "funding": -11.72,
+              "gain24": 31.3,
+              "legs": 1,
+              "pnl": 30.08,
+              "result": "익절",
+              "roi_pct": 42.47,
+              "symbol": "BIGTIME",
+              "ts": 1798380900.0
             }
           ],
           "key": "binance",
           "label": "Binance",
           "live": true,
           "losses": 7,
-          "positions": [
-            {
-              "avg_entry": 0.005343,
-              "expire_at": "12-29 12:20",
-              "funding": -11.3,
-              "inst_id": "BIGTIMEUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.005045,
-              "opened_at": "12-27 12:20",
-              "pnl_pct_3x": 16.73217293655248,
-              "realized": 0.0,
-              "rem_hours": 37.5,
-              "sl_dist_pct": 27.0882061446977,
-              "sl_px": 0.006411599999999999,
-              "status": "open",
-              "symbol": "BIGTIME",
-              "tp_dist_pct": 1.5066402378592763,
-              "tp_pct": 7,
-              "tp_px": 0.0049689899999999995,
-              "unrealized": 22.17
-            }
-          ],
-          "roi_pct": 39.46,
+          "positions": [],
+          "roi_pct": 42.47,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": 22.17,
-          "wins": 33
+          "slots_used": 0,
+          "unrealized": 0.0,
+          "wins": 34
         },
         "one_x": {}
       },
