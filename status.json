@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29 06:35:45 KST",
+  "updated_at": "2026-12-29 08:35:35 KST",
   "btc": {
-    "chg_24h": -1.67,
+    "chg_24h": -0.61,
     "filter_ok": true,
-    "px": 48801.9,
+    "px": 48958.0,
     "sma50": 55219.5,
     "sma50_days": 50,
-    "sma50_pct": -11.62
+    "sma50_pct": -11.34
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -44,7 +44,7 @@
             }
           ],
           "confirmed": 1861.4,
-          "eval": 1834.5,
+          "eval": 1749.6,
           "f25": {
             "closed": 16,
             "confirmed": 1718.8,
@@ -1075,39 +1075,39 @@
           "losses": 11,
           "positions": [
             {
-              "avg_entry": 0.013141,
+              "avg_entry": 0.013646423076923079,
               "exit_ts": null,
               "expire_at": "12-31 06:31",
               "funding": 0.0,
               "inst_id": "HOME-USDT-SWAP",
-              "legs": 1,
-              "notional": 400.0,
-              "now_px": 0.013436,
+              "legs": 2,
+              "notional": 800.0,
+              "now_px": 0.014282,
               "opened_at": "12-29 06:31",
-              "pnl_pct_3x": -6.734647287116661,
+              "pnl_pct_3x": -13.972384986767405,
               "realized": 0.0,
-              "rem_hours": 47.9,
-              "sl_dist_pct": 17.3652872878833,
+              "rem_hours": 45.9,
+              "sl_dist_pct": 10.413107407926068,
               "sl_px": 0.0157692,
               "status": "open",
               "symbol": "HOME",
-              "tp_dist_pct": 9.041902351890457,
+              "tp_dist_pct": 11.138681826505655,
               "tp_pct": 7,
-              "tp_px": 0.012221129999999998,
-              "unrealized": -26.93858914846664
+              "tp_px": 0.012691173461538462,
+              "unrealized": -111.77907989413924
             }
           ],
           "roi_pct": 74.4,
           "slots_max": 3,
           "slots_used": 1,
-          "unrealized": -26.9,
+          "unrealized": -111.8,
           "wins": 55,
           "seed": 1067.57
         },
         "one_x": {
           "closed": 53,
           "confirmed": 1499.88,
-          "eval": 1417.76,
+          "eval": 1374.81,
           "f25": {
             "closed": 0,
             "confirmed": 1000.0,
@@ -1837,46 +1837,60 @@
               "legs": 3,
               "next_dca": null,
               "notional": 600.0,
-              "now_px": 0.013436,
+              "now_px": 0.014282,
               "opened_at": "12-28 11:04",
-              "pnl_pct": -13.69,
-              "rem_hours": 52.5,
+              "pnl_pct": -20.84,
+              "rem_hours": 50.5,
               "symbol": "HOME",
               "tp_pct": 8,
               "tp_px": 0.010873067361156627,
-              "unrealized": -82.11
+              "unrealized": -125.06
             }
           ],
           "roi_pct": 49.99,
-          "unrealized": -82.11,
+          "unrealized": -125.06,
           "virtuals": [
             {
               "entry_px": 36.689,
               "gain_pct": 11.6,
               "inst_id": "VVV-USDT-SWAP",
-              "now_px": 36.779,
+              "now_px": 36.54,
               "opened_at": "12-29 05:08",
-              "pnl_pct": -0.25,
-              "rem_hours": 70.5,
+              "pnl_pct": 0.41,
+              "rem_hours": 68.5,
               "rsi": 80.7,
               "score": 41.7,
               "symbol": "VVV",
-              "to_trigger_pct": 4.74,
+              "to_trigger_pct": 5.43,
               "trigger_px": 38.523450000000004
             },
             {
               "entry_px": 187.37,
               "gain_pct": 11.6,
               "inst_id": "TAO-USDT-SWAP",
-              "now_px": 176.84,
+              "now_px": 177.7,
               "opened_at": "12-27 05:08",
-              "pnl_pct": 5.62,
-              "rem_hours": 22.5,
+              "pnl_pct": 5.16,
+              "rem_hours": 20.5,
               "rsi": 79.6,
               "score": 40.3,
               "symbol": "TAO",
-              "to_trigger_pct": 11.25,
+              "to_trigger_pct": 10.71,
               "trigger_px": 196.73850000000002
+            },
+            {
+              "entry_px": 0.09142,
+              "gain_pct": 10.7,
+              "inst_id": "BARD-USDT-SWAP",
+              "now_px": 0.09112,
+              "opened_at": "12-29 08:08",
+              "pnl_pct": 0.33,
+              "rem_hours": 71.5,
+              "rsi": 77.8,
+              "score": 18.4,
+              "symbol": "BARD",
+              "to_trigger_pct": 5.35,
+              "trigger_px": 0.095991
             }
           ],
           "wins": 45,
@@ -1899,9 +1913,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -1.59,
+            "chg_24h": -0.19,
             "filter_ok": true,
-            "px": 48806.4
+            "px": 48940.9
           },
           "closed": 43,
           "closed_recent": [
@@ -2797,9 +2811,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -1.58,
+            "chg_24h": -0.06,
             "filter_ok": true,
-            "px": 48815.3
+            "px": 48946.2
           },
           "closed": 42,
           "closed_recent": [
