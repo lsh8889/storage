@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30 22:05:56 KST",
+  "updated_at": "2026-12-30 22:52:27 KST",
   "btc": {
-    "chg_24h": 0.76,
+    "chg_24h": 0.99,
     "filter_ok": true,
-    "px": 48606.5,
+    "px": 48719.2,
     "sma50": 54674.8,
     "sma50_days": 50,
-    "sma50_pct": -11.1
+    "sma50_pct": -10.89
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -1179,7 +1179,7 @@
         "one_x": {
           "closed": 55,
           "confirmed": 1529.09,
-          "eval": 1403.77,
+          "eval": 1379.8,
           "f25": {
             "closed": 0,
             "confirmed": 1000.0,
@@ -1935,14 +1935,14 @@
               "legs": 3,
               "next_dca": null,
               "notional": 600.0,
-              "now_px": 0.013916,
+              "now_px": 0.014333,
               "opened_at": "12-28 11:04",
-              "pnl_pct": -17.75,
-              "rem_hours": 13.0,
+              "pnl_pct": -21.28,
+              "rem_hours": 12.2,
               "symbol": "HOME",
               "tp_pct": 8,
               "tp_px": 0.010873067361156627,
-              "unrealized": -106.48
+              "unrealized": -127.65
             },
             {
               "avg_entry": 0.06294,
@@ -1950,14 +1950,14 @@
               "legs": 1,
               "next_dca": 0.08182199999999999,
               "notional": 200.0,
-              "now_px": 0.0678,
+              "now_px": 0.0687,
               "opened_at": "12-30 11:25",
-              "pnl_pct": -7.72,
-              "rem_hours": 61.3,
+              "pnl_pct": -9.15,
+              "rem_hours": 60.5,
               "symbol": "STRK",
               "tp_pct": 8,
               "tp_px": 0.0579048,
-              "unrealized": -15.44
+              "unrealized": -18.3
             },
             {
               "avg_entry": 0.034258707000000006,
@@ -1965,45 +1965,45 @@
               "legs": 1,
               "next_dca": 0.04453631910000001,
               "notional": 200.0,
-              "now_px": 0.03484,
+              "now_px": 0.03483,
               "opened_at": "12-30 17:04",
-              "pnl_pct": -1.7,
-              "rem_hours": 67.0,
+              "pnl_pct": -1.67,
+              "rem_hours": 66.2,
               "symbol": "ZAMA",
               "tp_pct": 8,
               "tp_px": 0.03151801044000001,
-              "unrealized": -3.39
+              "unrealized": -3.34
             }
           ],
           "roi_pct": 52.91,
-          "unrealized": -125.32,
+          "unrealized": -149.29,
           "virtuals": [
             {
               "entry_px": 0.01359,
               "gain_pct": 13.9,
               "inst_id": "BIO-USDT-SWAP",
-              "now_px": 0.01383,
+              "now_px": 0.01359,
               "opened_at": "12-30 21:38",
-              "pnl_pct": -1.77,
-              "rem_hours": 71.5,
+              "pnl_pct": 0.0,
+              "rem_hours": 70.8,
               "rsi": 86.0,
               "score": 50.4,
               "symbol": "BIO",
-              "to_trigger_pct": 3.18,
+              "to_trigger_pct": 5.0,
               "trigger_px": 0.014269500000000001
             },
             {
               "entry_px": 0.0599,
               "gain_pct": 18.4,
               "inst_id": "ARKM-USDT-SWAP",
-              "now_px": 0.06032,
+              "now_px": 0.06041,
               "opened_at": "12-30 21:38",
-              "pnl_pct": -0.7,
-              "rem_hours": 71.5,
+              "pnl_pct": -0.85,
+              "rem_hours": 70.8,
               "rsi": 89.0,
               "score": 42.9,
               "symbol": "ARKM",
-              "to_trigger_pct": 4.27,
+              "to_trigger_pct": 4.11,
               "trigger_px": 0.062895
             },
             {
@@ -2013,7 +2013,7 @@
               "now_px": 0.1206,
               "opened_at": "12-30 08:08",
               "pnl_pct": -0.33,
-              "rem_hours": 58.0,
+              "rem_hours": 57.3,
               "rsi": 83.0,
               "score": 41.1,
               "symbol": "WIF",
@@ -2041,12 +2041,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.64,
+            "chg_24h": 0.96,
             "filter_ok": true,
-            "px": 48603.4
+            "px": 48719.9
           },
-          "closed": 51,
+          "closed": 52,
           "closed_recent": [
+            {
+              "equity_after": 1313.6236000000008,
+              "exit_ts": 1798637700.0,
+              "funding": 0.0,
+              "inst_id": "COWUSDT",
+              "legs": 2,
+              "realized": 83.6,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "COW"
+            },
             {
               "equity_after": 1230.023600000001,
               "exit_ts": 1798633800.0,
@@ -2114,12 +2125,12 @@
               "symbol": "HOME"
             }
           ],
-          "confirmed": 1230.02,
-          "eval": 1228.73,
+          "confirmed": 1313.62,
+          "eval": 1313.62,
           "f25": {
-            "closed": 30,
-            "confirmed": 1692.1,
-            "eval": 1692.1,
+            "closed": 31,
+            "confirmed": 1775.7,
+            "eval": 1775.7,
             "history": [
               {
                 "dt": "12-14 12:00",
@@ -2491,19 +2502,31 @@
                 "roi_pct": 69.21,
                 "symbol": "RED",
                 "ts": 1798633800.0
+              },
+              {
+                "dt": "12-30 22:35",
+                "equity": 1775.7,
+                "funding": 0.0,
+                "gain24": 27.6,
+                "legs": 2,
+                "pnl": 83.6,
+                "result": "익절",
+                "roi_pct": 77.57,
+                "symbol": "COW",
+                "ts": 1798637700.0
               }
             ],
             "label": "24h≥25%",
             "losses": 3,
-            "n": 30,
-            "pnl": 692.1,
-            "recorded": 51,
-            "roi_pct": 69.21,
+            "n": 31,
+            "pnl": 775.7,
+            "recorded": 52,
+            "roi_pct": 77.57,
             "seed": 1000.0,
             "threshold": 25.0,
             "unrealized": 0.0,
             "unrecorded": 0,
-            "wins": 27
+            "wins": 28
           },
           "history": [
             {
@@ -3129,42 +3152,32 @@
               "roi_pct": 23.0,
               "symbol": "RED",
               "ts": 1798633800.0
+            },
+            {
+              "dt": "12-30 22:35",
+              "equity": 1313.6,
+              "funding": 0.0,
+              "gain24": 27.6,
+              "legs": 2,
+              "pnl": 83.6,
+              "result": "익절",
+              "roi_pct": 31.36,
+              "symbol": "COW",
+              "ts": 1798637700.0
             }
           ],
           "key": "bitget",
           "label": "Bitget",
           "live": true,
           "losses": 9,
-          "positions": [
-            {
-              "avg_entry": 0.1395,
-              "expire_at": "01-01 22:05",
-              "funding": 0.0,
-              "inst_id": "COWUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.1398,
-              "opened_at": "12-30 22:05",
-              "pnl_pct_3x": -0.6451612903225692,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 19.742489270386272,
-              "sl_px": 0.16740000000000002,
-              "status": "open",
-              "symbol": "COW",
-              "tp_dist_pct": 7.199570815450637,
-              "tp_pct": 7,
-              "tp_px": 0.12973500000000002,
-              "unrealized": -1.29
-            }
-          ],
-          "roi_pct": 23.0,
+          "positions": [],
+          "roi_pct": 31.36,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": -1.29,
-          "wins": 42
+          "slots_used": 0,
+          "unrealized": 0.0,
+          "wins": 43
         },
         "one_x": {}
       },
@@ -3184,12 +3197,23 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 0.64,
+            "chg_24h": 0.98,
             "filter_ok": true,
-            "px": 48614.7
+            "px": 48720.0
           },
-          "closed": 51,
+          "closed": 52,
           "closed_recent": [
+            {
+              "equity_after": 1315.2477655143248,
+              "exit_ts": 1798637700.0,
+              "funding": 0.0,
+              "inst_id": "COWUSDT",
+              "legs": 2,
+              "realized": 83.6,
+              "source": "virtual_scan",
+              "status": "tp",
+              "symbol": "COW"
+            },
             {
               "equity_after": 1231.6477655143246,
               "exit_ts": 1798629600.0,
@@ -3268,12 +3292,12 @@
               "symbol": "HOME"
             }
           ],
-          "confirmed": 1231.65,
-          "eval": 1228.63,
+          "confirmed": 1315.25,
+          "eval": 1315.25,
           "f25": {
-            "closed": 26,
-            "confirmed": 1033.56,
-            "eval": 1033.56,
+            "closed": 27,
+            "confirmed": 1117.16,
+            "eval": 1117.16,
             "history": [
               {
                 "dt": "12-14 12:00",
@@ -3597,19 +3621,31 @@
                 "roi_pct": 3.36,
                 "symbol": "RED",
                 "ts": 1798629600.0
+              },
+              {
+                "dt": "12-30 22:35",
+                "equity": 1117.2,
+                "funding": 0.0,
+                "gain24": 27.4,
+                "legs": 2,
+                "pnl": 83.6,
+                "result": "익절",
+                "roi_pct": 11.72,
+                "symbol": "COW",
+                "ts": 1798637700.0
               }
             ],
             "label": "24h≥25%",
             "losses": 5,
-            "n": 26,
-            "pnl": 33.56,
-            "recorded": 51,
-            "roi_pct": 3.36,
+            "n": 27,
+            "pnl": 117.16,
+            "recorded": 52,
+            "roi_pct": 11.72,
             "seed": 1000.0,
             "threshold": 25.0,
             "unrealized": 0.0,
             "unrecorded": 0,
-            "wins": 21
+            "wins": 22
           },
           "history": [
             {
@@ -4235,42 +4271,32 @@
               "roi_pct": 23.16,
               "symbol": "RED",
               "ts": 1798629600.0
+            },
+            {
+              "dt": "12-30 22:35",
+              "equity": 1315.2,
+              "funding": 0.0,
+              "gain24": 27.4,
+              "legs": 2,
+              "pnl": 83.6,
+              "result": "익절",
+              "roi_pct": 31.52,
+              "symbol": "COW",
+              "ts": 1798637700.0
             }
           ],
           "key": "binance",
           "label": "Binance",
           "live": true,
           "losses": 10,
-          "positions": [
-            {
-              "avg_entry": 0.1391,
-              "expire_at": "01-01 22:05",
-              "funding": 0.0,
-              "inst_id": "COWUSDT",
-              "legs": 1,
-              "notional": 200.0,
-              "now_px": 0.1398,
-              "opened_at": "12-30 22:05",
-              "pnl_pct_3x": -1.5097052480230184,
-              "realized": 0.0,
-              "rem_hours": 48.0,
-              "sl_dist_pct": 19.39914163090127,
-              "sl_px": 0.16691999999999999,
-              "status": "open",
-              "symbol": "COW",
-              "tp_dist_pct": 7.465665236051502,
-              "tp_pct": 7,
-              "tp_px": 0.129363,
-              "unrealized": -3.02
-            }
-          ],
-          "roi_pct": 23.16,
+          "positions": [],
+          "roi_pct": 31.52,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 1,
-          "unrealized": -3.02,
-          "wins": 41
+          "slots_used": 0,
+          "unrealized": 0.0,
+          "wins": 42
         },
         "one_x": {}
       },
