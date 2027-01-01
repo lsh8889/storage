@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 03:35:23 KST",
+  "updated_at": "2027-01-02 07:35:56 KST",
   "btc": {
-    "chg_24h": 1.54,
+    "chg_24h": -3.6,
     "filter_ok": true,
-    "px": 49049.4,
-    "sma50": 53701.7,
+    "px": 47794.7,
+    "sma50": 53249.6,
     "sma50_days": 50,
-    "sma50_pct": -8.66
+    "sma50_pct": -10.24
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -24,25 +24,13 @@
         "issued_date": "2026-11-26",
         "expires_date": "2027-02-24",
         "status": "active",
-        "days_left": 53,
+        "days_left": 52,
         "ip_whitelist": "미지정 (90일 만료형)"
       },
       "stats": {
         "three_x": {
           "closed": 72,
-          "closed_recent": [
-            {
-              "equity_after": 2066.0073944937417,
-              "exit_ts": 1798718100.0,
-              "funding": -4.71,
-              "inst_id": "MINA-USDT-SWAP",
-              "legs": 2,
-              "realized": 162.49,
-              "source": "live_eval",
-              "status": "tp",
-              "symbol": "MINA"
-            }
-          ],
+          "closed_recent": [],
           "confirmed": 2066.0,
           "eval": 2066.0,
           "f25": {
@@ -1179,8 +1167,8 @@
         },
         "one_x": {
           "closed": 56,
-          "confirmed": 1460.32,
-          "eval": 1412.41,
+          "confirmed": 1460.28,
+          "eval": 1427.18,
           "f25": {
             "closed": 0,
             "confirmed": 1000.0,
@@ -1945,92 +1933,92 @@
           "positions": [
             {
               "avg_entry": 0.0711495652173913,
-              "funding": 0.07,
+              "funding": -0.02,
               "legs": 2,
               "next_dca": 0.100704,
               "notional": 400.0,
-              "now_px": 0.07536,
+              "now_px": 0.07472,
               "opened_at": "12-30 11:25",
-              "pnl_pct": -5.92,
-              "rem_hours": 31.8,
+              "pnl_pct": -5.02,
+              "rem_hours": 3.8,
               "symbol": "STRK",
               "tp_pct": 8,
               "tp_px": 0.06545759999999999,
-              "unrealized": -23.67
+              "unrealized": -20.07
             },
             {
               "avg_entry": 0.034258707000000006,
-              "funding": 0.06,
+              "funding": 0.12,
               "legs": 1,
               "next_dca": 0.04453631910000001,
               "notional": 200.0,
-              "now_px": 0.03841,
+              "now_px": 0.03649,
               "opened_at": "12-30 17:04",
-              "pnl_pct": -12.12,
-              "rem_hours": 37.5,
+              "pnl_pct": -6.51,
+              "rem_hours": 9.5,
               "symbol": "ZAMA",
               "tp_pct": 8,
               "tp_px": 0.03151801044000001,
-              "unrealized": -24.23
+              "unrealized": -13.03
             }
           ],
           "roi_pct": 46.03,
-          "unrealized": -47.91,
+          "unrealized": -33.1,
           "virtuals": [
             {
               "entry_px": 0.1202,
               "gain_pct": 10.7,
               "inst_id": "WIF-USDT-SWAP",
-              "now_px": 0.115,
+              "now_px": 0.1146,
               "opened_at": "12-30 08:08",
-              "pnl_pct": 4.33,
-              "rem_hours": 28.5,
+              "pnl_pct": 4.66,
+              "rem_hours": 0.5,
               "rsi": 83.0,
               "score": 41.1,
               "symbol": "WIF",
-              "to_trigger_pct": 9.75,
+              "to_trigger_pct": 10.13,
               "trigger_px": 0.12621000000000002
             },
             {
-              "entry_px": 0.04197,
-              "gain_pct": 13.4,
-              "inst_id": "PYTH-USDT-SWAP",
-              "now_px": 0.03883,
-              "opened_at": "12-31 10:08",
-              "pnl_pct": 7.48,
-              "rem_hours": 54.5,
-              "rsi": 81.5,
-              "score": 39.9,
-              "symbol": "PYTH",
-              "to_trigger_pct": 13.49,
-              "trigger_px": 0.044068500000000004
+              "entry_px": 0.05157,
+              "gain_pct": 12.9,
+              "inst_id": "CASHCAT-USDT-SWAP",
+              "now_px": 0.04886,
+              "opened_at": "01-02 01:08",
+              "pnl_pct": 5.25,
+              "rem_hours": 65.5,
+              "rsi": 74.7,
+              "score": 34.0,
+              "symbol": "CASHCAT",
+              "to_trigger_pct": 10.82,
+              "trigger_px": 0.0541485
             },
             {
-              "entry_px": 0.06944,
-              "gain_pct": 10.6,
-              "inst_id": "BAT-USDT-SWAP",
-              "now_px": 0.06491,
-              "opened_at": "12-31 10:38",
-              "pnl_pct": 6.52,
-              "rem_hours": 55.0,
-              "rsi": 74.9,
-              "score": 31.6,
-              "symbol": "BAT",
-              "to_trigger_pct": 12.33,
-              "trigger_px": 0.072912
+              "entry_px": 39.09,
+              "gain_pct": 12.2,
+              "inst_id": "VVV-USDT-SWAP",
+              "now_px": 36.92,
+              "opened_at": "01-02 02:08",
+              "pnl_pct": 5.55,
+              "rem_hours": 66.5,
+              "rsi": 76.5,
+              "score": 32.2,
+              "symbol": "VVV",
+              "to_trigger_pct": 11.17,
+              "trigger_px": 41.044500000000006
             },
             {
               "entry_px": 0.6,
               "gain_pct": 13.5,
               "inst_id": "ZRO-USDT-SWAP",
-              "now_px": 0.5656,
+              "now_px": 0.5563,
               "opened_at": "12-31 10:08",
-              "pnl_pct": 5.73,
-              "rem_hours": 54.5,
+              "pnl_pct": 7.28,
+              "rem_hours": 26.5,
               "rsi": 72.0,
               "score": 27.6,
               "symbol": "ZRO",
-              "to_trigger_pct": 11.39,
+              "to_trigger_pct": 13.25,
               "trigger_px": 0.63
             }
           ],
@@ -2054,68 +2042,12 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 1.29,
+            "chg_24h": -3.47,
             "filter_ok": true,
-            "px": 49048.8
+            "px": 47802.9
           },
           "closed": 57,
-          "closed_recent": [
-            {
-              "equity_after": 1557.134600000001,
-              "exit_ts": 1798741500.0,
-              "funding": 0.0,
-              "inst_id": "FLUIDUSDT",
-              "legs": 1,
-              "realized": 41.8,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "FLUID"
-            },
-            {
-              "equity_after": 1515.334600000001,
-              "exit_ts": 1798740300.0,
-              "funding": 0.03,
-              "inst_id": "ZAMAUSDT",
-              "legs": 1,
-              "realized": 41.83,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "ZAMA"
-            },
-            {
-              "equity_after": 1473.5046000000011,
-              "exit_ts": 1798718400.0,
-              "funding": -2.87,
-              "inst_id": "MINAUSDT",
-              "legs": 2,
-              "realized": 80.73,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "MINA"
-            },
-            {
-              "equity_after": 1392.779400000001,
-              "exit_ts": 1798707600.0,
-              "funding": -1.76,
-              "inst_id": "REDUSDT",
-              "legs": 1,
-              "realized": 40.04,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "RED"
-            },
-            {
-              "equity_after": 1352.742600000001,
-              "exit_ts": 1798660800.0,
-              "funding": -2.68,
-              "inst_id": "REDUSDT",
-              "legs": 1,
-              "realized": 39.12,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "RED"
-            }
-          ],
+          "closed_recent": [],
           "confirmed": 1557.13,
           "eval": 1557.13,
           "f25": {
@@ -3281,12 +3213,34 @@
           "label": "Bitget",
           "live": true,
           "losses": 9,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.0758,
+              "expire_at": "01-04 07:35",
+              "funding": 0.0,
+              "inst_id": "PRLUSDT",
+              "legs": 1,
+              "notional": 400.0,
+              "now_px": 0.0758,
+              "opened_at": "01-02 07:35",
+              "pnl_pct_3x": 0.0,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 19.99999999999999,
+              "sl_px": 0.09096,
+              "status": "open",
+              "symbol": "PRL",
+              "tp_dist_pct": 7.000000000000006,
+              "tp_pct": 7,
+              "tp_px": 0.070494,
+              "unrealized": 0.0
+            }
+          ],
           "roi_pct": 55.71,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
+          "slots_used": 1,
           "unrealized": 0.0,
           "wins": 48
         },
@@ -3308,57 +3262,12 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": 1.38,
+            "chg_24h": -3.54,
             "filter_ok": true,
-            "px": 49057.5
+            "px": 47802.0
           },
           "closed": 56,
-          "closed_recent": [
-            {
-              "equity_after": 1519.1501935143247,
-              "exit_ts": 1798740900.0,
-              "funding": 0.0,
-              "inst_id": "FLUIDUSDT",
-              "legs": 1,
-              "realized": 41.8,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "FLUID"
-            },
-            {
-              "equity_after": 1477.350193514325,
-              "exit_ts": 1798740300.0,
-              "funding": -0.04,
-              "inst_id": "ZAMAUSDT",
-              "legs": 1,
-              "realized": 41.76,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "ZAMA"
-            },
-            {
-              "equity_after": 1435.5855475143248,
-              "exit_ts": 1798718100.0,
-              "funding": -3.29,
-              "inst_id": "MINAUSDT",
-              "legs": 2,
-              "realized": 80.31,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "MINA"
-            },
-            {
-              "equity_after": 1355.2765155143247,
-              "exit_ts": 1798707600.0,
-              "funding": -1.77,
-              "inst_id": "REDUSDT",
-              "legs": 1,
-              "realized": 40.03,
-              "source": "virtual_scan",
-              "status": "tp",
-              "symbol": "RED"
-            }
-          ],
+          "closed_recent": [],
           "confirmed": 1519.15,
           "eval": 1519.15,
           "f25": {
@@ -4452,12 +4361,34 @@
           "label": "Binance",
           "live": true,
           "losses": 10,
-          "positions": [],
+          "positions": [
+            {
+              "avg_entry": 0.07543,
+              "expire_at": "01-04 07:35",
+              "funding": 0.0,
+              "inst_id": "PRLUSDT",
+              "legs": 1,
+              "notional": 200.0,
+              "now_px": 0.07543,
+              "opened_at": "01-02 07:35",
+              "pnl_pct_3x": 0.0,
+              "realized": 0.0,
+              "rem_hours": 48.0,
+              "sl_dist_pct": 20.000000000000004,
+              "sl_px": 0.090516,
+              "status": "open",
+              "symbol": "PRL",
+              "tp_dist_pct": 7.000000000000013,
+              "tp_pct": 7,
+              "tp_px": 0.07014989999999999,
+              "unrealized": 0.0
+            }
+          ],
           "roi_pct": 51.92,
           "seed": 1000.0,
           "since_ts": 1797217200.0,
           "slots_max": 3,
-          "slots_used": 0,
+          "slots_used": 1,
           "unrealized": 0.0,
           "wins": 46
         },
