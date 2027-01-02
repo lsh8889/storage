@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-02 08:20:16 KST",
+  "updated_at": "2027-01-02 16:05:18 KST",
   "btc": {
-    "chg_24h": -3.98,
+    "chg_24h": -4.94,
     "filter_ok": true,
-    "px": 47388.0,
+    "px": 46943.5,
     "sma50": 53249.6,
     "sma50_days": 50,
-    "sma50_pct": -11.01
+    "sma50_pct": -11.84
   },
   "active_exchange": "okx",
   "tab_order": [
@@ -1166,9 +1166,9 @@
           "seed": 1067.57
         },
         "one_x": {
-          "closed": 56,
-          "confirmed": 1460.28,
-          "eval": 1432.17,
+          "closed": 57,
+          "confirmed": 1455.16,
+          "eval": 1434.55,
           "f25": {
             "closed": 0,
             "confirmed": 1000.0,
@@ -1196,7 +1196,7 @@
             "seed": 1000.0,
             "threshold": 25.0,
             "unrealized": 0.0,
-            "unrecorded": 56,
+            "unrecorded": 57,
             "wins": 0
           },
           "history": [
@@ -1927,24 +1927,37 @@
               "roi_pct": 46.02,
               "symbol": "HOME",
               "ts": 1798682880.0
+            },
+            {
+              "dt": "01-02 11:38",
+              "equity": 1455.15,
+              "funding": -0.0,
+              "gain24": null,
+              "hours": 72.2,
+              "legs": 2,
+              "pnl": -5.14,
+              "result": "만기",
+              "roi_pct": 45.51,
+              "symbol": "STRK",
+              "ts": 1798857480.0
             }
           ],
-          "losses": 9,
+          "losses": 10,
           "positions": [
             {
-              "avg_entry": 0.0711495652173913,
-              "funding": -0.02,
-              "legs": 2,
-              "next_dca": 0.100704,
-              "notional": 400.0,
-              "now_px": 0.07405,
-              "opened_at": "12-30 11:25",
-              "pnl_pct": -4.08,
-              "rem_hours": 3.1,
-              "symbol": "STRK",
+              "avg_entry": 0.050297152500000004,
+              "funding": 0.0,
+              "legs": 1,
+              "next_dca": 0.06538629825,
+              "notional": 200.0,
+              "now_px": 0.05746,
+              "opened_at": "01-02 15:18",
+              "pnl_pct": -14.24,
+              "rem_hours": 71.2,
+              "symbol": "AVNT",
               "tp_pct": 8,
-              "tp_px": 0.06545759999999999,
-              "unrealized": -16.31
+              "tp_px": 0.04627338030000001,
+              "unrealized": -28.48
             },
             {
               "avg_entry": 0.034258707000000006,
@@ -1952,48 +1965,19 @@
               "legs": 1,
               "next_dca": 0.04453631910000001,
               "notional": 200.0,
-              "now_px": 0.03628,
+              "now_px": 0.03291,
               "opened_at": "12-30 17:04",
-              "pnl_pct": -5.9,
-              "rem_hours": 8.7,
+              "pnl_pct": 3.94,
+              "rem_hours": 1.0,
               "symbol": "ZAMA",
               "tp_pct": 8,
               "tp_px": 0.03151801044000001,
-              "unrealized": -11.8
+              "unrealized": 7.87
             }
           ],
-          "roi_pct": 46.03,
-          "unrealized": -28.11,
-          "virtuals": [
-            {
-              "entry_px": 0.05157,
-              "gain_pct": 12.9,
-              "inst_id": "CASHCAT-USDT-SWAP",
-              "now_px": 0.04865,
-              "opened_at": "01-02 01:08",
-              "pnl_pct": 5.66,
-              "rem_hours": 64.8,
-              "rsi": 74.7,
-              "score": 34.0,
-              "symbol": "CASHCAT",
-              "to_trigger_pct": 11.3,
-              "trigger_px": 0.0541485
-            },
-            {
-              "entry_px": 39.09,
-              "gain_pct": 12.2,
-              "inst_id": "VVV-USDT-SWAP",
-              "now_px": 36.639,
-              "opened_at": "01-02 02:08",
-              "pnl_pct": 6.27,
-              "rem_hours": 65.8,
-              "rsi": 76.5,
-              "score": 32.2,
-              "symbol": "VVV",
-              "to_trigger_pct": 12.02,
-              "trigger_px": 41.044500000000006
-            }
-          ],
+          "roi_pct": 45.52,
+          "unrealized": -20.61,
+          "virtuals": [],
           "wins": 47,
           "seed": 1000.0
         }
@@ -2014,9 +1998,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -3.96,
+            "chg_24h": -4.88,
             "filter_ok": true,
-            "px": 47395.1
+            "px": 46943.3
           },
           "closed": 58,
           "closed_recent": [
@@ -3236,9 +3220,9 @@
       "stats": {
         "three_x": {
           "btc": {
-            "chg_24h": -4.0,
+            "chg_24h": -4.83,
             "filter_ok": true,
-            "px": 47392.2
+            "px": 46973.2
           },
           "closed": 57,
           "closed_recent": [
